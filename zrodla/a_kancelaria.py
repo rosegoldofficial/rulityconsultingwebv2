@@ -249,6 +249,7 @@ footer .reg{border-top:1px solid var(--rule);padding:12px 0 36px;font-size:12px;
  .wrap{padding:0 20px}
  header.doc.open nav{padding:6px 20px 18px}
  .sub{margin-left:0}
+ .title h1{font-size:33px}
  .kpis{grid-template-columns:1fr}.kpis div{border-left:0!important;padding-left:0!important}.kpis div+div{border-top:1px solid var(--rule)}
  .letter{padding:28px 22px 20px}
  .steps4,.lf .g{grid-template-columns:1fr}

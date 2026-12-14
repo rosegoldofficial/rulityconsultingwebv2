@@ -1,90 +1,82 @@
 # Rulity Consulting – warianty strony głównej
 
-Cztery alternatywne projekty strony głównej **rulityconsulting.pl**. Każdy jest samodzielnym plikiem HTML: style są w środku, bez frameworka i bez kroku budowania. Wystarczy otworzyć `index.html` w przeglądarce i wybrać wariant.
+Cztery propozycje strony głównej **rulityconsulting.pl**, zbudowane na dwóch design systemach Rulity: **OFFICIAL** i **MODERN** (artefakty „Rulity Consulting OFFICIAL” i „Rulity Consulting MODERN” oraz skill `rulity-design-grafik`).
 
-Podgląd online: **https://rosegoldofficial.github.io/rulityconsultingwebv2/**
+Podgląd online: **https://rosegoldofficial.github.io/rulityconsultingwebv2/** (strona wyboru z podglądami wariantów).
 
-| Plik | Wariant | Główny pomysł |
-|---|---|---|
-| `index.html` | wybór wariantu | karty z prawdziwymi podglądami (`assets/podglad/`) |
-| `a-kancelaria.html` | A · Kancelaria | **pismo kancelarii**: Libre Caslon + Public Sans, kość słoniowa `#f7f2e8` i granat `#1a3c58`, mosiądz `#8a6a3b` tylko w liniach i numeracji. NIS2 jako notatka służbowa z paragrafami § 1–4, zakres praktyki jako indeks, rekomendacje jako listy z miejscem, datą i podpisem, pełne porównanie pakietów w rozwijanym bloku |
-| `b-editorial.html` | B · Editorial | **wydanie magazynu**: Newsreader + Schibsted Grotesk. Spis treści na okładce (odnośniki wewnątrz strony), rozdziały 01–08, typograficzna lista 27 państw UE, zestawienie „Zwykle / Z Rulity”, studium przypadku Lecha Poznań, pytania w formie wywiadu, stopka redakcyjna z danymi spółki |
-| `c-ciemny.html` | C · Ciemny premium | **wieczorne wnętrze kancelarii**: Bodoni Moda + Hanken Grotesk, granat nocny `#0b1824`, złoto szampańskie `#cdb68a`. Pełnoekranowe zdjęcie z jedną animacją wejścia, usługi rozwijane na kliknięcie, sytuacje „w których pomagamy”, blok o ekspansji DACH, rekomendacje w zakładkach |
-| `d-struktura.html` | D · Struktura | **narzędzia zamiast ozdób**: Archivo w różnych szerokościach, widoczna siatka, sekcje A.1–A.8. Dobór pakietu w hero podświetla kolumnę w pełnej tabeli START / CORE / PRO; orientacyjny test NIS2 (pracownicy, przychody, sektor); siatka 27 państw z kodami |
+| Plik | Styl | Wariant | Z czego zbudowany |
+|---|---|---|---|
+| `a-kancelaria.html` | OFFICIAL | Kancelaria | wzorzec oferty A4: nagłówek dokumentu, tytuł, rząd KPI, sekcje z numerem, kolumny argumentów, pismo (NIS2), kroki i box, cennik B ze statusami, oś czasu pozioma, cytat szeryfowy, box CTA z QR, karta kontaktu, stopka dokumentu |
+| `b-editorial.html` | OFFICIAL | Raport | strony raportu z nagłówkiem i stopką „X / 7”, galeria zdjęć, mapa Europy (szara), kafelek kraju KO1 i tabela krajów KO2 z flagami 3:2, porównanie „szary i granat”, oś czasu zgłoszeń NIS2, box z etykietą, pytania i odpowiedzi |
+| `c-ciemny.html` | MODERN | Pełny granat | master „ze zdjęciem” (panel nachodzi na zdjęcie o 60 px), motyw sygnetu, styl „Pełny granat”, białe ikony, mapa „na granacie”, kafelek kraju KM2, dymki cytatów, karta CTA z QR |
+| `d-struktura.html` | MODERN | Panele | język „Panele” (wzorzec Ekstraklasy): panel nagłówka z sygnetem, rząd KPI nachodzący na panel, białe karty z ikonami duotone, tabela statusów, kalkulator pakietu, test NIS2, mapa jasna, pigułki krajów KM3 z flagami w kółkach, oś procesu, stopka CTA z QR |
+| `index.html` | OFFICIAL | wybór wariantu | karty z podglądami (`assets/podglad/`) |
 
-Każdy wariant ma menu mobilne, link „Przejdź do treści”, widoczny fokus klawiatury, obsługę ustawienia „ogranicz ruch”, dane strukturalne `LegalService` (JSON-LD), znaczniki Open Graph i przycisk do kalendarza konsultacji (Calendly). Wszystkie były sprawdzone w szerokości 1440 px i 390 px, bez poziomego przewijania i bez błędów w konsoli.
+Stylów nie mieszamy: A i B używają wyłącznie tokenów, fontów, ikon i flag OFFICIAL, a C i D – MODERN.
 
-### Elementy interaktywne
-
-| Element | Warianty | Działanie |
-|---|---|---|
-| Mapa 30 rynków | B, C, D | Najechanie, kliknięcie lub klawiatura pokazuje kraj i zakres usług: 27 państw UE – EPR i regulamin; Norwegia, Ukraina, Wielka Brytania – regulamin. W D mapa jest połączona z siatką kodów krajów. Dane konturów: `src/data/europe-map.json` ze starej strony. |
-| Formularz zapytania | A, D | Bez serwera: po wysłaniu otwiera program pocztowy z gotową wiadomością do biuro@rulity.pl. W D temat ustawia się według pakietu z kalkulatora. Docelowo można go podpiąć do CRM (`crmForm` w `content/ustawienia/firma.json`). |
-| Dobór pakietu | D | Przychody i liczba rynków → START / CORE / PRO, podświetlenie kolumny w tabeli. |
-| Test NIS2 | D | Orientacyjna ocena progów (pracownicy, przychody, sektor). |
-| Usługi rozwijane, rekomendacje w zakładkach | C | Przyciski z `aria-expanded` i zakładki obsługiwane strzałkami. |
-
-## Zawartość każdego wariantu
-
-Wszystkie warianty mają te same treści, w innej kolejności i formie:
-
-1. Nagłówek z menu: Oferta, NIS2, Pakiety, Klienci, O nas / O kancelarii, Kontakt.
-2. Hero: kancelaria prawna dla e-commerce, wezwanie do bezpłatnej konsultacji, liczby (27 krajów UE, 30 rynków, 24 h, 16 partnerów).
-3. Trzy obszary oferty: obsługa prawna e-commerce, doradztwo cross-border, obsługa biznesu.
-4. NIS2: data wejścia w życie nowelizacji UKSC (3.04.2026), podmioty kluczowe i ważne, obowiązki, kary, trzy etapy współpracy.
-5. Pakiety START / CORE / PRO: grupa docelowa, czas odpowiedzi, zakres; w wariancie D pełna tabela usług.
-6. Przebieg współpracy w czterech krokach.
-7. Klienci: 16 logotypów i dosłowne fragmenty pisemnych rekomendacji (KKS Lech Poznań, Pompujemy, Lewer, Atmos, Blueberry, MW Shops Group).
-8. Ekosystem Rulity: Rulity Finance i 16 partnerów kancelarii pogrupowanych według kategorii.
-9. Publikacje: najnowsze artykuły z rulity.pl (tytuł, data, kategoria, streszczenie w formie „Państwo”); w A także trzy „wybrane sprawy” opisane na podstawie rekomendacji.
-10. Najczęstsze pytania (FAQ).
-11. Kontakt (Michał Foryś, biuro) i stopka z danymi spółki: Rulity Consulting sp. z o.o., ul. Chełmońskiego 22/1, 60-756 Poznań, KRS 0000893846, NIP 7812019625, REGON 388644521, sąd rejestrowy, kapitał zakładowy 5 000 zł.
-
-Ton jest formalny: zwracamy się do odbiorcy per „Państwo”.
-
-## Odnośniki
-
-- **Podstrony są nieaktywne.** Każdy link do podstrony to `<a aria-disabled="true" title="Podstrona w przygotowaniu">` bez atrybutu `href`: wygląda jak element menu, ale nigdzie nie prowadzi. Po przygotowaniu podstron wystarczy dopisać `href` i usunąć `aria-disabled`.
-- **Działają tylko odnośniki kontaktowe**, które nie prowadzą do podstron: `mailto:biuro@rulity.pl` (przyciski konsultacji i „Zapytaj o pakiet” z tematem wiadomości), `mailto:m.forys@rulity.pl` i numery telefonów `tel:`.
-
-## Zasoby
+## Zasoby design systemów (`assets/ds/`)
 
 ```
-assets/
-  logo.png, logo-white.png     logo granatowe i białe (PNG 1920×528, przezroczyste tło)
-  logo.svg, logo-white.svg     te same logo w wektorze
-  sygnet.svg, sygnet-white.svg sam znak (w wariancie C jako znak wodny w hero)
-  klienci/*.webp               16 logotypów klientów
-  foto/*.webp                  zdjęcia ze strony rulity.pl (zmniejszone do 1280–1600 px)
-  podglad/*.webp               podglądy wariantów na stronie wyboru
+assets/ds/modern/fonts/      Archivo 400–700 (woff2)
+assets/ds/modern/ikony/      30 motywów Phosphor duotone, kolor i biały
+assets/ds/modern/flagi/      31 flag w kółku (27 UE + NO, CH, GB, UE)
+assets/ds/official/fonts/    Source Serif 4 500/600, IBM Plex Sans 400/400i/500/600
+assets/ds/official/ikony/    30 motywów Phosphor light; wersje białe zrobione przez zamianę koloru linii na #fff
+assets/ds/official/flagi/    31 flag prostokątnych 3:2
+assets/ds/qr-kalendarz-*.svg kod QR do kalendarza konsultacji (Calendly), w kolorze danego stylu
 ```
 
-Fonty ładują się z Google Fonts, więc podgląd wymaga internetu. Bez sieci strony działają na fontach systemowych.
+Pliki pochodzą z artefaktów design systemów (stan z 26.11.2026). Fonty są lokalne – strony nie korzystają z Google Fonts.
 
-## Źródła treści
+## Generator (`zrodla/`)
 
-Teksty pochodzą z rulity.pl, w wersji przeniesionej już do repozytorium [`rosegoldofficial/rulityconsultingweb`](https://github.com/rosegoldofficial/rulityconsultingweb):
+Strony są generowane z szablonów, żeby treści, mapa i skrypty były identyczne we wszystkich wariantach.
 
-| Treść | Plik źródłowy |
+```bash
+python3 zrodla/build.py
+```
+
+Można też wygenerować pojedynczy wariant, np. `python3 zrodla/build.py a`.
+
+| Plik | Zawartość |
 |---|---|
-| obszary oferty | `content/obszary/*.pl.md` (rulity.pl/oferta/…) |
-| NIS2 | `src/views/Nis2.tsx` (rulity.pl/cyberbezpieczenstwo/) |
-| pakiety i tabela pakietów | `content/pakiety/*.pl.md`, `content/strony/pakiety-tabela.pl.md` |
-| klienci i rekomendacje | `public/clients/`, `content/referencje/*.pl.md` |
-| sytuacje problemowe, porównanie „Zwykle / Z Rulity”, FAQ | `content/strony/glowna.pl.md` |
-| Rulity Finance, partnerzy | `content/uslugi/ksiegowosc-dla-e-commerce-rulity-finance.pl.md`, `content/partnerzy/*.pl.md` |
-| zdjęcia | `public/media/` |
+| `zrodla/wspolne.py` | treści (obszary, pakiety, tabela zakresu, FAQ, publikacje, sprawy, rekomendacje, partnerzy, kraje), dane spółki, funkcje ikon i flag, fonty, mapa Europy, skrypty |
+| `zrodla/a_kancelaria.py` … `d_struktura.py` | szablon i CSS danego wariantu |
+| `zrodla/europe-map.json` | kontury 42 krajów (ze starej strony rulityconsultingweb) |
+
+Po zmianie treści w `wspolne.py` wystarczy uruchomić generator – zmiana trafi do wszystkich czterech stron. `index.html` jest pisany ręcznie.
+
+## Treści i ich źródła
+
+Teksty pochodzą z rulity.pl w wersji przeniesionej do repozytorium [`rosegoldofficial/rulityconsultingweb`](https://github.com/rosegoldofficial/rulityconsultingweb), przepisane na formę „Państwo”. Liczby, nazwy pakietów, zakresy i dane rejestrowe są bez zmian.
+
+| Treść | Źródło w starym repozytorium |
+|---|---|
+| obszary oferty | `content/obszary/*.pl.md` |
+| NIS2 | `src/views/Nis2.tsx` |
+| pakiety i tabela zakresu | `content/pakiety/*.pl.md`, `content/strony/pakiety-tabela.pl.md` |
+| sytuacje, porównanie „Zwykle / Z Rulity”, FAQ | `content/strony/glowna.pl.md` |
+| rekomendacje i sprawy | `content/referencje/*.pl.md` |
 | publikacje | `content/wiedza/*.pl.md` |
-| mapa Europy | `src/data/europe-map.json`, kody ISO z `content/epr/*.pl.md` |
-| dane spółki i kontakt | `content/ustawienia/firma.json` |
-| logo | `public/brand/logo.svg` (wyrenderowane do PNG) |
+| partnerzy, Rulity Finance | `content/partnerzy/*.pl.md`, `content/uslugi/ksiegowosc-dla-e-commerce-rulity-finance.pl.md` |
+| rynki (27 UE + NO, UA, GB) | `content/epr/*.pl.md`, `content/regulaminy/*.pl.md` |
+| dane spółki, kontakt, kalendarz | `content/ustawienia/firma.json` |
+| zdjęcia, logotypy klientów | `public/media/`, `public/clients/` |
 
-Teksty skróciliśmy do formy strony głównej i przepisaliśmy z „Ty” na „Państwo”. Liczby, nazwy pakietów, zakresy i dane rejestrowe są bez zmian.
+## Odnośniki i elementy interaktywne
 
-## Do sprawdzenia
+- **Podstrony są nieaktywne:** `<a aria-disabled="true" title="Podstrona w przygotowaniu">` bez `href`.
+- **Działają:** e-mail (`mailto:`), telefony (`tel:`), kalendarz konsultacji (Calendly, nowa karta), odnośniki wewnątrz strony.
+- **Mapa 30 rynków (B, C, D):** kraj można wskazać myszą, palcem albo klawiaturą. W B i D mapa działa razem z listą krajów.
+- **Formularz zapytania (A, D):** bez serwera – otwiera program pocztowy z gotową wiadomością do biuro@rulity.pl. W D temat ustawia się według pakietu z kalkulatora. Docelowo można go podłączyć do CRM (`crmForm` w `firma.json`).
+- **Kalkulator pakietu i test NIS2 (D)** – orientacyjne, z zastrzeżeniem na stronie.
 
-- Test NIS2 w wariancie D jest orientacyjny (progi wielkości i sektor) i tak jest opisany na stronie. Przed publikacją warto, aby prawnik potwierdził jego treść.
-- Wariant B ma w nagłówku datę „grudzień 2026” – przy publikacji należy ją zaktualizować albo usunąć.
-- Wariant A opisuje trzy sprawy (KKS Lech Poznań, Black Tree, VOKO-SMILE) na podstawie rekomendacji. Przed publikacją warto potwierdzić z tymi Klientami zgodę na opis.
-- Cytaty z rekomendacji są dosłownymi fragmentami z rulity.pl. Przed publikacją warto potwierdzić z klientami zgodę na użycie nazwisk.
-- Projekty nie przeszły jeszcze porównania z wzorem `16.SubMarkiRulity/E.RulityFinance` (nie był dostępny przy pracy nad tą wersją).
+Każdy wariant ma menu mobilne, link „Przejdź do treści”, widoczny fokus, obsługę „ogranicz ruch”, dane strukturalne `LegalService` i znaczniki Open Graph. Wszystkie strony sprawdzono w szerokości 1440 px i 390 px: bez poziomego przewijania i bez błędów w konsoli (przy serwowaniu przez HTTP).
+
+## Do sprawdzenia przed publikacją
+
+- Test NIS2 w D i liczby z sekcji NIS2 warto, aby potwierdził prawnik. Przy NIS2 stoi zastrzeżenie „Materiał informacyjny, nie stanowi porady prawnej” – skill wymaga też daty stanu prawnego, którą powinien potwierdzić człowiek.
+- W A pismo NIS2 jest datowane „Poznań, 14 grudnia 2026 r.” i podpisane „Zespół Rulity Consulting” – do zmiany według uznania.
+- Warianty A, B opisują sprawy Klientów (KKS Lech Poznań, Black Tree, VOKO-SMILE) na podstawie rekomendacji – warto potwierdzić zgodę na opis.
+- Flagi Ukrainy nie ma w design systemach, więc Ukraina jest pokazana bez flagi.
+- Mastery w Canvie (np. mapy Europy) nie były używane – strony są w HTML, zgodnie z Planem B skilla.

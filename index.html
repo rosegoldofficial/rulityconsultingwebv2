@@ -6,74 +6,70 @@
 <title>Rulity Consulting – warianty strony głównej</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="assets/sygnet.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"IBM Plex Sans";src:url(assets/ds/official/fonts/IBMPlexSans-Regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(assets/ds/official/fonts/IBMPlexSans-Italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(assets/ds/official/fonts/IBMPlexSans-Medium.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(assets/ds/official/fonts/IBMPlexSans-SemiBold.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(assets/ds/official/fonts/SourceSerif4-Medium.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(assets/ds/official/fonts/SourceSerif4-SemiBold.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#f2f4f6;color:#16212c;font:400 16px/1.6 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1240px;margin:0 auto;padding:56px 36px 72px}
-:focus-visible{outline:2px solid #1a3c58;outline-offset:3px}
-header{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;padding-bottom:36px;border-bottom:1px solid #cfd7df;margin-bottom:44px}
-header img{height:44px;width:auto;margin-bottom:30px}
-h1{font:400 clamp(36px,4vw,52px)/1.08 "Libre Caslon Display",Georgia,serif;color:#1a3c58}
-header p{color:#5a6773;max-width:40em;margin-top:14px}
-header dl{font-size:14px;color:#5a6773;display:grid;grid-template-columns:auto auto;gap:4px 16px}
-header dt{color:#16212c;font-weight:600}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-a.v{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid #cfd7df;transition:border-color .2s,box-shadow .2s,transform .2s}
-a.v:hover{border-color:#1a3c58;box-shadow:0 24px 44px -30px rgba(22,33,44,.55);transform:translateY(-2px)}
-.shot{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid #cfd7df;background:#e6eaee}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.meta{padding:24px 26px 26px;display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
-.meta .k{grid-row:1/4;font:400 44px/1 "Libre Caslon Display",Georgia,serif;color:#1a3c58;width:40px}
-.meta h2{font-size:21px;font-weight:600}
-.meta p{color:#5a6773;font-size:15px}
-.meta .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.meta .tags span{font-size:12.5px;border:1px solid #cfd7df;padding:3px 8px;color:#3d4955}
-footer{margin-top:52px;padding-top:24px;border-top:1px solid #cfd7df;font-size:14px;color:#5a6773;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media (max-width:820px){.grid,header{grid-template-columns:1fr}.wrap{padding:40px 20px 56px}}
-@media (prefers-reduced-motion:reduce){a.v{transition:none}a.v:hover{transform:none}}
+body{background:#fff;color:#111418;font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px;margin:0 auto;padding:40px 56px 64px}
+:focus-visible{outline:2px solid #1a62f2;outline-offset:3px}
+header{display:flex;align-items:center;gap:16px;padding-bottom:16px;border-bottom:1px solid #111418}
+header img{height:40px;width:auto}
+header .l{margin-left:auto;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#1e3142}
+.intro{padding:48px 0 40px;display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:end}
+.k1{font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#1a62f2}
+h1{font:600 clamp(34px,4vw,50px)/1.12 "Source Serif 4",Georgia,serif;margin:12px 0 16px}
+.intro p{color:#2b3440;font-size:17.5px;max-width:36em}
+.intro dl{border-top:1px solid #111418;font-size:14.5px}
+.intro dl div{display:grid;grid-template-columns:150px 1fr;padding:9px 0;border-bottom:1px solid #eceef1}
+.intro dt{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#646d78;padding-top:2px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+a.v{display:block;text-decoration:none;color:inherit;border-top:2px solid #1e3142;padding-top:16px}
+.shot{border:1px solid #d8dce1;background:#f4f5f7;padding:8px}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+a.v:hover .shot{border-color:#1e3142}
+.meta{display:grid;grid-template-columns:44px 1fr;gap:12px;padding-top:16px}
+.meta .k{width:36px;height:36px;border-radius:50%;background:#1e3142;color:#fff;display:grid;place-items:center;font-weight:600}
+.meta .st{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#1a62f2}
+.meta h2{font:600 24px/1.25 "Source Serif 4",Georgia,serif;margin:4px 0 6px}
+.meta p{color:#646d78;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags span{font-size:12.5px;border:1px solid #d8dce1;padding:3px 8px;color:#2b3440}
+footer{margin-top:56px;padding-top:12px;border-top:1px solid #d8dce1;font-size:12.5px;color:#646d78}
+@media(max-width:820px){.grid,.intro{grid-template-columns:1fr}.wrap{padding:24px 20px 48px}header .l{display:none}.intro dl div{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <div>
-      <img src="assets/logo.png" alt="Rulity Consulting" width="160" height="44">
-      <h1>Strona główna rulityconsulting.pl – cztery propozycje</h1>
-      <p>Każdy wariant ma te same treści z rulity.pl, ale inny charakter i inny główny pomysł. Proszę kliknąć kartę, aby otworzyć podgląd. Odnośniki do podstron są w projektach celowo nieaktywne; działają adresy e-mail i numery telefonów.</p>
-    </div>
-    <dl>
-      <dt>Treści</dt><dd>oferta, NIS2, pakiety, klienci, dane spółki</dd>
-      <dt>Ton</dt><dd>formalny, „Państwo”</dd>
-      <dt>Wersja</dt><dd>grudzień 2026</dd>
-    </dl>
-  </header>
-
+  <header><img src="assets/logo.png" alt="Rulity Consulting" width="146" height="40"><span class="l">Projekt strony głównej</span></header>
+  <section class="intro">
+    <div><p class="k1">rulityconsulting.pl</p><h1>Strona główna – cztery warianty na design systemach Rulity</h1>
+    <p>Dwa warianty w stylu OFFICIAL i dwa w stylu MODERN, zbudowane z tokenów, fontów, ikon, flag i komponentów obu systemów. Treści są te same, a odnośniki do podstron celowo nieaktywne.</p></div>
+    <dl><div><dt>OFFICIAL</dt><dd>A · Kancelaria, B · Raport</dd></div><div><dt>MODERN</dt><dd>C · Pełny granat, D · Panele</dd></div><div><dt>Ton</dt><dd>formalny, „Państwo”</dd></div><div><dt>Działają</dt><dd>e-mail, telefon, kalendarz, formularze, mapy, kalkulatory</dd></div></dl>
+  </section>
   <div class="grid">
     <a class="v" href="a-kancelaria.html">
       <div class="shot"><img src="assets/podglad/a-kancelaria.webp" alt="Podgląd wariantu A" width="960" height="600"></div>
-      <div class="meta"><span class="k">A</span><h2>Kancelaria</h2><p>Klasyczna kancelaria: Libre Caslon, kość słoniowa i granat. Motywem jest pismo – NIS2 jako notatka z paragrafami, rekomendacje jako listy z miejscem, datą i podpisem. Do tego wybrane sprawy, publikacje i formularz zapytania w formie pisma.</p><div class="tags"><span>serif</span><span>wybrane sprawy</span><span>formularz-pismo</span></div></div>
+      <div class="meta"><span class="k">A</span><div><p class="st">Rulity OFFICIAL</p><h2>Kancelaria</h2><p>Dokument kancelarii zbudowany jak oferta A4 z design systemu: nagłówek dokumentu, rząd KPI między liniami, sekcje z numerem, kolumny argumentów, NIS2 jako pismo na papierze firmowym, cennik ze statusami czarno-szarymi, box CTA z kodem QR i formularz-pismo.</p><div class="tags"><span>Source Serif 4 + IBM Plex Sans</span><span>pismo</span><span>cennik B</span><span>box CTA</span></div></div></div>
     </a>
     <a class="v" href="b-editorial.html">
       <div class="shot"><img src="assets/podglad/b-editorial.webp" alt="Podgląd wariantu B" width="960" height="600"></div>
-      <div class="meta"><span class="k">B</span><h2>Editorial</h2><p>Wydanie magazynu: spis treści na okładce, rozdziały 01–09, interaktywna mapa 30 rynków, zestawienie „Zwykle / Z Rulity”, pytania w formie wywiadu, rozdział „Wiedza” i stopka redakcyjna.</p><div class="tags"><span>Newsreader</span><span>mapa rynków</span><span>studium przypadku</span></div></div>
+      <div class="meta"><span class="k">B</span><div><p class="st">Rulity OFFICIAL</p><h2>Raport</h2><p>Raport rynkowy: każda sekcja to strona dokumentu z nagłówkiem i stopką „X / 7”. Mapa szara z tabelą 30 krajów i flagami 3:2, oś czasu zgłoszenia incydentu NIS2, porównanie „Zwykle / Z Rulity” w szarości i granacie, studium przypadku.</p><div class="tags"><span>strony raportu</span><span>mapa + tabela krajów</span><span>oś czasu</span></div></div></div>
     </a>
     <a class="v" href="c-ciemny.html">
       <div class="shot"><img src="assets/podglad/c-ciemny.webp" alt="Podgląd wariantu C" width="960" height="600"></div>
-      <div class="meta"><span class="k">C</span><h2>Ciemny premium</h2><p>Pełnoekranowe zdjęcie, Bodoni i złoto szampańskie. Usługi rozwijane na kliknięcie, blok o wejściu na rynek niemiecki, ciemna mapa ze złotym zaznaczeniem, rekomendacje przełączane nazwami firm.</p><div class="tags"><span>Bodoni Moda</span><span>mapa rynków</span><span>zakładki</span></div></div>
+      <div class="meta"><span class="k">C</span><div><p class="st">Rulity MODERN</p><h2>Pełny granat</h2><p>Master „ze zdjęciem”: zdjęcie u góry, panel granatowy nachodzący od dołu, motyw sygnetu. Cała strona na gradiencie granatowym z białymi ikonami, mapa „na granacie”, usługi rozwijane, blok DACH, rekomendacje jako dymki.</p><div class="tags"><span>Archivo</span><span>ze zdjęciem</span><span>mapa na granacie</span></div></div></div>
     </a>
     <a class="v" href="d-struktura.html">
       <div class="shot"><img src="assets/podglad/d-struktura.webp" alt="Podgląd wariantu D" width="960" height="600"></div>
-      <div class="meta"><span class="k">D</span><h2>Struktura</h2><p>Siatka dokumentu z sekcjami A.1–A.9. Dobór pakietu podświetla kolumnę w tabeli i wypełnia formularz zapytania, test NIS2 ocenia progi, a mapa działa razem z siatką 30 rynków.</p><div class="tags"><span>Archivo</span><span>kalkulator pakietu</span><span>test NIS2</span><span>mapa + siatka</span></div></div>
+      <div class="meta"><span class="k">D</span><div><p class="st">Rulity MODERN</p><h2>Panele</h2><p>Język „Panele” z wzorca Ekstraklasy: granatowy panel z sygnetem, kafelki KPI nachodzące na panel, białe karty z ikonami duotone, kalkulator pakietu, tabela statusów, test NIS2, mapa jasna z pigułkami krajów, stopka CTA z kodem QR.</p><div class="tags"><span>Archivo</span><span>kalkulator</span><span>test NIS2</span><span>flagi w kółkach</span></div></div></div>
     </a>
   </div>
-
-  <footer>
-    <span>Rulity Consulting sp. z o.o., ul. Chełmońskiego 22/1, 60-756 Poznań, KRS 0000893846</span>
-    <span>Projekt – nie do indeksowania</span>
-  </footer>
+  <footer>Rulity Consulting sp. z o.o. · ul. Chełmońskiego 22/1, 60-756 Poznań · KRS 0000893846 · projekt, nie do indeksowania</footer>
 </div>
 </body>
 </html>
