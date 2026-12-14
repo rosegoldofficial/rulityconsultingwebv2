@@ -5,65 +5,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rulity Consulting – warianty strony głównej</title>
 <meta name="robots" content="noindex">
+<link rel="icon" href="assets/sygnet.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#f3f6f9;color:#0f1f2e;font:16px/1.6 "Archivo",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1180px;margin:0 auto;padding:56px 32px 80px}
-header{display:flex;justify-content:space-between;align-items:end;gap:30px;border-bottom:1px solid #c9d5e1;padding-bottom:30px;margin-bottom:40px}
-header img{height:42px;width:auto;margin-bottom:26px}
-h1{font:400 40px/1.1 "Source Serif 4",Georgia,serif;letter-spacing:-.01em}
-header p{color:#5b6b7b;max-width:520px;margin-top:10px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-a.v{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid #c9d5e1;transition:border-color .2s,box-shadow .2s}
-a.v:hover{border-color:#1a3c58;box-shadow:0 18px 40px -24px rgba(15,31,46,.45)}
-.sw{height:150px;display:flex;align-items:end;padding:22px;font:400 30px/1 "Source Serif 4",Georgia,serif}
-.a .sw{background:#f8f4ec;color:#1a3c58;border-bottom:3px double #9b7d4e}
-.b .sw{background:#fbfaf7;color:#14191f;border-bottom:3px solid #14191f;font-size:64px;letter-spacing:-.04em}
-.c .sw{background:radial-gradient(400px 200px at 80% 0%,#336089,transparent 70%),#0a1520;color:#e9eff5}
-.c .sw i{color:#d3bb8a}
-.d .sw{background:#fff;color:#0f1f2e;font:600 26px/1 "Archivo",sans-serif;background-image:linear-gradient(#e3eaf1 1px,transparent 1px),linear-gradient(90deg,#e3eaf1 1px,transparent 1px);background-size:32px 32px}
-.d .sw span{color:#2563eb}
-.meta{padding:22px 24px 24px;flex:1;display:flex;flex-direction:column}
-.meta small{font:500 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:#5b6b7b}
-.meta h2{font-size:22px;font-weight:600;margin:10px 0 6px}
-.meta p{color:#5b6b7b;font-size:15px;flex:1}
-.meta .go{margin-top:16px;font-weight:600;font-size:14px;color:#1a3c58}
-footer{margin-top:48px;font-size:13.5px;color:#5b6b7b}
-@media(max-width:760px){.grid{grid-template-columns:1fr}header{flex-direction:column;align-items:start}}
+body{background:#f2f4f6;color:#16212c;font:400 16px/1.6 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:56px 36px 72px}
+:focus-visible{outline:2px solid #1a3c58;outline-offset:3px}
+header{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;padding-bottom:36px;border-bottom:1px solid #cfd7df;margin-bottom:44px}
+header img{height:44px;width:auto;margin-bottom:30px}
+h1{font:400 clamp(36px,4vw,52px)/1.08 "Libre Caslon Display",Georgia,serif;color:#1a3c58}
+header p{color:#5a6773;max-width:40em;margin-top:14px}
+header dl{font-size:14px;color:#5a6773;display:grid;grid-template-columns:auto auto;gap:4px 16px}
+header dt{color:#16212c;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+a.v{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid #cfd7df;transition:border-color .2s,box-shadow .2s,transform .2s}
+a.v:hover{border-color:#1a3c58;box-shadow:0 24px 44px -30px rgba(22,33,44,.55);transform:translateY(-2px)}
+.shot{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid #cfd7df;background:#e6eaee}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.meta{padding:24px 26px 26px;display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
+.meta .k{grid-row:1/4;font:400 44px/1 "Libre Caslon Display",Georgia,serif;color:#1a3c58;width:40px}
+.meta h2{font-size:21px;font-weight:600}
+.meta p{color:#5a6773;font-size:15px}
+.meta .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.meta .tags span{font-size:12.5px;border:1px solid #cfd7df;padding:3px 8px;color:#3d4955}
+footer{margin-top:52px;padding-top:24px;border-top:1px solid #cfd7df;font-size:14px;color:#5a6773;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (max-width:820px){.grid,header{grid-template-columns:1fr}.wrap{padding:40px 20px 56px}}
+@media (prefers-reduced-motion:reduce){a.v{transition:none}a.v:hover{transform:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <div>
-      <img src="assets/logo.png" alt="Rulity Consulting">
-      <h1>Strona główna – cztery warianty</h1>
-      <p>Proszę wybrać wariant, aby otworzyć podgląd. Wszystkie korzystają z tych samych treści; odnośniki do podstron są w nich celowo nieaktywne.</p>
+      <img src="assets/logo.png" alt="Rulity Consulting" width="160" height="44">
+      <h1>Strona główna rulityconsulting.pl – cztery propozycje</h1>
+      <p>Każdy wariant ma te same treści z rulity.pl, ale inny charakter i inny główny pomysł. Proszę kliknąć kartę, aby otworzyć podgląd. Odnośniki do podstron są w projektach celowo nieaktywne; działają adresy e-mail i numery telefonów.</p>
     </div>
-    <small style="font:500 12px/1 ui-monospace,Menlo,monospace;color:#5b6b7b">rulityconsulting.pl · projekt</small>
+    <dl>
+      <dt>Treści</dt><dd>oferta, NIS2, pakiety, klienci, dane spółki</dd>
+      <dt>Ton</dt><dd>formalny, „Państwo”</dd>
+      <dt>Wersja</dt><dd>grudzień 2026</dd>
+    </dl>
   </header>
+
   <div class="grid">
-    <a class="v a" href="a-kancelaria.html">
-      <div class="sw">Kancelaria</div>
-      <div class="meta"><small>Wariant A</small><h2>Klasyczna kancelaria</h2><p>Szeryfowa typografia, kość słoniowa i granat, cienkie linie i mosiężne akcenty. Najbardziej tradycyjny wizerunek.</p><span class="go">Otwórz wariant A →</span></div>
+    <a class="v" href="a-kancelaria.html">
+      <div class="shot"><img src="assets/podglad/a-kancelaria.webp" alt="Podgląd wariantu A" width="960" height="600"></div>
+      <div class="meta"><span class="k">A</span><h2>Kancelaria</h2><p>Klasyczna kancelaria: Libre Caslon, kość słoniowa i granat. Motywem jest pismo – NIS2 jako notatka z paragrafami, rekomendacje jako listy z miejscem, datą i podpisem.</p><div class="tags"><span>serif</span><span>indeks praktyki</span><span>porównanie pakietów w rozwinięciu</span></div></div>
     </a>
-    <a class="v b" href="b-editorial.html">
-      <div class="sw">01</div>
-      <div class="meta"><small>Wariant B</small><h2>Editorial</h2><p>Układ magazynowy: numerowane sekcje 01–06, duże cyfry, łamanie na kolumny, cytat wyróżniony i studium przypadku.</p><span class="go">Otwórz wariant B →</span></div>
+    <a class="v" href="b-editorial.html">
+      <div class="shot"><img src="assets/podglad/b-editorial.webp" alt="Podgląd wariantu B" width="960" height="600"></div>
+      <div class="meta"><span class="k">B</span><h2>Editorial</h2><p>Wydanie magazynu: spis treści na okładce, rozdziały 01–08, typograficzna lista 27 państw UE, zestawienie „Zwykle / Z Rulity”, pytania w formie wywiadu i stopka redakcyjna.</p><div class="tags"><span>Newsreader</span><span>rozdziały</span><span>studium przypadku</span></div></div>
     </a>
-    <a class="v c" href="c-ciemny.html">
-      <div class="sw">Ciemny <i>&nbsp;premium</i></div>
-      <div class="meta"><small>Wariant C</small><h2>Ciemny premium</h2><p>Ciemny granat, złote akcenty, miękkie gradienty i karty. Wizerunek ekskluzywny, z wyraźnym wezwaniem do kontaktu.</p><span class="go">Otwórz wariant C →</span></div>
+    <a class="v" href="c-ciemny.html">
+      <div class="shot"><img src="assets/podglad/c-ciemny.webp" alt="Podgląd wariantu C" width="960" height="600"></div>
+      <div class="meta"><span class="k">C</span><h2>Ciemny premium</h2><p>Pełnoekranowe zdjęcie, Bodoni i złoto szampańskie. Usługi rozwijane na kliknięcie, blok o wejściu na rynek niemiecki, rekomendacje przełączane nazwami firm.</p><div class="tags"><span>Bodoni Moda</span><span>animacja wejścia</span><span>zakładki</span></div></div>
     </a>
-    <a class="v d" href="d-struktura.html">
-      <div class="sw">Struktura&nbsp;<span>A.2</span></div>
-      <div class="meta"><small>Wariant D</small><h2>Struktura</h2><p>Widoczna siatka, sekcje indeksowane A.1–A.5 i pełna tabela porównawcza pakietów START / CORE / PRO.</p><span class="go">Otwórz wariant D →</span></div>
+    <a class="v" href="d-struktura.html">
+      <div class="shot"><img src="assets/podglad/d-struktura.webp" alt="Podgląd wariantu D" width="960" height="600"></div>
+      <div class="meta"><span class="k">D</span><h2>Struktura</h2><p>Siatka dokumentu z sekcjami A.1–A.8. Dobór pakietu podświetla kolumnę w pełnej tabeli START / CORE / PRO, a test NIS2 wstępnie ocenia, czy firma przekracza progi.</p><div class="tags"><span>Archivo</span><span>kalkulator pakietu</span><span>test NIS2</span></div></div>
     </a>
   </div>
-  <footer>Rulity Consulting sp. z o.o. · ul. Chełmońskiego 22/1, 60-756 Poznań · KRS 0000893846</footer>
+
+  <footer>
+    <span>Rulity Consulting sp. z o.o., ul. Chełmońskiego 22/1, 60-756 Poznań, KRS 0000893846</span>
+    <span>Projekt – nie do indeksowania</span>
+  </footer>
 </div>
 </body>
 </html>
