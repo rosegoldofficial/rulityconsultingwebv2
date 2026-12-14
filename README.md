@@ -12,7 +12,17 @@ Podgląd online: **https://rosegoldofficial.github.io/rulityconsultingwebv2/**
 | `c-ciemny.html` | C · Ciemny premium | **wieczorne wnętrze kancelarii**: Bodoni Moda + Hanken Grotesk, granat nocny `#0b1824`, złoto szampańskie `#cdb68a`. Pełnoekranowe zdjęcie z jedną animacją wejścia, usługi rozwijane na kliknięcie, sytuacje „w których pomagamy”, blok o ekspansji DACH, rekomendacje w zakładkach |
 | `d-struktura.html` | D · Struktura | **narzędzia zamiast ozdób**: Archivo w różnych szerokościach, widoczna siatka, sekcje A.1–A.8. Dobór pakietu w hero podświetla kolumnę w pełnej tabeli START / CORE / PRO; orientacyjny test NIS2 (pracownicy, przychody, sektor); siatka 27 państw z kodami |
 
-Każdy wariant ma menu mobilne, widoczny fokus klawiatury, obsługę ustawienia „ogranicz ruch” i był sprawdzony w szerokości 1440 px i 390 px (bez poziomego przewijania).
+Każdy wariant ma menu mobilne, link „Przejdź do treści”, widoczny fokus klawiatury, obsługę ustawienia „ogranicz ruch”, dane strukturalne `LegalService` (JSON-LD), znaczniki Open Graph i przycisk do kalendarza konsultacji (Calendly). Wszystkie były sprawdzone w szerokości 1440 px i 390 px, bez poziomego przewijania i bez błędów w konsoli.
+
+### Elementy interaktywne
+
+| Element | Warianty | Działanie |
+|---|---|---|
+| Mapa 30 rynków | B, C, D | Najechanie, kliknięcie lub klawiatura pokazuje kraj i zakres usług: 27 państw UE – EPR i regulamin; Norwegia, Ukraina, Wielka Brytania – regulamin. W D mapa jest połączona z siatką kodów krajów. Dane konturów: `src/data/europe-map.json` ze starej strony. |
+| Formularz zapytania | A, D | Bez serwera: po wysłaniu otwiera program pocztowy z gotową wiadomością do biuro@rulity.pl. W D temat ustawia się według pakietu z kalkulatora. Docelowo można go podpiąć do CRM (`crmForm` w `content/ustawienia/firma.json`). |
+| Dobór pakietu | D | Przychody i liczba rynków → START / CORE / PRO, podświetlenie kolumny w tabeli. |
+| Test NIS2 | D | Orientacyjna ocena progów (pracownicy, przychody, sektor). |
+| Usługi rozwijane, rekomendacje w zakładkach | C | Przyciski z `aria-expanded` i zakładki obsługiwane strzałkami. |
 
 ## Zawartość każdego wariantu
 
@@ -26,8 +36,9 @@ Wszystkie warianty mają te same treści, w innej kolejności i formie:
 6. Przebieg współpracy w czterech krokach.
 7. Klienci: 16 logotypów i dosłowne fragmenty pisemnych rekomendacji (KKS Lech Poznań, Pompujemy, Lewer, Atmos, Blueberry, MW Shops Group).
 8. Ekosystem Rulity: Rulity Finance i 16 partnerów kancelarii pogrupowanych według kategorii.
-9. Najczęstsze pytania (FAQ).
-10. Kontakt (Michał Foryś, biuro) i stopka z danymi spółki: Rulity Consulting sp. z o.o., ul. Chełmońskiego 22/1, 60-756 Poznań, KRS 0000893846, NIP 7812019625, REGON 388644521, sąd rejestrowy, kapitał zakładowy 5 000 zł.
+9. Publikacje: najnowsze artykuły z rulity.pl (tytuł, data, kategoria, streszczenie w formie „Państwo”); w A także trzy „wybrane sprawy” opisane na podstawie rekomendacji.
+10. Najczęstsze pytania (FAQ).
+11. Kontakt (Michał Foryś, biuro) i stopka z danymi spółki: Rulity Consulting sp. z o.o., ul. Chełmońskiego 22/1, 60-756 Poznań, KRS 0000893846, NIP 7812019625, REGON 388644521, sąd rejestrowy, kapitał zakładowy 5 000 zł.
 
 Ton jest formalny: zwracamy się do odbiorcy per „Państwo”.
 
@@ -63,6 +74,8 @@ Teksty pochodzą z rulity.pl, w wersji przeniesionej już do repozytorium [`rose
 | sytuacje problemowe, porównanie „Zwykle / Z Rulity”, FAQ | `content/strony/glowna.pl.md` |
 | Rulity Finance, partnerzy | `content/uslugi/ksiegowosc-dla-e-commerce-rulity-finance.pl.md`, `content/partnerzy/*.pl.md` |
 | zdjęcia | `public/media/` |
+| publikacje | `content/wiedza/*.pl.md` |
+| mapa Europy | `src/data/europe-map.json`, kody ISO z `content/epr/*.pl.md` |
 | dane spółki i kontakt | `content/ustawienia/firma.json` |
 | logo | `public/brand/logo.svg` (wyrenderowane do PNG) |
 
@@ -72,5 +85,6 @@ Teksty skróciliśmy do formy strony głównej i przepisaliśmy z „Ty” na �
 
 - Test NIS2 w wariancie D jest orientacyjny (progi wielkości i sektor) i tak jest opisany na stronie. Przed publikacją warto, aby prawnik potwierdził jego treść.
 - Wariant B ma w nagłówku datę „grudzień 2026” – przy publikacji należy ją zaktualizować albo usunąć.
+- Wariant A opisuje trzy sprawy (KKS Lech Poznań, Black Tree, VOKO-SMILE) na podstawie rekomendacji. Przed publikacją warto potwierdzić z tymi Klientami zgodę na opis.
 - Cytaty z rekomendacji są dosłownymi fragmentami z rulity.pl. Przed publikacją warto potwierdzić z klientami zgodę na użycie nazwisk.
 - Projekty nie przeszły jeszcze porównania z wzorem `16.SubMarkiRulity/E.RulityFinance` (nie był dostępny przy pracy nad tą wersją).

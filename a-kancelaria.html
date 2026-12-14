@@ -6,6 +6,13 @@
 <title>Rulity Consulting – kancelaria prawna dla e-commerce</title>
 <meta name="description" content="Rulity Consulting sp. z o.o. z Poznania: obsługa prawna e-commerce, doradztwo cross-border, rejestracje EPR w 27 krajach UE i wdrożenie wymogów NIS2.">
 <link rel="icon" href="assets/sygnet.svg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Rulity Consulting – kancelaria prawna dla e-commerce">
+<meta property="og:description" content="Rejestracje EPR w 27 krajach UE, regulaminy sklepów na 30 rynków, ochrona marki na marketplace i wdrożenie NIS2.">
+<meta property="og:image" content="assets/podglad/a-kancelaria.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "Rulity Consulting sp. z o.o.", "alternateName": "Rulity Consulting", "url": "https://rulityconsulting.pl", "logo": "https://rulityconsulting.pl/assets/logo.png", "email": "biuro@rulity.pl", "telephone": "+48 573 569 071", "taxID": "7812019625", "address": {"@type": "PostalAddress", "streetAddress": "ul. Chełmońskiego 22/1", "postalCode": "60-756", "addressLocality": "Poznań", "addressCountry": "PL"}, "areaServed": "Unia Europejska", "sameAs": ["https://pl.linkedin.com/company/rulity-consulting", "https://www.facebook.com/p/Rulity-Consulting-100064927627421/"]}</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -272,9 +279,47 @@ footer .legal{padding-top:26px;display:flex;justify-content:space-between;gap:24
   footer .legal{flex-direction:column}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ---------- cases ---------- */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.case{background:var(--sheet);border:1px solid var(--rule);border-top:3px solid var(--navy);padding:0 32px 26px;display:flex;flex-direction:column}
+.case header{display:flex;justify-content:space-between;font:italic 400 15px/1 var(--serif);color:var(--brass);padding:18px 0;border-bottom:1px solid var(--rule);margin-bottom:22px}
+.case h3{font-family:var(--display);font-size:27px;line-height:1.15}
+.case .topic{font-size:14.5px;color:var(--muted);margin:6px 0 18px}
+.case dl{flex:1}
+.case dt{font:italic 400 15.5px/1.3 var(--serif);color:var(--navy);margin-top:14px}
+.case dd{font-size:15px;line-height:1.6;color:#3c4852;margin-top:4px}
+.case dd.res{color:var(--ink);font-weight:600}
+.case .src{margin-top:22px;padding-top:14px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+/* ---------- publications ---------- */
+.pubs{list-style:none;border-top:2px solid var(--navy)}
+.pubs li{display:grid;grid-template-columns:160px 1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.pubs time{font:italic 400 17px/1.5 var(--serif);color:var(--brass)}
+.pubs .cat{display:block;font-size:13.5px;color:var(--muted);margin-bottom:4px}
+.pubs a{font:400 23px/1.3 var(--display);color:var(--navy)}
+.pubs p{color:var(--muted);font-size:15.5px;margin-top:6px;max-width:44em}
+/* ---------- letter form ---------- */
+.letterform{margin-top:72px;background:var(--paper);border:1px solid var(--rule);padding:56px 60px;position:relative}
+.letterform .lh{display:grid;grid-template-columns:1fr auto;gap:30px;padding-bottom:26px;border-bottom:2px solid var(--navy);margin-bottom:30px}
+.letterform .lh p{font:400 16px/1.6 var(--serif);color:var(--muted)}
+.letterform .lh b{display:block;font:400 26px/1.2 var(--display);color:var(--navy)}
+.lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px}
+.lf-grid .full{grid-column:1/-1}
+.lf-grid label{display:block;font:italic 400 16px/1.3 var(--serif);color:var(--navy);margin-bottom:6px}
+.lf-grid input,.lf-grid select,.lf-grid textarea{width:100%;font:400 16px/1.4 var(--sans);color:var(--ink);background:var(--sheet);border:0;border-bottom:1px solid var(--navy);padding:12px 4px;border-radius:0}
+.lf-grid textarea{min-height:130px;resize:vertical;border:1px solid var(--rule);border-bottom:1px solid var(--navy);padding:12px}
+.lf-grid input:focus,.lf-grid select:focus,.lf-grid textarea:focus{outline:2px solid var(--brass);outline-offset:2px}
+.lf-foot{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:30px;flex-wrap:wrap}
+.lf-foot p{font-size:14px;color:var(--muted);max-width:40em}
+
+.cal{margin-left:12px}
+@media (max-width:1040px){.cases{grid-template-columns:1fr}.letterform{padding:40px 28px}.letterform .lh{grid-template-columns:1fr}}
+@media (max-width:620px){.pubs li{grid-template-columns:1fr;gap:6px}.lf-grid{grid-template-columns:1fr}.cal{margin:12px 0 0}}
+.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:16px;top:16px;z-index:100;padding:10px 16px;background:#fff;color:#0e1c2a;font-weight:600;outline:2px solid #1a3c58}
 </style>
 </head>
 <body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
 
 <div class="topbar"><div class="wrap">
   <span><a href="tel:+48573569071">+48 573 569 071</a>&emsp;<a href="mailto:biuro@rulity.pl">biuro@rulity.pl</a></span>
@@ -294,7 +339,7 @@ footer .legal{padding-top:26px;display:flex;justify-content:space-between;gap:24
   </nav>
 </div></header>
 
-<main>
+<main id="tresc">
 
 <section class="hero">
   <div class="wrap">
@@ -573,6 +618,48 @@ footer .legal{padding-top:26px;display:flex;justify-content:space-between;gap:24
   </div>
 </div></section>
 
+<section class="sec" id="sprawy" style="padding-top:0"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="label">Wybrane sprawy</span><h2>Jak prowadzimy sprawy naszych Klientów</h2></div>
+    <p>Trzy przykłady z praktyki kancelarii, opisane na podstawie pisemnych rekomendacji Klientów.</p>
+  </div>
+  <div class="cases">
+    <article class="case">
+      <header><span>Sprawa 1</span><span>17.02.2026</span></header>
+      <h3>KKS Lech Poznań S.A.</h3>
+      <p class="topic">Ochrona własności intelektualnej</p>
+      <dl>
+        <dt>Stan faktyczny</dt><dd>Na platformach e-commerce pojawiały się oferty naruszające prawa do oznaczeń i identyfikacji Klubu. Naruszenia wykryliśmy sami w ramach monitoringu – zanim Klub zgłosił problem.</dd>
+        <dt>Działania</dt><dd>Przeanalizowaliśmy oferty pod kątem prawa własności przemysłowej i nieuczciwej konkurencji, a następnie zgłaszaliśmy je do usunięcia na platformach marketplace.</dd>
+        <dt>Rezultat</dt><dd class="res">Ograniczenie skali nieuprawnionego obrotu produktami naruszającymi prawa Klubu.</dd>
+      </dl>
+      <p class="src">Opis na podstawie pisemnej rekomendacji Klienta</p>
+    </article>
+    <article class="case">
+      <header><span>Sprawa 2</span><span>25.04.2025</span></header>
+      <h3>Black Tree Jarosław Dziedzic</h3>
+      <p class="topic">Znak towarowy i dofinansowanie</p>
+      <dl>
+        <dt>Stan faktyczny</dt><dd>Firma chciała zastrzec swój znak towarowy i jednocześnie pozyskać dofinansowanie, bez samodzielnego przechodzenia przez formalności.</dd>
+        <dt>Działania</dt><dd>Poprowadziliśmy zgłoszenie znaku towarowego i formalności związane z dofinansowaniem, z regularnym raportowaniem postępów.</dd>
+        <dt>Rezultat</dt><dd class="res">Wszystkie formalności przeszły płynnie i bez obciążania Klienta.</dd>
+      </dl>
+      <p class="src">Opis na podstawie pisemnej rekomendacji Klienta</p>
+    </article>
+    <article class="case">
+      <header><span>Sprawa 3</span><span>28.10.2025</span></header>
+      <h3>VOKO-SMILE Marta Smolarczyk</h3>
+      <p class="topic">Ochrona ofert na Allegro</p>
+      <dl>
+        <dt>Stan faktyczny</dt><dd>Konkurencja podpinała się pod oferty firmy na Allegro, a firma nie miała jeszcze narzędzi do ochrony swoich ofert.</dd>
+        <dt>Działania</dt><dd>Założyliśmy konto w programie WOP (Allegro) i przeprowadziliśmy odpięcie nieuprawnionych ofert konkurencji.</dd>
+        <dt>Rezultat</dt><dd class="res">Skuteczne odpięcie ofert konkurencji i ochrona ofert na Allegro.</dd>
+      </dl>
+      <p class="src">Opis na podstawie pisemnej rekomendacji Klienta</p>
+    </article>
+  </div>
+</div></section>
+
 <section class="sec" id="ekosystem" style="padding-top:0"><div class="wrap">
   <div class="sec-head">
     <div><span class="label">Ekosystem Rulity</span><h2>Prawo, księgowość i sprawdzeni partnerzy</h2></div>
@@ -625,13 +712,26 @@ footer .legal{padding-top:26px;display:flex;justify-content:space-between;gap:24
   </div>
 </div></section>
 
+<section class="sec" id="publikacje" style="padding-top:0"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="label">Publikacje</span><h2>Z ostatnich publikacji kancelarii</h2></div>
+    <p>Omawiamy przepisy, które dotyczą sprzedaży online: od GPSR i EPR po ochronę marki i windykację.</p>
+  </div>
+  <ul class="pubs">
+      <li><time datetime="2026-12-07">07.12.2026</time><div><span class="cat">Windykacja</span><a aria-disabled="true" title="Podstrona w przygotowaniu">Windykacja należności B2B – jak odzyskać pieniądze od kontrahenta?</a><p>Wezwanie do zapłaty, odsetki i postępowanie sądowe: kolejne kroki, gdy kontrahent nie płaci faktury.</p></div></li>
+      <li><time datetime="2026-12-01">01.12.2026</time><div><span class="cat">Znaki towarowe</span><a aria-disabled="true" title="Podstrona w przygotowaniu">Jak zarejestrować markę w Polsce i UE przed ekspansją e-commerce?</a><p>Weryfikacja dostępności nazwy i logo, procedura zgłoszenia oraz ochrona marki na Amazonie i Allegro.</p></div></li>
+      <li><time datetime="2026-11-23">23.11.2026</time><div><span class="cat">Bezpieczeństwo produktów</span><a aria-disabled="true" title="Podstrona w przygotowaniu">GPSR w sklepie internetowym – jakie obowiązki ma sprzedawca i importer?</a><p>Wymagania rozporządzenia GPSR, oznakowanie produktów i konsekwencje naruszeń.</p></div></li>
+      <li><time datetime="2026-11-16">16.11.2026</time><div><span class="cat">Ochrona marki</span><a aria-disabled="true" title="Podstrona w przygotowaniu">Nieuczciwe wykorzystanie kodu EAN na Allegro – jak chronić własne oferty?</a><p>Kiedy użycie cudzego kodu EAN jest naruszeniem i jak skutecznie zgłosić błędne oferty.</p></div></li>
+  </ul>
+</div></section>
+
 <section class="sec contact" id="kontakt"><div class="wrap">
   <div class="contact-grid">
     <div>
       <span class="label">Kontakt</span>
       <h2>Zapraszamy na bezpłatną konsultację</h2>
       <p class="lede">W ciągu 30 minut wskażemy, które obowiązki dotyczą Państwa firmy i od czego należy zacząć.</p>
-      <a class="btn btn-solid" href="mailto:biuro@rulity.pl?subject=Bezp%C5%82atna%20konsultacja">Napisz do kancelarii</a>
+      <a class="btn btn-solid" href="#pismo">Napisz zapytanie</a><a class="btn btn-line cal" href="https://calendly.com/d/d3sf-pzw-vzc/konsultacja-brand-protection" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a>
       <div class="people">
         <div class="person"><span class="mono" aria-hidden="true">MF</span><div><b>Michał Foryś</b><span>Dyrektor Działu Rozwoju – konsultacje i pakiety</span><a href="mailto:m.forys@rulity.pl">m.forys@rulity.pl</a><br><a href="tel:+48609555023">+48 609 555 023</a></div></div>
         <div class="person"><span class="mono" aria-hidden="true">WN</span><div><b>Wojciech Norek</b><span>Prawnik, CEO – umowy i spory</span><a href="mailto:biuro@rulity.pl">biuro@rulity.pl</a></div></div>
@@ -646,6 +746,24 @@ footer .legal{padding-top:26px;display:flex;justify-content:space-between;gap:24
       </dl>
     </div>
   </div>
+  <form class="letterform" id="pismo" data-mailto novalidate>
+    <div class="lh">
+      <div><b>Zapytanie do kancelarii</b><p>Do: Rulity Consulting sp. z o.o., ul. Chełmońskiego 22/1, 60-756 Poznań</p></div>
+      <p>Pierwsza konsultacja jest bezpłatna.</p>
+    </div>
+    <div class="lf-grid">
+      <div><label for="a-osoba">Imię i nazwisko</label><input id="a-osoba" name="osoba" autocomplete="name" required></div>
+      <div><label for="a-firma">Firma</label><input id="a-firma" name="firma" autocomplete="organization"></div>
+      <div><label for="a-email">Adres e-mail</label><input id="a-email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="a-tel">Telefon</label><input id="a-tel" name="telefon" type="tel" autocomplete="tel"></div>
+      <div class="full"><label for="a-temat">Dotyczy</label><select id="a-temat" name="temat"><option>Bezpłatna konsultacja</option><option>Pakiet START</option><option>Pakiet CORE</option><option>Pakiet PRO</option><option>Rejestracje EPR</option><option>Ochrona marki na marketplace</option><option>NIS2 i cyberbezpieczeństwo</option><option>Ekspansja na rynek niemiecki</option><option>Inna sprawa</option></select></div>
+      <div class="full"><label for="a-tresc">Treść zapytania</label><textarea id="a-tresc" name="tresc" placeholder="Na jakich rynkach i kanałach sprzedają Państwo i czego dotyczy sprawa?"></textarea></div>
+    </div>
+    <div class="lf-foot">
+      <p data-form-note>Po kliknięciu otworzy się Państwa program pocztowy z gotową wiadomością do biuro@rulity.pl.</p>
+      <button class="btn btn-solid" type="submit">Przygotuj wiadomość</button>
+    </div>
+  </form>
 </div></section>
 
 </main>
@@ -681,6 +799,21 @@ footer .legal{padding-top:26px;display:flex;justify-content:space-between;gap:24
 (function(){
   var h=document.querySelector('header.site'),b=h.querySelector('.menu-btn');
   b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Zamknij':'Menu';});
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();if(!f.reportValidity())return;
+      var g=function(n){var el=f.elements[n];return el?String(el.value||'').trim():''};
+      var topic=g('temat')||'Konsultacja',firma=g('firma');
+      var body=['Imię i nazwisko: '+g('osoba'),'Firma: '+firma,'E-mail: '+g('email'),'Telefon: '+g('telefon'),'Temat: '+topic,'','Wiadomość:',g('tresc')].join('\n');
+      var s='Zapytanie: '+topic+(firma?' – '+firma:'');
+      location.href='mailto:biuro@rulity.pl?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(body);
+      var n=f.querySelector('[data-form-note]');if(n)n.textContent='Program pocztowy powinien otworzyć się z gotową wiadomością. Jeśli tak się nie stało, prosimy napisać na biuro@rulity.pl.';
+    });
+  });
 })();
 </script>
 </body>
