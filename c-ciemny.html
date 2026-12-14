@@ -5,756 +5,494 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rulity Consulting – kancelaria prawna dla e-commerce</title>
 <meta name="description" content="Rulity Consulting sp. z o.o. z Poznania: obsługa prawna e-commerce, doradztwo cross-border, rejestracje EPR w 27 krajach UE i wdrożenie wymogów NIS2.">
-<meta name="theme-color" content="#0b1824">
-<link rel="icon" href="assets/sygnet-white.svg">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pl_PL">
+<meta name="theme-color" content="#1a3c58">
+<meta property="og:type" content="website"><meta property="og:locale" content="pl_PL">
 <meta property="og:title" content="Rulity Consulting – kancelaria prawna dla e-commerce">
 <meta property="og:description" content="Rejestracje EPR w 27 krajach UE, regulaminy sklepów na 30 rynków, ochrona marki na marketplace i wdrożenie NIS2.">
 <meta property="og:image" content="assets/podglad/c-ciemny.webp">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "Rulity Consulting sp. z o.o.", "alternateName": "Rulity Consulting", "url": "https://rulityconsulting.pl", "logo": "https://rulityconsulting.pl/assets/logo.png", "email": "biuro@rulity.pl", "telephone": "+48 573 569 071", "taxID": "7812019625", "address": {"@type": "PostalAddress", "streetAddress": "ul. Chełmońskiego 22/1", "postalCode": "60-756", "addressLocality": "Poznań", "addressCountry": "PL"}, "areaServed": "Unia Europejska", "sameAs": ["https://pl.linkedin.com/company/rulity-consulting", "https://www.facebook.com/p/Rulity-Consulting-100064927627421/"]}</script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/sygnet.svg">
+<link rel="preload" href="assets/ds/modern/fonts/Archivo-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "Rulity Consulting sp. z o.o.", "url": "https://rulityconsulting.pl", "email": "biuro@rulity.pl", "telephone": "+48 573 569 071", "taxID": "7812019625", "address": {"@type": "PostalAddress", "streetAddress": "ul. Chełmońskiego 22/1", "postalCode": "60-756", "addressLocality": "Poznań", "addressCountry": "PL"}, "areaServed": "Unia Europejska", "sameAs": ["https://pl.linkedin.com/company/rulity-consulting", "https://www.facebook.com/p/Rulity-Consulting-100064927627421/"]}</script>
 <style>
-:root{
-  --night:#0b1824; --night-2:#0f2030; --panel:#142a3e; --line:rgba(214,226,238,.13); --line-2:rgba(214,226,238,.24);
-  --text:#edf1f5; --soft:#aebdcb; --dim:#7d90a3; --gold:#cdb68a; --gold-2:#e2d0ad; --ice:#a9c6e8;
-  --display:"Bodoni Moda",Didot,"Times New Roman",serif; --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
-}
+@font-face{font-family:"Archivo";src:url(assets/ds/modern/fonts/Archivo-Regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Archivo";src:url(assets/ds/modern/fonts/Archivo-Medium.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Archivo";src:url(assets/ds/modern/fonts/Archivo-SemiBold.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Archivo";src:url(assets/ds/modern/fonts/Archivo-Bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+
+:root{--ink:#1a3c58;--ink-2:#214c70;--navy-accent:#1e3a8a;--blue:#2563eb;--muted:#4a6278;--paper:#f3f8fc;--ice:#d7e6f3;--kicker:#93b9f5;
+--red:#B3261E;--grey:#62778b;--grey-ring:#9fb3c6;--line:rgba(215,230,243,.22);--line2:rgba(255,255,255,.35);--r-panel:40px;--r-card:24px;--gap:28px;--f:"Archivo",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{background:var(--night);scroll-behavior:smooth;scroll-padding-top:90px}
-body{background:var(--night);color:var(--text);font:400 17px/1.68 var(--sans);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;background:var(--ink)}
+body{font:400 17px/1.5 var(--f);color:#fff;background:linear-gradient(180deg,var(--ink),var(--ink-2));-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 a[aria-disabled]{text-decoration:none;cursor:default}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
-h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.06;letter-spacing:-.022em}
-h2{font-size:clamp(38px,4.6vw,62px)}
-.sub{color:var(--gold);font:italic 400 19px/1.3 var(--display);display:block;margin-bottom:18px}
-.lead{color:var(--soft);font-size:18.5px;max-width:34em;font-weight:300}
-.sec{padding:130px 0}
-.head{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:end;margin-bottom:68px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:17px 30px;font:500 15px/1 var(--sans);letter-spacing:.02em;text-decoration:none;border-radius:2px;transition:background-color .25s,border-color .25s,color .25s}
-.btn-gold{background:var(--gold);color:#132130}
-.btn-gold:hover{background:var(--gold-2)}
-.btn-ghost{border:1px solid var(--line-2);color:var(--text)}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2)}
+b,strong{font-weight:700}
+:focus-visible{outline:3px solid var(--kicker);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:16px;top:16px;z-index:99;background:#fff;color:var(--ink);padding:10px 16px;border-radius:999px}
+.wrap{max-width:1216px;margin:0 auto;padding:0 64px}
+.kick{font:700 13px/1.2 var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--kicker)}
+.light .kick{color:var(--blue)}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.08}
+h2{font-size:clamp(32px,3.6vw,48px);margin-top:12px}
+.lead{color:var(--ice);font-size:19px;max-width:36em}
+.lead b{color:#fff}
+.sec{padding:110px 0 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:44px}
+.sec-head>*{min-width:0}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;font:600 15px/1 var(--f);text-decoration:none;white-space:nowrap}
+.pill-blue{background:var(--blue);color:#fff}.pill-blue:hover{background:var(--navy-accent)}
+.pill-line{border:1px solid var(--line2);color:#fff}.pill-line:hover{border-color:#fff}
+.pill-tag{border:1px solid var(--line2);color:#fff;padding:7px 14px;font-weight:500;font-size:13px}
+.pill-cat{background:var(--ink);color:#fff;padding:8px 14px;font-size:13px}
+.wcard{background:#fff;color:var(--ink);border-radius:var(--r-card);padding:36px}
+.wcard p,.wcard li{color:var(--muted)}
+.ocard{border:1px solid var(--line2);border-radius:var(--r-card);padding:32px}
 
-/* ---------- header ---------- */
-header.site{position:fixed;top:0;left:0;right:0;z-index:40;transition:background-color .3s,border-color .3s;border-bottom:1px solid transparent}
-header.site.solid{background:rgba(11,24,36,.92);backdrop-filter:blur(10px);border-bottom-color:var(--line)}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:88px}
-header.site img{height:42px;width:auto}
-.nav{display:flex;align-items:center;gap:34px;font-size:15px;color:var(--soft)}
-.nav .btn{padding:12px 20px;font-size:14px}
-.menu-btn{display:none;background:none;border:1px solid var(--line-2);color:var(--text);padding:10px 16px;font:500 14px/1 var(--sans);cursor:pointer;border-radius:2px}
+/* ---- nagłówek ---- */
+header.top{position:sticky;top:0;z-index:30;background:linear-gradient(180deg,var(--ink),var(--ink-2));border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:28px;height:84px}
+header.top .logo{flex:none}
+header.top .logo img{height:44px;width:auto;max-width:none}
+header.top nav{display:flex;gap:26px;margin-left:auto;font-size:15px;font-weight:500}
+.menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line2);color:#fff;border-radius:999px;padding:9px 16px;font:600 14px/1 var(--f);cursor:pointer}
 
-/* ---------- hero ---------- */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
-.hero-bg{position:absolute;inset:0}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:62% 40%;transform:scale(1.06);animation:settle 2.4s cubic-bezier(.2,.7,.2,1) forwards;filter:saturate(.7) brightness(.72)}
-.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,24,36,.96) 0%,rgba(11,24,36,.78) 42%,rgba(11,24,36,.25) 100%),linear-gradient(0deg,var(--night) 0%,rgba(11,24,36,0) 40%)}
-.hero .wrap{position:relative;width:100%;padding-top:180px;padding-bottom:70px}
-.hero h1{font-size:clamp(52px,7.4vw,112px);max-width:11.5em;line-height:1}
-.hero h1 .ln{display:block;opacity:0;transform:translateY(24px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
-.hero h1 .ln:nth-child(2){animation-delay:.12s}
-.hero h1 .ln:nth-child(3){animation-delay:.24s;font-style:italic;color:var(--gold-2)}
-.hero .lead{margin-top:34px;opacity:0;animation:fade 1s .5s forwards}
-.hero .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:42px;opacity:0;animation:fade 1s .65s forwards}
-.hero-facts{display:grid;grid-template-columns:repeat(3,1fr) 1.2fr;margin-top:96px;border-top:1px solid var(--line-2);opacity:0;animation:fade 1s .8s forwards}
-.hero-facts div{padding:24px 24px 0 0}
-.hero-facts div+div{padding-left:24px;border-left:1px solid var(--line)}
-.hero-facts b{font:400 44px/1 var(--display);color:var(--text)}
-.hero-facts span{display:block;font-size:14.5px;color:var(--soft);margin-top:8px;max-width:16em}
-.hero-facts .q{font:italic 400 17px/1.45 var(--display);color:var(--soft)}
-.hero-facts .q small{display:block;font:400 13px/1.4 var(--sans);color:var(--dim);margin-top:8px;font-style:normal}
-@keyframes settle{to{transform:scale(1)}}
-@keyframes rise{to{opacity:1;transform:none}}
-@keyframes fade{to{opacity:1}}
+/* ---- hero: master ze zdjęciem ---- */
+.photo{position:relative;max-width:1340px;margin:0 auto}
+.photo img{width:100%;aspect-ratio:21/8;object-fit:cover;object-position:50% 55%}
+.photo .pill-cat{position:absolute;left:24px;top:24px}
+.hpanel{position:relative;overflow:hidden;max-width:1340px;margin:-60px auto 0;background:linear-gradient(180deg,var(--ink),var(--ink-2));border-radius:var(--r-panel) var(--r-panel) 0 0;padding:64px 0 0}
+.hpanel .sygnet{position:absolute;right:-150px;top:40px;width:520px;opacity:.75;transform:rotate(14.88deg);filter:blur(2.5px);pointer-events:none}
+.hgrid{position:relative;display:grid;grid-template-columns:8fr 4fr;gap:56px;align-items:end}
+.hgrid>*{min-width:0}
+.hero h1{font-size:clamp(44px,5.6vw,76px);line-height:1.03;margin:16px 0 22px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid var(--line)}
+.nums div{padding:26px 24px 0 0}
+.nums div+div{padding-left:24px;border-left:1px solid var(--line)}
+.nums b{font-size:56px;letter-spacing:-.02em;line-height:1;display:block}
+.nums span{display:block;color:var(--ice);font-size:15px;margin-top:8px}
+.quote-mini{border-left:3px solid var(--kicker);padding-left:20px;color:var(--ice);font-size:16px}
+.quote-mini b{color:#fff;display:block;font-size:19px;line-height:1.35;margin-bottom:8px}
 
-/* ---------- services accordion ---------- */
-.svc{border-top:1px solid var(--line-2)}
-.svc-item{border-bottom:1px solid var(--line-2)}
-.svc-item button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:90px 1fr auto;align-items:center;gap:24px;padding:36px 0}
-.svc-item button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-.svc-item .n{font:italic 400 20px/1 var(--display);color:var(--gold)}
-.svc-item .t{font:400 clamp(30px,3.6vw,48px)/1.1 var(--display);transition:color .25s}
-.svc-item button:hover .t{color:var(--gold-2)}
-.svc-item .pm{width:46px;height:46px;border:1px solid var(--line-2);border-radius:50%;position:relative;transition:transform .35s,border-color .25s}
-.svc-item .pm::before,.svc-item .pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1px;background:var(--text);transform:translate(-50%,-50%)}
-.svc-item .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .35s}
-.svc-item.open .pm{border-color:var(--gold)}
-.svc-item.open .pm::after{transform:translate(-50%,-50%) rotate(0)}
-.svc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
-.svc-item.open .svc-body{grid-template-rows:1fr}
-.svc-body>div{overflow:hidden}
-.svc-inner{display:grid;grid-template-columns:90px 4fr 7fr;gap:24px;padding:0 0 44px}
-.svc-inner .lead{grid-column:2;font-size:17px}
-.svc-inner .cols{grid-column:3;display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.svc-inner h4{font:italic 400 18px/1.3 var(--display);color:var(--gold);margin-bottom:10px}
-.svc-inner ul{list-style:none}
-.svc-inner li{font-size:15.5px;color:var(--text);padding:8px 0;border-top:1px solid var(--line)}
-.svc-inner .more{grid-column:2;align-self:end;font-size:14px;color:var(--ice);text-decoration:none;border-bottom:1px solid rgba(169,198,232,.4);justify-self:start}
+/* ---- usługi: rozwijane ---- */
+.acc{border-top:1px solid var(--line)}
+.acc-it{border-bottom:1px solid var(--line)}
+.acc-it>button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:72px 1fr auto;gap:22px;align-items:center;padding:30px 0}
+.acc-it>button:focus-visible{outline:3px solid var(--kicker);outline-offset:4px}
+.acc-it .t{font-size:clamp(26px,3vw,38px);font-weight:700;letter-spacing:-.02em}
+.acc-it .pm{width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);position:relative;transition:transform .3s,background-color .2s}
+.acc-it .pm::before,.acc-it .pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:#fff;transform:translate(-50%,-50%)}
+.acc-it .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
+.acc-it.open .pm{background:var(--blue);border-color:var(--blue)}
+.acc-it.open .pm::after{transform:translate(-50%,-50%)}
+.acc-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.acc-it.open .acc-b{grid-template-rows:1fr}
+.acc-b>div{overflow:hidden}
+.acc-in{display:grid;grid-template-columns:72px 4fr 7fr;gap:22px;padding-bottom:36px}
+.acc-in>p{grid-column:2;color:var(--ice);font-size:17px}
+.acc-in .cols{grid-column:3;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.acc-in h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--kicker);margin-bottom:10px}
+.acc-in ul{list-style:none}
+.acc-in li{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:15.5px;color:#fff}
+.acc-in li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--kicker);margin-top:7px}
 
-/* ---------- problems ---------- */
-.problems{background:var(--night-2)}
-.prob{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-2)}
-.prob div{padding:34px 34px 38px 0;border-bottom:1px solid var(--line)}
-.prob div:not(:nth-child(3n+1)){padding-left:34px;border-left:1px solid var(--line)}
-.prob h3{font-size:25px;line-height:1.2;margin-bottom:12px}
-.prob p{color:var(--soft);font-size:15.5px}
+/* ---- sytuacje: lista z ikoną ---- */
+.sit{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+.sit .ocard{display:flex;flex-direction:column;gap:14px}
+.sit h3{font-size:21px}
+.sit p{color:var(--ice);font-size:15.5px}
 
-/* ---------- germany feature ---------- */
-.de{display:grid;grid-template-columns:6fr 5fr;gap:0;background:var(--panel);border:1px solid var(--line)}
-.de figure{position:relative;min-height:520px}
-.de figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) brightness(.85)}
-.de figure figcaption{position:absolute;left:24px;bottom:20px;font:italic 400 15px/1.3 var(--display);color:#e8eef4;text-shadow:0 1px 8px rgba(0,0,0,.5)}
-.de-text{padding:60px 56px}
-.de-text h2{font-size:clamp(34px,3.4vw,48px);margin-bottom:20px}
-.de-text p{color:var(--soft);font-size:16.5px}
-.de-text ol{list-style:none;counter-reset:d;margin:28px 0 34px}
-.de-text li{counter-increment:d;display:grid;grid-template-columns:44px 1fr;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
-.de-text li::before{content:counter(d);font:italic 400 19px/1.3 var(--display);color:var(--gold)}
+/* ---- DACH: karta ze zdjęciem ---- */
+.dach{display:grid;grid-template-columns:7fr 5fr;gap:var(--gap);align-items:stretch}
+.dach>*{min-width:0}
+.ph-card{border-radius:var(--r-card);overflow:hidden;background:var(--ink-2)}
+.ph-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.ph-card .pnl{position:relative;margin-top:-40px;background:linear-gradient(180deg,var(--ink),var(--ink-2));border-radius:var(--r-panel) var(--r-panel) 0 0;padding:36px 36px 34px}
+.ph-card .pnl h3{font-size:30px;margin-top:10px}
+.ph-card .pnl p{color:var(--ice);margin-top:10px}
+.steps{display:grid;gap:14px;align-content:start}
+.steps .wcard{padding:22px 26px;display:flex;gap:18px;align-items:center}
+.steps .n{flex:none;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps b{display:block;font-size:17px}
+.steps span{color:var(--muted);font-size:14.5px}
 
-/* ---------- NIS2 ---------- */
-.nis-grid{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:start}
-.nis-date{border:1px solid var(--line-2);padding:40px 36px}
-.nis-date small{font-size:14px;color:var(--dim)}
-.nis-date b{display:block;font:400 clamp(56px,6vw,84px)/1 var(--display);color:var(--gold-2);margin:12px 0 10px;letter-spacing:-.02em}
-.nis-date p{color:var(--soft);font-size:15.5px}
-.ent{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-2);border:1px solid var(--line-2);margin-top:24px}
-.ent div{background:var(--night);padding:22px 22px 24px}
-.ent b{font:italic 400 21px/1.2 var(--display);display:block;margin-bottom:6px}
-.ent span{font-size:14.5px;color:var(--soft)}
-.req{list-style:none}
-.req li{display:grid;grid-template-columns:110px 1fr;gap:24px;padding:26px 0;border-top:1px solid var(--line-2)}
-.req li:last-child{border-bottom:1px solid var(--line-2)}
-.req .v{font:400 34px/1 var(--display);color:var(--gold-2)}
-.req h3{font:500 18px/1.35 var(--sans);margin-bottom:4px}
-.req p{font-size:15.5px;color:var(--soft)}
-.fines{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:24px;margin-top:70px}
-.fines div{border-top:1px solid var(--gold);padding-top:24px}
-.fines small{font-size:14px;color:var(--dim)}
-.fines b{display:block;font:400 40px/1.1 var(--display);margin:10px 0 8px}
-.fines p{font-size:15px;color:var(--soft)}
-
-/* ---------- packages ---------- */
-.packages{background:var(--night-2)}
-.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
-.pk article{border:1px solid var(--line-2);padding:44px 38px 38px;display:flex;flex-direction:column;background:var(--night)}
-.pk article.core{background:linear-gradient(170deg,#1d3d59 0%,#152f46 60%,#11273a 100%);border-color:var(--gold);transform:translateY(-16px);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
-.pk .tag{font:italic 400 16px/1 var(--display);color:var(--gold);margin-bottom:14px;min-height:16px}
-.pk h3{font-size:50px;letter-spacing:.04em}
-.pk .aud{color:var(--soft);margin-top:8px;font-size:15.5px}
-.pk .resp{margin:28px 0 20px;padding:18px 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);display:flex;justify-content:space-between;align-items:baseline}
-.pk .resp span{font-size:14px;color:var(--dim)}
-.pk .resp b{font:400 26px/1 var(--display)}
-.pk ul{list-style:none;flex:1}
-.pk li{padding:9px 0 9px 24px;position:relative;font-size:15.5px;line-height:1.5}
-.pk li::before{content:"";position:absolute;left:0;top:19px;width:11px;height:1px;background:var(--gold)}
-.pk li.plus{color:var(--gold-2)}
-.pk .btn{margin-top:32px}
-.pk-note{margin-top:34px;color:var(--dim);font-size:14px}
-
-/* ---------- references ---------- */
-.logos{display:grid;grid-template-columns:repeat(8,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:96px}
-.logos div{background:#e9eef3;height:88px;display:flex;align-items:center;justify-content:center;padding:18px}
-.logos img{max-height:32px;width:auto;filter:grayscale(1);opacity:.8;mix-blend-mode:multiply}
-.refs{display:grid;grid-template-columns:4fr 8fr;gap:72px;align-items:start}
-.tabs{display:flex;flex-direction:column;border-top:1px solid var(--line-2)}
-.tabs button{all:unset;box-sizing:border-box;cursor:pointer;padding:20px 0;border-bottom:1px solid var(--line-2);display:flex;justify-content:space-between;gap:12px;color:var(--soft);font-size:16px;transition:color .2s}
-.tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.tabs button[aria-selected="true"]{color:var(--text)}
-.tabs button[aria-selected="true"]::after{content:"";width:28px;height:1px;background:var(--gold);align-self:center}
-.panel blockquote{font:400 clamp(26px,2.8vw,38px)/1.36 var(--display)}
-.panel blockquote::before{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-bottom:30px}
-.panel .by{margin-top:30px;display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
-.panel .by b{font-weight:500}
-.panel .by span{color:var(--soft);font-size:15px}
-.panel .by em{color:var(--dim);font-size:14px;font-style:normal}
-.panel[hidden]{display:none}
-.panel:not([hidden]){animation:fade .5s}
-
-/* ---------- ecosystem ---------- */
-.eco{display:grid;grid-template-columns:5fr 7fr;gap:0;border:1px solid var(--line-2)}
-.eco-fin{padding:52px 48px;background:var(--panel)}
-.eco-fin h3{font-size:42px;margin-bottom:14px}
-.eco-fin p{color:var(--soft);font-size:16px;margin-bottom:22px}
-.eco-fin ul{list-style:none}
-.eco-fin li{padding:9px 0;border-top:1px solid var(--line);font-size:15.5px}
-.eco-fin .more{display:inline-block;margin-top:24px;font-size:14px;color:var(--ice);border-bottom:1px solid rgba(169,198,232,.4)}
-.eco-p{padding:52px 48px}
-.eco-p h3{font:italic 400 22px/1.2 var(--display);color:var(--gold);margin-bottom:18px}
-.eco-p dl div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
-.eco-p dt{color:var(--dim)}
-
-/* ---------- FAQ ---------- */
-.faq{display:grid;grid-template-columns:4fr 8fr;gap:80px}
-.faq details{border-top:1px solid var(--line-2)}
-.faq details:last-child{border-bottom:1px solid var(--line-2)}
-.faq summary{list-style:none;cursor:pointer;padding:26px 56px 26px 0;position:relative;font:400 22px/1.35 var(--display)}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";position:absolute;right:8px;top:34px;width:11px;height:11px;border-right:1px solid var(--gold);border-bottom:1px solid var(--gold);transform:rotate(45deg);transition:transform .3s}
-.faq details[open] summary::after{transform:rotate(-135deg);top:40px}
-.faq details p{padding:0 56px 28px 0;color:var(--soft);font-size:16px}
-
-/* ---------- CTA ---------- */
-.cta{position:relative;overflow:hidden;text-align:center;padding:150px 0}
-.cta::before{content:"";position:absolute;inset:0;background:url(assets/sygnet-white.svg) no-repeat center/520px;opacity:.035}
-.cta .wrap{position:relative}
-.cta h2{font-size:clamp(44px,5.6vw,78px);max-width:13em;margin:0 auto 24px}
-.cta h2 em{color:var(--gold-2)}
-.cta .lead{margin:0 auto}
-.cta .actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:44px}
-.person{display:inline-flex;gap:18px;align-items:center;text-align:left;margin-top:64px;padding:18px 26px 18px 18px;border:1px solid var(--line-2)}
-.person .m{width:54px;height:54px;border-radius:50%;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;font:400 19px/1 var(--display);color:var(--gold-2)}
-.person b{font-weight:500;display:block}
-.person span{color:var(--soft);font-size:14.5px}
-.person a{color:var(--ice);text-decoration:none}
-
-/* ---------- footer ---------- */
-footer{border-top:1px solid var(--line);padding:76px 0 36px;font-size:14.5px;color:var(--soft)}
-footer .cols{display:grid;grid-template-columns:5fr 2fr 3fr 3fr;gap:48px}
-footer img{height:40px;width:auto;margin-bottom:22px}
-footer h4{font:italic 400 17px/1 var(--display);color:var(--gold);margin-bottom:16px}
-footer ul{list-style:none}
-footer li{padding:4px 0}
-footer .bot{margin-top:60px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:13px;color:var(--dim)}
-
-@media (max-width:1060px){
-  .menu-btn{display:block}
-  .nav{display:none;position:absolute;top:88px;left:0;right:0;background:var(--night);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:6px 40px 24px}
-  .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
-  .nav .btn{margin-top:16px;border-bottom:0}
-  header.site.open .nav{display:flex}
-  header.site.open{background:var(--night)}
-  .head,.nis-grid,.refs,.faq,.de,.eco{grid-template-columns:1fr;gap:40px}
-  .de{gap:0}.de figure{min-height:320px}
-  .hero-facts{grid-template-columns:1fr 1fr;row-gap:28px}
-  .hero-facts div:nth-child(3){border-left:0;padding-left:0}
-  .prob,.pk,.fines{grid-template-columns:1fr}
-  .prob div:not(:nth-child(3n+1)){padding-left:0;border-left:0}
-  .pk article.core{transform:none}
-  .svc-inner{grid-template-columns:1fr}
-  .svc-inner .lead,.svc-inner .cols,.svc-inner .more{grid-column:1}
-  .logos{grid-template-columns:repeat(4,1fr)}
-  .tabs{flex-direction:row;flex-wrap:wrap;border-top:0;gap:8px}
-  .tabs button{border:1px solid var(--line-2);padding:10px 14px;font-size:14.5px}
-  .tabs button[aria-selected="true"]{border-color:var(--gold)}
-  .tabs button[aria-selected="true"]::after{display:none}
-  footer .cols{grid-template-columns:1fr 1fr}
-}
-@media (max-width:620px){
-  .wrap{padding:0 22px}
-  .nav{padding:6px 22px 24px}
-  .sec{padding:90px 0}
-  .hero .wrap{padding-top:140px}
-  .hero-facts{grid-template-columns:repeat(3,1fr);margin-top:56px;column-gap:0}
-  .hero-facts div{padding:18px 10px 0 0}
-  .hero-facts div+div{padding-left:12px}
-  .hero-facts div:nth-child(3){border-left:1px solid var(--line);padding-left:12px}
-  .hero-facts b{font-size:32px}
-  .hero-facts span{font-size:12.5px}
-  .hero-facts .q{grid-column:1/-1;border-left:0!important;padding-left:0!important}
-  .svc-item button{grid-template-columns:40px 1fr auto;gap:14px;padding:28px 0}
-  .svc-inner .cols{grid-template-columns:1fr}
-  .de-text,.eco-fin,.eco-p{padding:36px 24px}
-  .ent{grid-template-columns:1fr}
-  .req li{grid-template-columns:80px 1fr;gap:16px}
-  .logos{grid-template-columns:repeat(2,1fr)}
-  .eco-p dl div{grid-template-columns:1fr;gap:2px}
-  .person{flex-direction:column;align-items:flex-start}
-  footer .cols{grid-template-columns:1fr}
-  footer .bot{flex-direction:column}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .hero h1 .ln,.hero .lead,.hero .actions,.hero-facts{opacity:1;transform:none}
-  .hero-bg img{transform:none}
-}
-
-/* atlas */
-.atlas h2{font-size:clamp(34px,3.4vw,50px)}
+/* ---- rynki: mapa na granacie ---- */
 .atlas{display:grid;grid-template-columns:4fr 8fr;gap:56px;align-items:center}
-.atlas .panel-c{border-top:1px solid var(--gold);padding-top:26px}
-.atlas .panel-c small{font-size:14px;color:var(--dim)}
-.atlas .nm{font:400 clamp(44px,4.6vw,68px)/1 var(--display);color:var(--gold-2);margin:14px 0 6px;letter-spacing:-.02em}
-.atlas .iso{font:italic 400 19px/1 var(--display);color:var(--soft)}
-.atlas ul{list-style:none;margin:26px 0 30px}
-.atlas li{padding:11px 0 11px 24px;border-top:1px solid var(--line);font-size:15.5px;position:relative}
-.atlas li::before{content:"";position:absolute;left:0;top:22px;width:11px;height:1px;background:var(--gold)}
-.atlas .legend{display:grid;gap:8px;font-size:13.5px;color:var(--soft)}
-.atlas .legend span{display:flex;gap:10px;align-items:center}
-.atlas .legend i{width:18px;height:12px;display:inline-block}
+.atlas>*{min-width:0}
 .eumap{display:block;width:100%;height:auto}
-.eumap path{stroke:var(--night);stroke-width:1.4;transition:fill .25s}
-.eumap .m-x{fill:#13283b}
-.eumap .m-eu{fill:#2f5272;cursor:pointer}
-.eumap .m-reg{fill:#22405a;cursor:pointer}
-.eumap .m-dot{fill:#2f5272;stroke:var(--night);stroke-width:2;cursor:pointer}
-.eumap .m-eu:hover,.eumap .m-reg:hover{fill:#3d6588}
-.eumap .on{fill:var(--gold)!important}
-.eumap path:focus{outline:none;fill:var(--gold);stroke:#fff;stroke-width:2.5}
-.atlas .map{-webkit-mask-image:linear-gradient(to left,transparent 0,#000 14%);mask-image:linear-gradient(to left,transparent 0,#000 14%)}
-/* knowledge */
-.know{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.know article{border-top:1px solid var(--gold);padding-top:22px;display:flex;flex-direction:column}
-.know time{font-size:14px;color:var(--dim)}
-.know .cat{font:italic 400 17px/1.3 var(--display);color:var(--gold);margin:6px 0 10px}
-.know h3{font-size:26px;line-height:1.2;margin-bottom:12px}
-.know p{color:var(--soft);font-size:15.5px}
-.know a{text-decoration:none}
-@media (max-width:1060px){.atlas,.know{grid-template-columns:1fr}.atlas .map{-webkit-mask-image:none;mask-image:none}}
-.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:16px;top:16px;z-index:100;padding:10px 16px;background:#fff;color:#0e1c2a;font-weight:600;outline:2px solid #1a3c58}
+.eumap path{stroke:var(--ink);stroke-width:1.4;transition:fill .15s}
+.eumap .m-x{fill:#24496a}.eumap .m-eu{fill:#3a6386;cursor:pointer}.eumap .m-reg{fill:rgba(147,185,245,.5);cursor:pointer}
+.eumap .m-dot{fill:#3a6386;stroke:var(--ink);stroke-width:2;cursor:pointer}
+.eumap .m-eu:hover{fill:#4a76a0}
+.eumap .on{fill:var(--kicker)!important}
+.eumap path:focus{outline:none;fill:var(--kicker);stroke:#fff;stroke-width:2}
+.km2{border:1px solid var(--line2);border-radius:var(--r-card);padding:28px;margin-top:28px}
+.km2 .h{display:flex;gap:16px;align-items:center}
+.km2 img{width:56px;height:56px}
+.km2 b{font-size:28px;display:block;line-height:1.1}
+.km2 .s{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:999px;padding:5px 12px;font-size:13px;margin-top:6px}
+.km2 .s i{width:8px;height:8px;border-radius:50%;background:var(--kicker)}
+.km2 ul{list-style:none;margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+.km2 li{color:var(--ice);font-size:15px;padding:5px 0 5px 18px;position:relative}
+.km2 li::before{content:"";position:absolute;left:0;top:13px;width:8px;height:8px;border-radius:2px;background:var(--kicker)}
+.legend{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--ice);margin-top:18px}
+.legend span{display:flex;gap:8px;align-items:center}.legend i{width:16px;height:16px;border-radius:3px}
+
+/* ---- pakiety ---- */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);align-items:stretch}
+.pk article{display:flex;flex-direction:column}
+.pk h3{font-size:44px;letter-spacing:.02em}
+.pk .aud{margin-top:6px}
+.pk .resp{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 16px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pk .resp b{font-size:22px}
+.pk ul{list-style:none;flex:1}
+.pk li{display:flex;gap:10px;padding:7px 0;font-size:15.5px}
+.pk li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;margin-top:7px;background:var(--kicker)}
+.pk .pill{margin-top:26px;justify-content:center}
+.pk .ocard .aud,.pk .ocard .resp span{color:var(--ice)}
+.pk .wcard{position:relative}
+.pk .wcard .resp{border-color:var(--ice)}
+.pk .wcard li{color:var(--ink)}
+.pk .wcard li::before{background:var(--blue)}
+.pk .wcard .tag{position:absolute;top:-15px;left:36px;background:var(--blue);color:#fff;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600}
+.note{color:var(--ice);font-size:14px;margin-top:18px;opacity:.9}
+
+/* ---- NIS2 ---- */
+.nis{display:grid;grid-template-columns:5fr 7fr;gap:var(--gap)}
+.nis>*{min-width:0}
+.date{display:flex;align-items:baseline;gap:16px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
+.date b{font-size:56px;letter-spacing:-.02em;line-height:1}
+.date span{color:var(--ice)}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.big .wcard{padding:30px}
+.big b{display:block;font-size:52px;letter-spacing:-.02em;line-height:1;color:var(--red);margin:14px 0 8px;white-space:nowrap}
+.big b.ink{color:var(--ink)}
+.big p{font-size:15px}
+.disc{font-size:13px;color:var(--ice);margin-top:16px;opacity:.85}
+
+/* ---- rekomendacje ---- */
+.logos{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;margin-bottom:64px}
+.logos div{background:#fff;border-radius:18px;height:84px;display:grid;place-items:center;padding:14px}
+.logos img{max-height:30px;width:auto;filter:grayscale(1);opacity:.75;mix-blend-mode:multiply}
+.refs{display:grid;grid-template-columns:4fr 8fr;gap:56px;align-items:start}
+.refs>*{min-width:0}
+.tabs{display:flex;flex-direction:column;gap:10px}
+.tabs button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;border:1px solid var(--line2);border-radius:999px;padding:12px 18px;font-weight:600;font-size:15px;color:var(--ice)}
+.tabs button[aria-selected=true]{background:#fff;color:var(--ink);border-color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--kicker);outline-offset:2px}
+.bubble{background:#fff;color:var(--ink);border-radius:28px 28px 28px 6px;padding:40px 44px;font-size:clamp(22px,2.4vw,30px);font-weight:600;line-height:1.38}
+.by{display:flex;gap:16px;align-items:center;margin-top:18px}
+.by .av{width:56px;height:56px;border-radius:50%;background:var(--ice);color:var(--ink);display:grid;place-items:center;font-weight:700}
+.by b{display:block}.by span{color:var(--ice);font-size:15px}
+[role=tabpanel][hidden]{display:none}
+
+/* ---- publikacje, faq ---- */
+.pubs{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+.pubs .ocard{display:flex;flex-direction:column;gap:10px}
+.pubs time{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--kicker)}
+.pubs a{font-size:21px;font-weight:700;line-height:1.25;text-decoration:none}
+.pubs p{color:var(--ice);font-size:15px}
+.faq{display:grid;grid-template-columns:4fr 8fr;gap:56px}
+.faq>*{min-width:0}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 52px 22px 0;position:relative;font-size:19px;font-weight:700}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:16px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);text-align:center;line-height:34px;font-size:20px}
+.faq details[open] summary::after{content:"−";background:var(--blue);border-color:var(--blue)}
+.faq details p{color:var(--ice);padding:0 52px 22px 0}
+
+/* ---- ekosystem ---- */
+.eco{display:grid;grid-template-columns:5fr 7fr;gap:var(--gap)}
+.eco>*{min-width:0}
+.eco dl div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--ice);font-size:15.5px;color:var(--ink)}
+.eco dl div:first-child{border-top:0}
+.eco dt{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.eco ul{list-style:none;margin:16px 0 22px}
+.eco .ocard li{display:flex;gap:10px;padding:7px 0;color:var(--ice)}
+.eco .ocard li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;margin-top:8px;background:var(--kicker)}
+
+/* ---- CTA: pełny granat + biała karta kroków ---- */
+.cta{position:relative;overflow:hidden;border-top:1px solid var(--line);margin-top:110px;padding:110px 0}
+.cta .sygnet{position:absolute;right:-140px;top:60px;width:460px;opacity:.75;transform:rotate(14.88deg);filter:blur(2.5px);pointer-events:none}
+.cta .g{position:relative;display:grid;grid-template-columns:6fr 6fr;gap:56px;align-items:start}
+.cta .g>*{min-width:0}
+.cta h2{font-size:clamp(38px,4.4vw,60px)}
+.cta .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.cta .person{display:flex;gap:16px;align-items:center;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.cta .person .av{width:56px;height:56px;border-radius:50%;background:var(--ice);color:var(--ink);display:grid;place-items:center;font-weight:700;flex:none}
+.cta .person a{color:var(--kicker);text-decoration:none}
+.cta .wcard h3{font-size:24px}
+.cta .wcard ol{list-style:none;counter-reset:k;margin:14px 0 22px}
+.cta .wcard li{counter-increment:k;display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--ice);color:var(--ink);font-weight:600}
+.cta .wcard li::before{content:counter(k);flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:15px}
+.cta .qrrow{display:flex;gap:18px;align-items:center;border-top:1px solid var(--ice);padding-top:18px}
+.cta .qrrow img{width:112px;height:112px}
+.cta .qrrow p{font-size:14px}
+
+footer{border-top:1px solid var(--line);padding:56px 0 34px;color:var(--ice);font-size:15px}
+footer .cols{display:grid;grid-template-columns:4fr 2fr 3fr 3fr;gap:40px}
+footer img{height:42px;width:auto;margin-bottom:18px}
+footer h4{color:var(--kicker);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+footer ul{list-style:none}footer li{padding:3px 0}
+footer a{color:#fff}
+footer .reg{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;opacity:.85}
+
+@media (max-width:1100px){
+ .wrap{padding:0 40px}
+ header.top nav,header.top .pill-blue{display:none}.menu-btn{display:block}
+ header.top.open nav{display:flex;flex-direction:column;position:absolute;top:84px;left:0;right:0;gap:0;background:var(--ink);padding:8px 40px 20px;border-bottom:1px solid var(--line)}
+ header.top.open nav a{padding:13px 0;border-bottom:1px solid var(--line)}
+ .hgrid,.sec-head,.dach,.atlas,.refs,.faq,.eco,.cta .g,.nis{grid-template-columns:1fr;gap:36px}
+ .nums{grid-template-columns:1fr 1fr;row-gap:24px}.nums div:nth-child(3){border-left:0;padding-left:0}
+ .sit,.pk,.pubs{grid-template-columns:1fr}
+ .acc-in{grid-template-columns:1fr}.acc-in>p,.acc-in .cols{grid-column:1}
+ .logos{grid-template-columns:repeat(4,1fr)}
+ .photo img{aspect-ratio:16/9}
+ footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+ .wrap{padding:0 20px}
+ header.top.open nav{padding:8px 20px 20px}
+ .hpanel{padding-top:44px}
+ .hpanel .sygnet,.cta .sygnet{display:none}
+ .nums b{font-size:42px}
+ .acc-it>button{grid-template-columns:48px 1fr auto;gap:14px}
+ .acc-in .cols,.big{grid-template-columns:1fr}
+ .logos{grid-template-columns:repeat(2,1fr)}
+ .wcard,.ocard{padding:26px}
+ .eco dl div{grid-template-columns:1fr;gap:2px}
+ .cta .qrrow img{width:88px;height:88px}
+ footer .cols{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#tresc">Przejdź do treści</a>
-
-<header class="site"><div class="wrap">
-  <a aria-disabled="true" title="Strona główna"><img src="assets/logo-white.png" alt="Rulity Consulting" width="153" height="42"></a>
-  <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
-  <nav class="nav" aria-label="Menu główne">
-    <a aria-disabled="true" title="Podstrona w przygotowaniu">Oferta</a>
-    <a aria-disabled="true" title="Podstrona w przygotowaniu">NIS2</a>
-    <a aria-disabled="true" title="Podstrona w przygotowaniu">Pakiety</a>
-    <a aria-disabled="true" title="Podstrona w przygotowaniu">Klienci</a>
-    <a aria-disabled="true" title="Podstrona w przygotowaniu">O nas</a>
-    <a class="btn btn-ghost" href="mailto:biuro@rulity.pl?subject=Bezp%C5%82atna%20konsultacja">Umów konsultację</a>
-  </nav>
+<header class="top" data-header><div class="wrap">
+  <a class="logo" aria-disabled="true" title="Podstrona w przygotowaniu"><img src="assets/logo-white.png" alt="Rulity Consulting" width="160" height="44"></a>
+  <button class="menu-btn" type="button" data-menu aria-expanded="false">Menu</button>
+  <nav aria-label="Menu główne"><a aria-disabled="true" title="Podstrona w przygotowaniu">Oferta</a><a aria-disabled="true" title="Podstrona w przygotowaniu">Rynki</a><a aria-disabled="true" title="Podstrona w przygotowaniu">NIS2</a><a aria-disabled="true" title="Podstrona w przygotowaniu">Pakiety</a><a aria-disabled="true" title="Podstrona w przygotowaniu">Klienci</a><a aria-disabled="true" title="Podstrona w przygotowaniu">Kontakt</a></nav>
+  <a class="pill pill-blue" href="https://calendly.com/d/d3sf-pzw-vzc/konsultacja-brand-protection" target="_blank" rel="noopener">Umów konsultację</a>
 </div></header>
 
 <main id="tresc">
-<section class="hero">
-  <div class="hero-bg"><img src="assets/foto/temida-globus.webp" alt="" width="1280" height="960"></div>
+<div class="photo">
+  <img src="assets/foto/mapa-europy.webp" alt="Biurko z mapą Europy, laptopem i dokumentami" width="1280" height="720">
+  <span class="pill pill-cat">Kancelaria prawna dla e-commerce</span>
+</div>
+<section class="hpanel hero">
+  <img class="sygnet" src="assets/sygnet-white.svg" alt="" aria-hidden="true">
   <div class="wrap">
-    <h1><span class="ln">Prawo, które</span><span class="ln">pozwala marce sprzedawać</span><span class="ln">w całej Europie.</span></h1>
-    <p class="lead">Rejestracje EPR w 27 krajach UE, regulaminy sklepów na 30 rynków i ochrona marki na Amazonie, Allegro, Kauflandzie i eMAG – prowadzone przez jeden zespół i jednego opiekuna.</p>
-    <div class="actions">
-      <a class="btn btn-gold" href="mailto:biuro@rulity.pl?subject=Bezp%C5%82atna%20konsultacja">Umów bezpłatną konsultację</a>
-      <a class="btn btn-ghost" href="#pakiety">Pakiety współpracy</a>
+    <div class="hgrid">
+      <div>
+        <p class="kick">Rulity Consulting · Poznań</p>
+        <h1>Prawo, które otwiera<br>rynki Europy</h1>
+        <p class="lead">Rejestracje EPR w 27 krajach UE, regulaminy sklepów na 30 rynków i ochrona marki na Amazonie, Allegro, Kauflandzie i eMAG. <b>Prowadzi to jeden zespół i jeden opiekun.</b></p>
+        <div class="acts"><a class="pill pill-blue" href="https://calendly.com/d/d3sf-pzw-vzc/konsultacja-brand-protection" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a><a class="pill pill-line" href="#pakiety">Pakiety współpracy</a></div>
+      </div>
+      <p class="quote-mini"><b>„Działania kancelarii przyczyniły się do ograniczenia skali naruszeń.”</b>KKS Lech Poznań S.A., rekomendacja z 17.02.2026 r.</p>
     </div>
-    <div class="hero-facts">
+    <div class="nums">
       <div><b>27</b><span>państw UE – rejestracje i raportowanie EPR</span></div>
       <div><b>30</b><span>rynków – regulaminy zgodne z lokalnym prawem</span></div>
-      <div><b>24 h</b><span>na odpowiedź merytoryczną w pakiecie PRO</span></div>
-      <div class="q">Działania kancelarii przyczyniły się do ograniczenia skali naruszeń.<small>KKS Lech Poznań S.A., rekomendacja z 17.02.2026 r.</small></div>
+      <div><b>24 h</b><span>odpowiedź merytoryczna w pakiecie PRO</span></div>
+      <div><b>16</b><span>partnerów w ekosystemie Rulity</span></div>
     </div>
   </div>
 </section>
 
 <section class="sec" id="oferta"><div class="wrap">
-  <div class="head">
-    <div><span class="sub">Zakres usług</span><h2>Trzy obszary, jeden partner prawny</h2></div>
-    <p class="lead">Od regulaminu pierwszego sklepu po ekspansję na kilkanaście rynków – bez szukania osobnych doradców.</p>
+  <div class="sec-head"><div><p class="kick">Zakres usług</p><h2>Trzy obszary, jeden partner prawny</h2></div>
+  <p class="lead">Od regulaminu pierwszego sklepu po ekspansję na kilkanaście rynków – bez szukania osobnych doradców.</p></div>
+  <div class="acc">
+  <div class="acc-it open" data-acc>
+    <button type="button" aria-expanded="true" aria-controls="a0"><img class="ico" src="assets/ds/modern/ikony/bialy/rulity-modern-e-commerce-bialy.svg" width="56" height="56" alt="" loading="lazy"><span class="t">Obsługa prawna e‑commerce</span><span class="pm" aria-hidden="true"></span></button>
+    <div class="acc-b" id="a0"><div><div class="acc-in"><p>Umowy, regulaminy, ochrona marki i reakcja na nieuczciwą konkurencję – wszystko, czego potrzebuje sklep internetowy i sprzedawca na marketplace.</p><div class="cols"><div><h4>Marketplace i sprzedaż online</h4><ul><li>Doradztwo przy sprzedaży na Amazonie, Allegro i eBay</li><li>Regulaminy i dokumenty dla marketplace</li><li>Spory o usunięte oferty, blokady kont i opinie</li><li>Postępowania przed UOKiK</li></ul></div><div><h4>Marka i własność intelektualna</h4><ul><li>Badanie zdolności rejestrowej znaków i wzorów</li><li>Rejestracja znaków towarowych i wzorów, także w EUIPO</li><li>Audyt i zabezpieczenie własności intelektualnej</li><li>Spory o naruszenie znaku i nieuczciwą konkurencję</li></ul></div></div></div></div></div>
   </div>
-  <div class="svc">
-    <div class="svc-item open">
-      <button type="button" aria-expanded="true" aria-controls="s1"><span class="n">i.</span><span class="t">Obsługa prawna e‑commerce</span><span class="pm" aria-hidden="true"></span></button>
-      <div class="svc-body" id="s1"><div><div class="svc-inner">
-        <p class="lead">Umowy, regulaminy, ochrona marki i reakcja na nieuczciwą konkurencję – wszystko, czego potrzebuje sklep internetowy i sprzedawca na marketplace.</p>
-        <div class="cols">
-          <div><h4>Marketplace</h4><ul><li>Doradztwo przy sprzedaży na Amazonie, Allegro i eBay</li><li>Regulaminy i dokumenty dla marketplace</li><li>Spory o blokady kont i usunięte oferty</li><li>Postępowania przed UOKiK</li></ul></div>
-          <div><h4>Marka i IP</h4><ul><li>Badanie zdolności rejestrowej</li><li>Znaki towarowe i wzory, także w EUIPO</li><li>Audyt własności intelektualnej</li><li>Spory o naruszenie znaku</li></ul></div>
-        </div>
-        <a class="more" aria-disabled="true" title="Podstrona w przygotowaniu">Pełny zakres obszaru</a>
-      </div></div></div>
-    </div>
-    <div class="svc-item">
-      <button type="button" aria-expanded="false" aria-controls="s2"><span class="n">ii.</span><span class="t">Doradztwo cross-border</span><span class="pm" aria-hidden="true"></span></button>
-      <div class="svc-body" id="s2"><div><div class="svc-inner">
-        <p class="lead">Wejście na rynki zagraniczne bez blokad sprzedaży: EPR, dokumentacja produktowa, spółki w Niemczech, dystrybucja i import.</p>
-        <div class="cols">
-          <div><h4>Rynki UE</h4><ul><li>Systemy recyklingowe w Polsce i UE</li><li>Spółki i konta bankowe w DE i AT</li><li>Rejestracja i rozliczenia VAT</li><li>Tłumaczenia zwykłe i przysięgłe</li></ul></div>
-          <div><h4>Import</h4><ul><li>Weryfikacja dostawców z Chin</li><li>Etykiety, instrukcje, deklaracje zgodności</li><li>Certyfikacja pod normy UE</li><li>Kody celne i odprawy</li></ul></div>
-        </div>
-        <a class="more" aria-disabled="true" title="Podstrona w przygotowaniu">Pełny zakres obszaru</a>
-      </div></div></div>
-    </div>
-    <div class="svc-item">
-      <button type="button" aria-expanded="false" aria-controls="s3"><span class="n">iii.</span><span class="t">Obsługa biznesu</span><span class="pm" aria-hidden="true"></span></button>
-      <div class="svc-body" id="s3"><div><div class="svc-inner">
-        <p class="lead">Fundamenty firmy: umowy, prawo spółek, doradztwo podatkowe i windykacja należności B2B.</p>
-        <div class="cols">
-          <div><h4>Umowy i spółki</h4><ul><li>Umowy handlowe, dystrybucyjne, NDA</li><li>Rejestracja i obsługa korporacyjna</li><li>Przekształcenia i due diligence</li><li>Spory gospodarcze</li></ul></div>
-          <div><h4>Podatki i należności</h4><ul><li>Optymalizacja podatkowa e-commerce</li><li>VAT w transakcjach unijnych</li><li>Planowanie podatkowe w imporcie</li><li>Windykacja należności B2B</li></ul></div>
-        </div>
-        <a class="more" aria-disabled="true" title="Podstrona w przygotowaniu">Pełny zakres obszaru</a>
-      </div></div></div>
-    </div>
+  <div class="acc-it" data-acc>
+    <button type="button" aria-expanded="false" aria-controls="a1"><img class="ico" src="assets/ds/modern/ikony/bialy/rulity-modern-rynki-ue-bialy.svg" width="56" height="56" alt="" loading="lazy"><span class="t">Doradztwo cross-border</span><span class="pm" aria-hidden="true"></span></button>
+    <div class="acc-b" id="a1"><div><div class="acc-in"><p>Wejście na rynki zagraniczne bez blokad sprzedaży: EPR, dokumentacja produktowa, spółki w Niemczech, dystrybucja i import.</p><div class="cols"><div><h4>Rozwój na rynkach UE</h4><ul><li>Rejestracje i deklaracje w systemach recyklingowych</li><li>Rejestracja spółek w Niemczech i Austrii</li><li>Zakładanie zagranicznych kont bankowych</li><li>Rejestracja i rozliczenia VAT: DE, CZ, FR, ES, IT, UK</li></ul></div><div><h4>Import towarów</h4><ul><li>Weryfikacja dostawców z Chin i innych krajów</li><li>Etykiety, instrukcje i deklaracje zgodności</li><li>Certyfikacja produktów pod normy UE</li><li>Kody celne i odprawy, także po decyzji odmownej</li></ul></div></div></div></div></div>
   </div>
-</div></section>
-
-<section class="sec problems"><div class="wrap">
-  <div class="head">
-    <div><span class="sub">Sytuacje, w których pomagamy</span><h2>Sprzedaż za granicą zatrzymuje się na formalnościach, nie na produkcie</h2></div>
+  <div class="acc-it" data-acc>
+    <button type="button" aria-expanded="false" aria-controls="a2"><img class="ico" src="assets/ds/modern/ikony/bialy/rulity-modern-firma-bialy.svg" width="56" height="56" alt="" loading="lazy"><span class="t">Obsługa biznesu</span><span class="pm" aria-hidden="true"></span></button>
+    <div class="acc-b" id="a2"><div><div class="acc-in"><p>Fundamenty firmy: umowy, prawo spółek, doradztwo podatkowe i windykacja należności B2B.</p><div class="cols"><div><h4>Umowy i prawo spółek</h4><ul><li>Umowy handlowe, dystrybucyjne, NDA, zakaz konkurencji</li><li>Rejestracja i bieżąca obsługa korporacyjna spółek</li><li>Przekształcenia, połączenia, due diligence</li><li>Spory gospodarcze i windykacja wierzytelności</li></ul></div><div><h4>Doradztwo podatkowe</h4><ul><li>Optymalizacja podatkowa firm e-commerce</li><li>Planowanie podatkowe w transakcjach międzynarodowych</li><li>VAT w transakcjach unijnych i imporcie</li></ul></div></div></div></div></div>
   </div>
-  <div class="prob">
-    <div><h3>Zablokowane konto na marketplace</h3><p>Platforma wstrzymuje sprzedaż, a wsparcie odpowiada szablonami. Przygotowujemy odwołanie i dokumenty, których platforma oczekuje.</p></div>
-    <div><h3>Konkurencja podpina się pod oferty</h3><p>Ktoś używa Państwa kodów EAN, zdjęć i opisów albo przejmuje buybox. Dokumentujemy naruszenia i skutecznie je zgłaszamy.</p></div>
-    <div><h3>Brak numeru EPR blokuje sprzedaż</h3><p>Marketplace wymaga rejestracji opakowań, elektroniki lub baterii w każdym kraju. Rejestrujemy i raportujemy w Państwa imieniu.</p></div>
-    <div><h3>Regulamin niezgodny z lokalnym prawem</h3><p>W Niemczech błędy kończą się płatnym upomnieniem (Abmahnung), w Polsce karą UOKiK. Piszemy dokumenty pod konkretny rynek.</p></div>
-    <div><h3>Podróbki marki w sieci</h3><p>Nielegalne kopie psują reputację i odbierają sprzedaż. Usuwamy oferty i zabezpieczamy znak towarowy.</p></div>
-    <div><h3>Kontrahent nie płaci faktur</h3><p>Wezwanie, nakaz zapłaty, egzekucja. Odzyskujemy należności B2B polubownie, a gdy trzeba – w sądzie.</p></div>
   </div>
 </div></section>
 
 <section class="sec"><div class="wrap">
-  <div class="de">
-    <figure><img src="assets/foto/biuro-berlin.webp" alt="Biuro z widokiem na Reichstag w Berlinie" loading="lazy" width="1280" height="720"><figcaption>Niemcy i Austria</figcaption></figure>
-    <div class="de-text">
-      <span class="sub">Ekspansja na rynki niemieckojęzyczne</span>
-      <h2>Wejście na rynek DACH krok po kroku</h2>
-      <p>Niemcy to najczęstszy pierwszy kierunek ekspansji naszych Klientów i rynek, na którym błędy formalne kosztują najwięcej.</p>
-      <ol>
-        <li>Rejestracja spółki i założenie konta bankowego</li>
-        <li>Rejestracje w systemach recyklingowych i raportowanie EPR</li>
-        <li>Rejestracja i rozliczenia VAT</li>
-        <li>Regulamin i dokumenty zgodne z niemieckim prawem konsumenckim</li>
-      </ol>
-      <a class="btn btn-ghost" href="mailto:biuro@rulity.pl?subject=Ekspansja%20DACH">Zapytaj o ekspansję</a>
-    </div>
+  <div class="sec-head"><div><p class="kick">Sytuacje, w których pomagamy</p><h2>Sprzedaż zatrzymuje się na formalnościach, nie na produkcie</h2></div></div>
+  <div class="sit"><div class="ocard"><img class="ico" src="assets/ds/modern/ikony/bialy/rulity-modern-marketplace-bialy.svg" width="48" height="48" alt="" loading="lazy"><h3>Zablokowane konto na marketplace</h3><p>Platforma wstrzymuje sprzedaż, a wsparcie odpowiada szablonami. Przygotowujemy odwołanie i dokumenty, których platforma oczekuje.</p></div><div class="ocard"><img class="ico" src="assets/ds/modern/ikony/bialy/rulity-modern-wyszukiwanie-bialy.svg" width="48" height="48" alt="" loading="lazy"><h3>Konkurencja podpina się pod oferty</h3><p>Ktoś używa Państwa kodów EAN, zdjęć i opisów albo przejmuje buybox. Dokumentujemy naruszenia i zgłaszamy je.</p></div><div class="ocard"><img class="ico" src="assets/ds/modern/ikony/bialy/rulity-modern-recykling-bialy.svg" width="48" height="48" alt="" loading="lazy"><h3>Brak numeru EPR blokuje sprzedaż</h3><p>Marketplace wymaga rejestracji opakowań, elektroniki lub baterii w każdym kraju. Rejestrujemy i raportujemy w Państwa imieniu.</p></div><div class="ocard"><img class="ico" src="assets/ds/modern/ikony/bialy/rulity-modern-przepisy-bialy.svg" width="48" height="48" alt="" loading="lazy"><h3>Regulamin niezgodny z lokalnym prawem</h3><p>W Niemczech błędy kończą się płatnym upomnieniem (Abmahnung), w Polsce karą UOKiK. Piszemy dokumenty pod konkretny rynek.</p></div><div class="ocard"><img class="ico" src="assets/ds/modern/ikony/bialy/rulity-modern-ochrona-marki-bialy.svg" width="48" height="48" alt="" loading="lazy"><h3>Podróbki marki w sieci</h3><p>Nielegalne kopie psują reputację i odbierają sprzedaż. Usuwamy oferty i zabezpieczamy znak towarowy.</p></div><div class="ocard"><img class="ico" src="assets/ds/modern/ikony/bialy/rulity-modern-faktura-bialy.svg" width="48" height="48" alt="" loading="lazy"><h3>Kontrahent nie płaci faktur</h3><p>Wezwanie, nakaz zapłaty, egzekucja. Odzyskujemy należności B2B polubownie, a gdy trzeba – w sądzie.</p></div></div>
+</div></section>
+
+<section class="sec"><div class="wrap dach">
+  <article class="ph-card">
+    <img src="assets/foto/biuro-berlin.webp" alt="Biuro z widokiem na Reichstag w Berlinie" loading="lazy" width="1280" height="720">
+    <div class="pnl"><p class="kick">Ekspansja na rynki DACH</p><h3>Niemcy i Austria krok po kroku</h3>
+      <p>Najczęstszy pierwszy kierunek ekspansji naszych Klientów i rynek, na którym błędy formalne kosztują najwięcej – w Niemczech kończą się płatnym upomnieniem (Abmahnung).</p></div>
+  </article>
+  <div class="steps">
+    <div class="wcard"><span class="n">1</span><div><b>Spółka i konto bankowe</b><span>Rejestracja spółki w Niemczech lub Austrii</span></div></div>
+    <div class="wcard"><span class="n">2</span><div><b>Systemy recyklingowe</b><span>Rejestracje i raportowanie EPR</span></div></div>
+    <div class="wcard"><span class="n">3</span><div><b>Rejestracja VAT</b><span>Rejestracja i bieżące rozliczenia</span></div></div>
+    <div class="wcard"><span class="n">4</span><div><b>Regulamin i dokumenty</b><span>Zgodne z niemieckim prawem konsumenckim</span></div></div>
+    <a class="pill pill-blue" style="justify-content:center" href="mailto:biuro@rulity.pl?subject=Ekspansja%20DACH">Zapytaj o ekspansję</a>
   </div>
 </div></section>
 
-<section class="sec" id="rynki" style="padding-top:0"><div class="wrap">
-  <div class="atlas" data-map="DE">
-    <div aria-live="polite">
-      <span class="sub">Rynki</span>
-      <h2>Trzydzieści rynków, jeden opiekun</h2>
-      <div class="panel-c" style="margin-top:34px">
-        <small>Proszę wskazać kraj na mapie</small>
-        <p class="nm" data-map-name>Niemcy</p>
-        <p class="iso" data-map-iso>DE</p>
+<section class="sec" id="rynki"><div class="wrap">
+  <div class="atlas" data-map="niemcy">
+    <div>
+      <p class="kick">Rynki</p><h2>30 rynków, jeden opiekun</h2>
+      <p class="lead" style="margin-top:16px">Proszę wskazać kraj na mapie.</p>
+      <div class="km2" aria-live="polite">
+        <div class="h"><img data-map-flag data-base="assets/ds/modern/flagi/rulity-modern-flaga-{id}.svg" src="assets/ds/modern/flagi/rulity-modern-flaga-niemcy.svg" alt="" width="56" height="56"><div><b data-map-name>Niemcy</b><span class="s"><i></i><span data-map-iso>DE</span></span></div></div>
         <ul data-map-status></ul>
-        <div class="legend">
-          <span><i style="background:#2f5272"></i>27 państw UE – EPR i regulamin sklepu</span>
-          <span><i style="background:#22405a;outline:1px solid #2f5272"></i>Norwegia, Ukraina, Wielka Brytania – regulamin</span>
-        </div>
       </div>
+      <div class="legend"><span><i style="background:#93b9f5"></i>Wybrany kraj</span><span><i style="background:#3a6386"></i>UE – EPR i regulamin</span><span><i style="background:rgba(147,185,245,.5)"></i>Regulamin (NO, UA, GB)</span></div>
     </div>
-    <div class="map"><svg class="eumap" viewBox="60 100 1000 900" role="group" aria-label="Mapa Europy: państwa, w których prowadzimy rejestracje EPR i przygotowujemy regulaminy sklepów">
-<path class="m-reg" data-n="Wielka Brytania" data-iso="GB" data-k="reg" tabindex="0" aria-label="Wielka Brytania: regulamin sklepu" d="M59,208L49,212L39,203L32,200L27,201L23,194L37,190L45,183L45,174L36,175L47,167L60,166L65,159L68,149L64,149L60,140L65,129L57,132L42,127L51,113L49,108L52,100L44,104L39,113L36,112L42,98L52,83L44,87L39,81L50,71L53,56L58,57L58,49L62,49L63,43L88,46L84,53L73,59L69,67L79,66L95,70L98,75L83,95L75,97L81,100L71,105L81,107L86,111L91,120L92,140L99,147L106,158L104,160L108,181L103,186L117,187L125,193L125,200L116,213L108,215L106,223L117,225L116,229L97,236L82,234L73,229L63,234L50,228L43,229L35,237L31,232L22,232L13,237L13,231L27,222L35,214L50,217ZM46,165L42,168L41,162ZM97,33L97,33ZM120,7L120,7ZM117,6L120,9L116,18L112,11ZM124,0L124,0ZM87,42L87,42ZM90,44L90,44ZM90,37L90,37ZM94,34L94,34ZM33,82L33,82ZM45,113L45,113ZM42,91L36,91L39,83ZM35,99L34,105L30,100ZM36,102L36,102ZM48,43L44,50L36,55L38,44L49,40ZM39,75L39,75ZM44,63L43,67L48,71L44,74L36,62L44,59ZM32,55L32,55ZM28,68L28,68ZM25,71L25,71ZM23,141L17,140L14,130L8,136L0,126L16,114L31,115L35,130L32,138ZM78,235L78,235Z" transform="translate(241.0,366.0)"/>
-<path class="m-reg" data-n="Ukraina" data-iso="UA" data-k="reg" tabindex="0" aria-label="Ukraina: regulamin sklepu" d="M255,95L245,99L243,104L229,115L222,118L217,129L211,133L216,143L210,139L192,138L192,142L185,142L174,147L162,145L172,135L155,138L145,144L140,162L131,169L135,178L126,177L120,182L110,180L118,163L116,154L119,151L131,152L129,141L123,139L121,133L114,130L110,118L100,118L84,112L70,120L65,128L54,132L46,138L40,134L34,135L17,134L14,138L0,129L4,112L9,113L5,101L17,79L21,78L21,67L11,53L21,43L43,38L61,38L64,41L83,38L90,35L95,39L106,34L112,38L110,30L114,18L124,14L131,12L133,6L150,0L163,10L160,14L165,23L176,20L181,22L186,33L206,34L216,26L229,33L230,29L242,31L245,29L256,31L259,29L264,36L260,44L266,46L263,53L270,59L271,69L258,74L252,84ZM166,147L166,147Z" transform="translate(670.0,532.0)"/>
+    <div><svg class="eumap" viewBox="60 100 1000 900" role="group" aria-label="Mapa Europy: państwa, w których prowadzimy rejestracje EPR i przygotowujemy regulaminy sklepów">
+<path class="m-reg" data-id="wielka-brytania" data-n="Wielka Brytania" data-iso="GB" data-k="reg" tabindex="0" aria-label="Wielka Brytania: regulamin sklepu" d="M59,208L49,212L39,203L32,200L27,201L23,194L37,190L45,183L45,174L36,175L47,167L60,166L65,159L68,149L64,149L60,140L65,129L57,132L42,127L51,113L49,108L52,100L44,104L39,113L36,112L42,98L52,83L44,87L39,81L50,71L53,56L58,57L58,49L62,49L63,43L88,46L84,53L73,59L69,67L79,66L95,70L98,75L83,95L75,97L81,100L71,105L81,107L86,111L91,120L92,140L99,147L106,158L104,160L108,181L103,186L117,187L125,193L125,200L116,213L108,215L106,223L117,225L116,229L97,236L82,234L73,229L63,234L50,228L43,229L35,237L31,232L22,232L13,237L13,231L27,222L35,214L50,217ZM46,165L42,168L41,162ZM97,33L97,33ZM120,7L120,7ZM117,6L120,9L116,18L112,11ZM124,0L124,0ZM87,42L87,42ZM90,44L90,44ZM90,37L90,37ZM94,34L94,34ZM33,82L33,82ZM45,113L45,113ZM42,91L36,91L39,83ZM35,99L34,105L30,100ZM36,102L36,102ZM48,43L44,50L36,55L38,44L49,40ZM39,75L39,75ZM44,63L43,67L48,71L44,74L36,62L44,59ZM32,55L32,55ZM28,68L28,68ZM25,71L25,71ZM23,141L17,140L14,130L8,136L0,126L16,114L31,115L35,130L32,138ZM78,235L78,235Z" transform="translate(241.0,366.0)"/>
+<path class="m-reg" data-id="ukraina" data-n="Ukraina" data-iso="UA" data-k="reg" tabindex="0" aria-label="Ukraina: regulamin sklepu" d="M255,95L245,99L243,104L229,115L222,118L217,129L211,133L216,143L210,139L192,138L192,142L185,142L174,147L162,145L172,135L155,138L145,144L140,162L131,169L135,178L126,177L120,182L110,180L118,163L116,154L119,151L131,152L129,141L123,139L121,133L114,130L110,118L100,118L84,112L70,120L65,128L54,132L46,138L40,134L34,135L17,134L14,138L0,129L4,112L9,113L5,101L17,79L21,78L21,67L11,53L21,43L43,38L61,38L64,41L83,38L90,35L95,39L106,34L112,38L110,30L114,18L124,14L131,12L133,6L150,0L163,10L160,14L165,23L176,20L181,22L186,33L206,34L216,26L229,33L230,29L242,31L245,29L256,31L259,29L264,36L260,44L266,46L263,53L270,59L271,69L258,74L252,84ZM166,147L166,147Z" transform="translate(670.0,532.0)"/>
 <path class="m-x" aria-hidden="true" d="M2,126L2,126ZM314,99L304,108L289,114L280,125L269,133L258,137L246,137L234,148L219,149L223,163L217,175L212,175L207,166L211,156L206,151L197,163L181,163L168,182L152,191L143,190L134,184L120,181L106,183L105,199L92,204L80,201L77,195L62,195L50,201L60,190L43,194L46,190L34,180L36,172L17,169L19,159L22,164L31,162L23,157L27,151L19,143L20,136L8,141L6,128L14,117L24,113L28,116L56,107L53,102L68,96L52,93L56,87L90,81L92,75L104,61L121,49L144,43L148,39L155,45L169,42L180,49L183,45L190,47L214,45L230,34L246,31L255,21L261,10L277,5L281,0L297,5L305,11L305,17L311,23L314,22L314,99ZM29,75L37,85L51,88L48,95L36,95L25,100L22,108L15,114L6,126L6,121L14,111L2,114L0,112L4,105L3,99L7,94L1,87L4,81L16,75L21,78Z" transform="translate(766.0,718.0)"/>
 <path class="m-x" aria-hidden="true" d="M58,6L58,12L58,17L72,22L72,30L68,28L64,34L57,35L53,31L47,46L38,31L28,43L15,42L12,30L7,29L0,35L1,29L17,9L18,5L28,3L40,4L44,0Z" transform="translate(415.0,686.0)"/>
-<path class="m-eu" data-n="Szwecja" data-iso="SE" data-k="eu" tabindex="0" aria-label="Szwecja: rejestracja EPR i regulamin sklepu" d="M98,269L95,272L97,279L88,291L87,276L91,269ZM69,308L67,301L73,282L74,283ZM2,245L5,247L7,239L6,232L9,225L15,219L16,211L13,198L17,197L19,190L11,181L13,168L11,160L12,151L9,144L11,136L16,128L23,125L30,126L31,115L26,112L34,95L35,82L34,75L43,70L42,66L51,52L48,43L52,38L53,31L58,25L64,28L67,13L81,17L83,7L81,1L85,0L99,11L106,13L116,22L116,35L124,49L122,58L124,64L129,73L119,76L112,75L111,81L105,86L106,92L103,101L108,109L103,116L102,124L88,135L85,141L81,143L80,150L74,152L76,157L71,161L68,179L70,203L79,205L89,216L92,224L84,232L88,232L86,240L68,253L67,272L68,279L67,289L62,310L45,313L39,320L38,330L27,332L21,330L22,321L16,309L21,302L15,295L6,276L0,258L0,244ZM99,267L99,267ZM87,241L87,241ZM89,231L89,231Z" transform="translate(503.0,177.0)"/>
-<path class="m-eu" data-n="Hiszpania" data-iso="ES" data-k="eu" tabindex="0" aria-label="Hiszpania: rejestracja EPR i regulamin sklepu" d="M176,154L176,154ZM209,131L214,132L206,143L194,133L210,127ZM230,132L222,128L229,128ZM174,148L174,148ZM135,32L141,37L139,40L158,50L162,54L174,56L175,52L187,60L192,63L197,67L218,68L217,80L194,93L175,95L150,120L144,128L144,139L151,148L139,154L132,160L127,173L117,171L107,177L97,188L55,179L48,183L38,183L27,190L20,184L16,164L10,156L0,154L1,144L13,135L10,124L20,112L14,95L23,96L31,83L34,67L49,58L44,53L45,47L36,43L30,45L17,40L19,35L8,36L11,29L11,16L7,10L16,4L27,5L27,1L38,0L44,6L71,13L89,21L105,23L114,28L125,32Z" transform="translate(140.0,736.0)"/>
-<path class="m-eu" data-n="Słowacja" data-iso="SK" data-k="eu" tabindex="0" aria-label="Słowacja: rejestracja EPR i regulamin sklepu" d="M85,6L81,23L76,25L70,21L56,23L54,29L48,34L30,38L30,44L15,45L5,41L0,32L1,27L4,20L12,19L18,10L28,3L33,5L37,0L43,9L55,3L71,0Z" transform="translate(589.0,638.0)"/>
-<path class="m-eu" data-n="Słowenia" data-iso="SI" data-k="eu" tabindex="0" aria-label="Słowenia: rejestracja EPR i regulamin sklepu" d="M51,8L37,16L37,24L32,27L33,33L25,34L19,30L17,33L4,33L6,31L4,17L0,15L5,9L18,11L26,6L42,4L44,0Z" transform="translate(535.0,707.0)"/>
+<path class="m-eu" data-id="szwecja" data-n="Szwecja" data-iso="SE" data-k="eu" tabindex="0" aria-label="Szwecja: rejestracja EPR i regulamin sklepu" d="M98,269L95,272L97,279L88,291L87,276L91,269ZM69,308L67,301L73,282L74,283ZM2,245L5,247L7,239L6,232L9,225L15,219L16,211L13,198L17,197L19,190L11,181L13,168L11,160L12,151L9,144L11,136L16,128L23,125L30,126L31,115L26,112L34,95L35,82L34,75L43,70L42,66L51,52L48,43L52,38L53,31L58,25L64,28L67,13L81,17L83,7L81,1L85,0L99,11L106,13L116,22L116,35L124,49L122,58L124,64L129,73L119,76L112,75L111,81L105,86L106,92L103,101L108,109L103,116L102,124L88,135L85,141L81,143L80,150L74,152L76,157L71,161L68,179L70,203L79,205L89,216L92,224L84,232L88,232L86,240L68,253L67,272L68,279L67,289L62,310L45,313L39,320L38,330L27,332L21,330L22,321L16,309L21,302L15,295L6,276L0,258L0,244ZM99,267L99,267ZM87,241L87,241ZM89,231L89,231Z" transform="translate(503.0,177.0)"/>
+<path class="m-eu" data-id="hiszpania" data-n="Hiszpania" data-iso="ES" data-k="eu" tabindex="0" aria-label="Hiszpania: rejestracja EPR i regulamin sklepu" d="M176,154L176,154ZM209,131L214,132L206,143L194,133L210,127ZM230,132L222,128L229,128ZM174,148L174,148ZM135,32L141,37L139,40L158,50L162,54L174,56L175,52L187,60L192,63L197,67L218,68L217,80L194,93L175,95L150,120L144,128L144,139L151,148L139,154L132,160L127,173L117,171L107,177L97,188L55,179L48,183L38,183L27,190L20,184L16,164L10,156L0,154L1,144L13,135L10,124L20,112L14,95L23,96L31,83L34,67L49,58L44,53L45,47L36,43L30,45L17,40L19,35L8,36L11,29L11,16L7,10L16,4L27,5L27,1L38,0L44,6L71,13L89,21L105,23L114,28L125,32Z" transform="translate(140.0,736.0)"/>
+<path class="m-eu" data-id="slowacja" data-n="Słowacja" data-iso="SK" data-k="eu" tabindex="0" aria-label="Słowacja: rejestracja EPR i regulamin sklepu" d="M85,6L81,23L76,25L70,21L56,23L54,29L48,34L30,38L30,44L15,45L5,41L0,32L1,27L4,20L12,19L18,10L28,3L33,5L37,0L43,9L55,3L71,0Z" transform="translate(589.0,638.0)"/>
+<path class="m-eu" data-id="slowenia" data-n="Słowenia" data-iso="SI" data-k="eu" tabindex="0" aria-label="Słowenia: rejestracja EPR i regulamin sklepu" d="M51,8L37,16L37,24L32,27L33,33L25,34L19,30L17,33L4,33L6,31L4,17L0,15L5,9L18,11L26,6L42,4L44,0Z" transform="translate(535.0,707.0)"/>
 <path class="m-x" aria-hidden="true" d="M68,38L64,44L68,57L76,62L69,72L71,81L69,84L55,88L57,77L50,76L38,66L32,77L17,69L10,62L15,58L10,52L16,49L8,44L10,30L4,31L5,23L0,6L10,0L21,0L31,7L32,13L44,19L43,27L57,32L63,28Z" transform="translate(626.0,719.0)"/>
 <path class="m-x" aria-hidden="true" d="M464,433L459,436L454,434L444,445L434,444L433,457L426,467L426,473L420,483L430,494L426,501L410,495L407,500L407,511L410,522L415,526L414,535L418,543L424,543L434,552L446,546L464,557L464,563L463,563L464,564L464,593L462,595L464,615L461,621L464,623L464,676L453,676L440,687L435,685L409,684L396,690L378,690L370,692L368,697L341,686L331,686L323,682L316,684L311,680L301,679L304,674L315,668L314,652L322,647L306,639L317,634L315,632L325,620L322,617L309,627L306,616L312,606L325,601L324,591L317,585L320,578L314,576L318,568L313,561L310,563L299,561L296,563L284,561L283,565L270,558L260,566L240,565L235,554L230,552L219,555L214,546L217,542L204,532L187,538L185,544L178,546L174,542L171,531L165,527L167,522L177,522L183,514L177,507L167,507L166,502L160,500L154,491L148,489L149,482L145,470L138,467L131,467L126,473L123,467L115,469L106,466L104,457L96,452L97,442L89,437L93,428L87,419L84,406L87,390L86,384L96,379L98,375L110,375L103,369L96,371L90,367L87,361L79,366L91,345L106,310L106,301L101,295L85,286L89,278L83,271L80,262L74,258L73,244L74,241L70,231L58,215L57,213L62,197L61,194L53,186L47,185L43,178L44,171L40,168L44,164L46,157L51,153L51,147L57,148L56,142L61,143L65,138L64,135L73,138L74,141L67,141L70,146L79,144L81,151L82,146L101,143L121,149L130,155L134,154L142,157L143,154L151,160L157,160L163,170L166,170L168,179L166,190L157,202L150,207L138,207L121,209L113,206L99,206L92,200L82,201L98,212L103,213L101,217L109,217L118,223L118,235L125,243L129,253L138,254L148,260L160,261L164,254L161,248L152,248L142,241L143,232L150,231L156,235L176,235L180,228L169,218L167,212L172,200L177,194L180,182L190,180L202,186L199,181L198,170L192,161L187,161L185,155L182,142L178,135L169,131L175,130L182,125L190,124L202,132L204,135L195,142L193,150L195,153L202,154L209,159L214,158L222,149L216,135L223,127L223,123L231,105L237,96L242,98L243,94L239,93L245,78L253,89L250,95L260,89L262,78L266,74L275,70L278,58L282,51L288,54L291,61L297,57L293,52L296,48L295,41L281,33L282,24L301,14L308,12L318,12L332,9L337,7L348,9L356,8L354,1L354,0L398,0L401,7L399,11L404,13L403,23L391,23L386,30L391,33L403,29L408,22L415,19L416,15L413,10L413,0L464,0ZM208,0L211,3L214,10L227,19L239,24L247,24L246,29L234,34L227,39L216,41L215,36L218,32L208,30L207,27L197,35L191,30L188,23L191,19L191,13L188,5L185,5L187,0L208,0ZM133,236L133,236ZM182,176L182,176ZM206,33L212,39L205,37ZM398,28L390,28L395,25ZM216,90L215,100L209,107L202,102L200,95L204,88ZM277,25L281,29L275,34L268,34L259,29L260,22ZM16,503L12,510L20,510L20,503L32,506L38,505L42,510L43,521L0,524L4,513L11,510L15,503ZM246,674L246,670L264,671L270,675L282,681L293,674L298,674L297,682L290,686L284,685L279,695L273,697L263,711L254,709L252,696L233,694L248,677Z" transform="translate(616.0,0.0)"/>
-<path class="m-eu" data-n="Rumunia" data-iso="RO" data-k="eu" tabindex="0" aria-label="Rumunia: rejestracja EPR i regulamin sklepu" d="M133,60L143,62L149,57L158,58L158,68L150,72L148,67L146,85L148,98L139,98L135,95L121,93L107,100L96,110L57,112L47,105L42,95L36,99L22,94L23,86L11,80L10,74L0,67L13,62L28,24L37,18L40,14L57,15L63,14L69,18L77,12L88,8L93,0L99,1L108,12L122,25L127,32L128,48Z" transform="translate(647.0,652.0)"/>
-<path class="m-eu" data-n="Portugalia" data-iso="PT" data-k="eu" tabindex="0" aria-label="Portugalia: rejestracja EPR i regulamin sklepu" d="M38,1L49,0L47,5L60,10L66,8L75,12L74,18L79,23L64,32L61,48L53,61L44,60L50,77L40,89L43,100L31,109L30,119L21,120L8,114L0,113L6,105L12,81L6,79L9,73L3,71L9,58L15,54L24,41L34,23L35,3Z" transform="translate(110.0,771.0)"/>
-<path class="m-eu" data-n="Polska" data-iso="PL" data-k="eu" tabindex="0" aria-label="Polska: rejestracja EPR i regulamin sklepu" d="M138,68L148,82L148,93L144,94L132,116L136,128L131,127L117,121L101,124L89,130L83,121L79,126L74,124L69,116L58,114L42,105L40,113L32,106L35,102L19,97L14,93L11,96L14,87L7,74L9,68L7,57L0,49L3,40L1,29L0,26L0,24L27,15L31,8L41,4L55,0L60,9L65,11L73,7L116,4L125,6L128,12L137,32L137,41L132,45L130,52L137,56Z" transform="translate(543.0,517.0)"/>
-<path class="m-reg" data-n="Norwegia" data-iso="NO" data-k="reg" tabindex="0" aria-label="Norwegia: regulamin sklepu" d="M245,133L241,134L243,140L241,150L227,146L224,161L218,158L213,164L212,171L208,176L211,185L202,199L203,203L194,208L195,215L194,228L186,245L191,248L190,259L183,258L176,261L171,269L169,277L172,284L171,293L173,301L171,314L179,323L177,330L173,331L176,344L175,352L169,358L166,365L167,372L165,380L162,378L155,374L152,365L147,378L141,378L126,394L113,400L102,397L92,386L92,375L95,374L101,363L89,371L86,369L89,360L101,356L95,355L105,343L101,344L92,356L87,359L91,338L89,326L100,326L112,327L118,325L108,324L93,325L90,317L94,316L90,310L93,300L107,291L112,290L122,292L126,288L112,289L115,283L122,280L127,280L133,275L131,270L136,267L145,268L148,274L156,272L156,268L163,264L162,258L158,265L147,271L144,264L154,249L164,242L164,236L171,231L173,220L177,213L177,209L186,207L189,203L180,206L181,196L189,184L202,180L192,180L197,173L202,175L200,168L195,170L197,163L206,156L209,164L209,152L219,150L211,150L211,146L217,141L219,134L223,132L224,124L227,125L231,117L235,115L236,124L238,113L241,113L242,121L243,111L247,111L249,108L254,112L253,108L248,103L258,98L264,106L264,100L271,87L269,84L273,79L277,83L281,82L279,90L279,101L287,79L289,80L290,91L296,79L293,77L295,73L302,74L304,91L305,79L308,76L319,81L322,81L326,86L319,92L309,93L317,96L319,101L323,98L329,98L330,104L324,103L324,109L319,113L317,120L316,117L318,109L315,104L308,102L303,97L297,102L292,103L289,110L290,127L285,138L274,134L270,139L262,138L253,126ZM89,325L89,325ZM88,344L88,344ZM321,99L321,99ZM169,220L169,220ZM132,267L132,267ZM128,274L128,274ZM263,86L261,92L255,95L252,91L259,89ZM278,75L284,77L279,79ZM265,92L262,99L260,96ZM268,91L268,91ZM186,156L186,160L181,163L183,157ZM178,166L178,166ZM198,139L198,147L192,147L196,138ZM234,105L234,105ZM243,107L243,107ZM231,109L234,111L228,121L223,123L224,117L230,104ZM174,214L174,214ZM173,210L173,210ZM161,239L161,239ZM217,122L221,124L221,131L217,132L215,136L213,128ZM203,148L208,140L210,146L205,152L200,153L190,158L193,153L197,151L200,147L200,136L203,131L204,144ZM0,68L7,62L9,65ZM219,0L219,0Z" transform="translate(343.0,44.0)"/>
-<path class="m-eu" data-n="Holandia" data-iso="NL" data-k="eu" tabindex="0" aria-label="Holandia: rejestracja EPR i regulamin sklepu" d="M37,65L32,62L35,56L20,46L12,48L2,43L12,42L10,37L19,26L22,15L43,3L54,3L59,7L55,28L50,39L38,41L41,48L36,59ZM12,48L7,51L0,46ZM47,1L47,1ZM42,2L42,2ZM30,4L30,4ZM33,2L33,2ZM26,9L26,9ZM9,39L9,39ZM53,0L53,0Z" transform="translate(386.0,548.0)"/>
+<path class="m-eu" data-id="rumunia" data-n="Rumunia" data-iso="RO" data-k="eu" tabindex="0" aria-label="Rumunia: rejestracja EPR i regulamin sklepu" d="M133,60L143,62L149,57L158,58L158,68L150,72L148,67L146,85L148,98L139,98L135,95L121,93L107,100L96,110L57,112L47,105L42,95L36,99L22,94L23,86L11,80L10,74L0,67L13,62L28,24L37,18L40,14L57,15L63,14L69,18L77,12L88,8L93,0L99,1L108,12L122,25L127,32L128,48Z" transform="translate(647.0,652.0)"/>
+<path class="m-eu" data-id="portugalia" data-n="Portugalia" data-iso="PT" data-k="eu" tabindex="0" aria-label="Portugalia: rejestracja EPR i regulamin sklepu" d="M38,1L49,0L47,5L60,10L66,8L75,12L74,18L79,23L64,32L61,48L53,61L44,60L50,77L40,89L43,100L31,109L30,119L21,120L8,114L0,113L6,105L12,81L6,79L9,73L3,71L9,58L15,54L24,41L34,23L35,3Z" transform="translate(110.0,771.0)"/>
+<path class="m-eu" data-id="polska" data-n="Polska" data-iso="PL" data-k="eu" tabindex="0" aria-label="Polska: rejestracja EPR i regulamin sklepu" d="M138,68L148,82L148,93L144,94L132,116L136,128L131,127L117,121L101,124L89,130L83,121L79,126L74,124L69,116L58,114L42,105L40,113L32,106L35,102L19,97L14,93L11,96L14,87L7,74L9,68L7,57L0,49L3,40L1,29L0,26L0,24L27,15L31,8L41,4L55,0L60,9L65,11L73,7L116,4L125,6L128,12L137,32L137,41L132,45L130,52L137,56Z" transform="translate(543.0,517.0)"/>
+<path class="m-reg" data-id="norwegia" data-n="Norwegia" data-iso="NO" data-k="reg" tabindex="0" aria-label="Norwegia: regulamin sklepu" d="M245,133L241,134L243,140L241,150L227,146L224,161L218,158L213,164L212,171L208,176L211,185L202,199L203,203L194,208L195,215L194,228L186,245L191,248L190,259L183,258L176,261L171,269L169,277L172,284L171,293L173,301L171,314L179,323L177,330L173,331L176,344L175,352L169,358L166,365L167,372L165,380L162,378L155,374L152,365L147,378L141,378L126,394L113,400L102,397L92,386L92,375L95,374L101,363L89,371L86,369L89,360L101,356L95,355L105,343L101,344L92,356L87,359L91,338L89,326L100,326L112,327L118,325L108,324L93,325L90,317L94,316L90,310L93,300L107,291L112,290L122,292L126,288L112,289L115,283L122,280L127,280L133,275L131,270L136,267L145,268L148,274L156,272L156,268L163,264L162,258L158,265L147,271L144,264L154,249L164,242L164,236L171,231L173,220L177,213L177,209L186,207L189,203L180,206L181,196L189,184L202,180L192,180L197,173L202,175L200,168L195,170L197,163L206,156L209,164L209,152L219,150L211,150L211,146L217,141L219,134L223,132L224,124L227,125L231,117L235,115L236,124L238,113L241,113L242,121L243,111L247,111L249,108L254,112L253,108L248,103L258,98L264,106L264,100L271,87L269,84L273,79L277,83L281,82L279,90L279,101L287,79L289,80L290,91L296,79L293,77L295,73L302,74L304,91L305,79L308,76L319,81L322,81L326,86L319,92L309,93L317,96L319,101L323,98L329,98L330,104L324,103L324,109L319,113L317,120L316,117L318,109L315,104L308,102L303,97L297,102L292,103L289,110L290,127L285,138L274,134L270,139L262,138L253,126ZM89,325L89,325ZM88,344L88,344ZM321,99L321,99ZM169,220L169,220ZM132,267L132,267ZM128,274L128,274ZM263,86L261,92L255,95L252,91L259,89ZM278,75L284,77L279,79ZM265,92L262,99L260,96ZM268,91L268,91ZM186,156L186,160L181,163L183,157ZM178,166L178,166ZM198,139L198,147L192,147L196,138ZM234,105L234,105ZM243,107L243,107ZM231,109L234,111L228,121L223,123L224,117L230,104ZM174,214L174,214ZM173,210L173,210ZM161,239L161,239ZM217,122L221,124L221,131L217,132L215,136L213,128ZM203,148L208,140L210,146L205,152L200,153L190,158L193,153L197,151L200,147L200,136L203,131L204,144ZM0,68L7,62L9,65ZM219,0L219,0Z" transform="translate(343.0,44.0)"/>
+<path class="m-eu" data-id="holandia" data-n="Holandia" data-iso="NL" data-k="eu" tabindex="0" aria-label="Holandia: rejestracja EPR i regulamin sklepu" d="M37,65L32,62L35,56L20,46L12,48L2,43L12,42L10,37L19,26L22,15L43,3L54,3L59,7L55,28L50,39L38,41L41,48L36,59ZM12,48L7,51L0,46ZM47,1L47,1ZM42,2L42,2ZM30,4L30,4ZM33,2L33,2ZM26,9L26,9ZM9,39L9,39ZM53,0L53,0Z" transform="translate(386.0,548.0)"/>
 <path class="m-x" aria-hidden="true" d="M11,0L18,7L33,15L29,22L22,21L16,32L18,39L2,27L0,25L0,15L7,2Z" transform="translate(625.0,781.0)"/>
 <path class="m-x" aria-hidden="true" d="M0,8L14,0L30,6L40,6L44,18L51,21L53,27L59,29L61,40L49,39L46,42L48,51L40,68L35,56L34,40L29,33L15,20L6,9Z" transform="translate(740.0,644.0)"/>
-<path class="m-eu" data-n="Malta" data-iso="MT" data-k="eu" tabindex="0" aria-label="Malta: rejestracja EPR i regulamin sklepu" d="M5,4L5,4ZM0,0L0,0Z" transform="translate(558.0,968.0)"/>
+<path class="m-eu" data-id="malta" data-n="Malta" data-iso="MT" data-k="eu" tabindex="0" aria-label="Malta: rejestracja EPR i regulamin sklepu" d="M5,4L5,4ZM0,0L0,0Z" transform="translate(558.0,968.0)"/>
 <path class="m-x" aria-hidden="true" d="M16,4L30,0L39,7L43,13L43,22L36,28L26,30L21,37L10,38L0,29L0,15L7,7Z" transform="translate(665.0,803.0)"/>
-<path class="m-eu" data-n="Luksemburg" data-iso="LU" data-k="eu" tabindex="0" aria-label="Luksemburg: rejestracja EPR i regulamin sklepu" d="M6,0L11,8L8,16L0,13L0,4Z" transform="translate(418.0,628.0)"/>
-<path class="m-eu" data-n="Litwa" data-iso="LT" data-k="eu" tabindex="0" aria-label="Litwa: rejestracja EPR i regulamin sklepu" d="M1,34L0,34L1,34ZM28,52L27,41L23,36L17,37L5,34L0,15L12,6L23,4L39,5L49,0L52,4L59,4L74,13L73,20L78,21L68,32L66,46L57,56L40,60L37,54Z" transform="translate(631.0,469.0)"/>
-<path class="m-eu" data-n="Łotwa" data-iso="LV" data-k="eu" tabindex="0" aria-label="Łotwa: rejestracja EPR i regulamin sklepu" d="M76,52L61,43L54,43L51,39L41,44L25,43L14,45L2,54L0,37L3,32L6,18L16,13L32,28L40,18L37,6L46,0L58,3L66,9L76,7L84,12L83,22L91,27L93,36L88,46L81,46Z" transform="translate(629.0,430.0)"/>
+<path class="m-eu" data-id="luksemburg" data-n="Luksemburg" data-iso="LU" data-k="eu" tabindex="0" aria-label="Luksemburg: rejestracja EPR i regulamin sklepu" d="M6,0L11,8L8,16L0,13L0,4Z" transform="translate(418.0,628.0)"/>
+<path class="m-eu" data-id="litwa" data-n="Litwa" data-iso="LT" data-k="eu" tabindex="0" aria-label="Litwa: rejestracja EPR i regulamin sklepu" d="M1,34L0,34L1,34ZM28,52L27,41L23,36L17,37L5,34L0,15L12,6L23,4L39,5L49,0L52,4L59,4L74,13L73,20L78,21L68,32L66,46L57,56L40,60L37,54Z" transform="translate(631.0,469.0)"/>
+<path class="m-eu" data-id="lotwa" data-n="Łotwa" data-iso="LV" data-k="eu" tabindex="0" aria-label="Łotwa: rejestracja EPR i regulamin sklepu" d="M76,52L61,43L54,43L51,39L41,44L25,43L14,45L2,54L0,37L3,32L6,18L16,13L32,28L40,18L37,6L46,0L58,3L66,9L76,7L84,12L83,22L91,27L93,36L88,46L81,46Z" transform="translate(629.0,430.0)"/>
 <path class="m-x" aria-hidden="true" d="M4,11L10,0L22,10L29,11L27,22L18,25L11,33L8,25L0,18Z" transform="translate(654.0,785.0)"/>
-<path class="m-eu" data-n="Włochy" data-iso="IT" data-k="eu" tabindex="0" aria-label="Włochy: rejestracja EPR i regulamin sklepu" d="M7,25L20,26L30,14L39,29L45,14L49,18L56,17L60,11L64,13L64,5L74,7L75,4L92,0L96,9L117,13L112,19L116,21L118,35L116,31L94,39L93,44L98,50L94,56L96,68L101,73L115,82L125,104L140,119L146,121L160,121L163,125L161,133L182,140L198,149L209,161L207,168L197,158L179,155L173,170L175,175L185,181L186,190L175,197L176,205L167,217L161,217L164,198L169,197L164,183L158,168L144,162L140,152L128,149L121,139L109,139L101,134L83,114L77,111L67,99L56,72L43,65L34,62L22,73L12,76L16,69L3,62L6,53L0,43L9,37L3,30ZM97,123L97,123ZM98,76L98,76ZM61,100L61,100ZM125,152L125,152ZM90,248L90,248ZM157,210L149,229L153,240L150,248L138,246L98,222L103,213L111,213L122,217L137,215L144,212ZM46,147L49,155L45,184L42,189L34,186L31,194L22,187L26,171L25,160L20,152L21,145L27,147L39,138ZM23,190L23,190ZM22,142L22,142Z" transform="translate(423.0,703.0)"/>
-<path class="m-eu" data-n="Irlandia" data-iso="IE" data-k="eu" tabindex="0" aria-label="Irlandia: rejestracja EPR i regulamin sklepu" d="M20,22L20,22ZM64,6L48,18L56,28L62,22L65,32L71,33L67,60L58,74L41,73L38,75L19,79L4,77L9,74L1,73L8,70L0,66L7,62L1,60L15,54L23,43L15,30L23,19L21,14L31,16L41,20L41,18L49,13L41,10L47,7L50,1L60,3L65,0Z" transform="translate(193.0,474.0)"/>
+<path class="m-eu" data-id="wlochy" data-n="Włochy" data-iso="IT" data-k="eu" tabindex="0" aria-label="Włochy: rejestracja EPR i regulamin sklepu" d="M7,25L20,26L30,14L39,29L45,14L49,18L56,17L60,11L64,13L64,5L74,7L75,4L92,0L96,9L117,13L112,19L116,21L118,35L116,31L94,39L93,44L98,50L94,56L96,68L101,73L115,82L125,104L140,119L146,121L160,121L163,125L161,133L182,140L198,149L209,161L207,168L197,158L179,155L173,170L175,175L185,181L186,190L175,197L176,205L167,217L161,217L164,198L169,197L164,183L158,168L144,162L140,152L128,149L121,139L109,139L101,134L83,114L77,111L67,99L56,72L43,65L34,62L22,73L12,76L16,69L3,62L6,53L0,43L9,37L3,30ZM97,123L97,123ZM98,76L98,76ZM61,100L61,100ZM125,152L125,152ZM90,248L90,248ZM157,210L149,229L153,240L150,248L138,246L98,222L103,213L111,213L122,217L137,215L144,212ZM46,147L49,155L45,184L42,189L34,186L31,194L22,187L26,171L25,160L20,152L21,145L27,147L39,138ZM23,190L23,190ZM22,142L22,142Z" transform="translate(423.0,703.0)"/>
+<path class="m-eu" data-id="irlandia" data-n="Irlandia" data-iso="IE" data-k="eu" tabindex="0" aria-label="Irlandia: rejestracja EPR i regulamin sklepu" d="M20,22L20,22ZM64,6L48,18L56,28L62,22L65,32L71,33L67,60L58,74L41,73L38,75L19,79L4,77L9,74L1,73L8,70L0,66L7,62L1,60L15,54L23,43L15,30L23,19L21,14L31,16L41,20L41,18L49,13L41,10L47,7L50,1L60,3L65,0Z" transform="translate(193.0,474.0)"/>
 <path class="m-x" aria-hidden="true" d="M91,34L99,33L94,38L97,42L93,46L103,57L99,60L99,68L86,77L79,79L67,79L59,82L46,81L41,84L35,84L21,73L16,60L13,61L1,56L9,54L17,49L14,36L0,27L13,30L22,33L18,27L26,25L19,17L8,16L4,12L9,11L10,8L17,12L17,3L21,2L22,8L28,9L25,0L32,1L37,15L30,27L31,32L39,26L40,29L46,19L49,20L50,28L55,22L61,23L64,33L66,25L70,32L76,28L82,31L84,25L90,26Z" transform="translate(159.0,165.0)"/>
-<path class="m-eu" data-n="Węgry" data-iso="HU" data-k="eu" tabindex="0" aria-label="Węgry: rejestracja EPR i regulamin sklepu" d="M91,2L105,11L96,17L81,55L68,60L57,60L47,66L40,71L29,71L22,68L7,56L0,48L5,44L6,26L14,27L15,20L25,24L40,23L40,17L58,13L64,8L66,2L80,0L86,4Z" transform="translate(579.0,659.0)"/>
-<path class="m-eu" data-n="Grecja" data-iso="GR" data-k="eu" tabindex="0" aria-label="Grecja: rejestracja EPR i regulamin sklepu" d="M167,116L167,116ZM22,96L22,96ZM29,110L29,110ZM22,91L22,91ZM25,97L25,97ZM9,72L0,66L3,63ZM72,75L86,80L91,90L81,87L70,79ZM78,70L78,70ZM80,69L80,69ZM96,75L96,75ZM90,32L90,32ZM79,99L79,99ZM76,143L76,143ZM159,145L159,145ZM149,110L149,110ZM149,116L149,116ZM121,116L121,116ZM115,114L115,114ZM122,130L122,130ZM119,123L119,123ZM141,91L141,91ZM127,100L127,100ZM127,119L127,119ZM140,121L140,121ZM95,105L95,105ZM98,111L98,111ZM102,124L102,124ZM107,105L107,105ZM107,99L107,99ZM112,102L112,102ZM105,120L105,120ZM125,84L119,76L125,76ZM126,56L130,63L123,64L116,61ZM107,33L107,33ZM105,44L105,44ZM116,105L116,105ZM100,115L100,115ZM170,131L166,126L175,118ZM94,156L104,159L111,156L127,156L133,159L141,155L143,159L115,167L113,164L96,163L88,160ZM113,0L119,7L115,12L116,18L112,25L94,21L83,25L77,31L71,32L75,39L65,45L52,41L53,52L68,68L60,70L63,75L57,79L70,83L85,90L89,103L79,97L69,102L79,111L73,115L64,111L71,123L73,135L68,129L61,137L54,125L51,133L44,125L42,114L33,108L37,99L45,95L67,101L70,95L55,90L38,96L31,95L23,81L13,74L6,66L13,63L23,42L21,36L32,35L37,28L47,26L54,20L67,17L82,10L96,15L111,9L108,2Z" transform="translate(654.0,805.0)"/>
-<path class="m-eu" data-n="Niemcy" data-iso="DE" data-k="eu" tabindex="0" aria-label="Niemcy: rejestracja EPR i regulamin sklepu" d="M51,174L37,168L33,172L21,171L21,160L26,147L31,139L20,134L9,133L4,126L7,118L2,110L6,106L1,95L0,89L5,78L2,71L14,69L19,58L23,37L25,28L35,28L38,34L41,33L44,24L49,23L48,15L45,12L49,9L45,0L60,2L65,11L73,15L77,13L75,22L82,24L92,18L98,11L104,13L110,19L114,18L116,26L122,28L124,39L121,48L128,56L130,67L128,73L135,86L132,95L126,95L97,108L94,114L98,119L100,129L119,145L117,151L103,160L107,176L101,171L94,170L74,178L65,174L63,179L55,173ZM114,13L109,16L106,9L110,6ZM121,23L121,25L121,23ZM81,13L81,13ZM40,3L40,3ZM44,5L44,5Z" transform="translate(422.0,518.0)"/>
-<path class="m-eu" data-n="Francja" data-iso="FR" data-k="eu" tabindex="0" aria-label="Francja: rejestracja EPR i regulamin sklepu" d="M216,205L217,220L210,239L203,234L200,215L203,211ZM191,90L181,92L180,96L164,116L163,122L170,116L175,117L178,129L174,134L180,141L171,147L177,157L174,166L187,173L183,180L182,181L181,181L165,193L158,195L146,190L140,185L133,185L124,179L109,187L104,193L106,205L85,204L80,200L75,197L63,189L62,193L50,191L46,187L27,177L29,174L23,169L29,166L44,121L49,127L46,116L47,103L37,96L34,80L38,77L30,75L32,72L10,59L4,57L0,51L6,49L2,40L26,38L33,46L37,45L53,48L51,23L59,24L60,31L74,36L84,34L81,28L98,23L104,18L106,7L111,2L121,0L124,10L128,9L135,21L143,23L142,29L153,27L152,35L161,42L166,42L174,45L179,52L190,53L201,58L196,66L191,79ZM44,112L44,112Z" transform="translate(252.0,599.0)"/>
-<path class="m-eu" data-n="Finlandia" data-iso="FI" data-k="eu" tabindex="0" aria-label="Finlandia: rejestracja EPR i regulamin sklepu" d="M44,109L39,100L37,94L39,85L31,71L31,58L21,49L14,47L0,36L8,29L17,41L25,42L29,37L40,41L45,30L44,13L47,6L52,5L58,0L63,5L70,7L73,12L71,20L72,23L68,27L72,30L71,37L75,44L81,45L89,53L90,56L85,72L86,74L98,90L102,100L101,103L102,117L108,121L111,130L117,137L113,145L129,154L134,160L134,169L119,204L107,225L101,226L84,235L78,239L54,252L56,247L52,243L48,248L48,240L34,237L32,228L33,213L28,204L28,198L24,189L29,179L27,175L35,171L36,163L43,156L51,139L52,132L59,129L57,115L49,109ZM41,242L41,242ZM23,174L23,174ZM43,241L43,241ZM34,238L34,238ZM40,247L40,247ZM38,248L38,248ZM54,127L54,127Z" transform="translate(588.0,141.0)"/>
-<path class="m-eu" data-n="Estonia" data-iso="EE" data-k="eu" tabindex="0" aria-label="Estonia: rejestracja EPR i regulamin sklepu" d="M71,47L61,49L53,43L41,40L32,46L33,34L23,36L17,23L17,17L24,13L26,9L39,5L39,2L53,2L57,3L69,0L66,16L69,29L75,38ZM8,32L17,34L11,41L5,44L0,36ZM11,27L7,30L1,25L7,21ZM18,32L18,32Z" transform="translate(634.0,390.0)"/>
-<path class="m-eu" data-n="Dania" data-iso="DK" data-k="eu" tabindex="0" aria-label="Dania: rejestracja EPR i regulamin sklepu" d="M59,46L54,54L57,58L53,60L50,70L47,60L42,60L38,48L44,43L49,48L50,42L59,40ZM21,68L6,66L6,54L0,49L2,26L8,29L16,17L13,17L10,23L4,20L8,14L20,12L26,4L33,0L33,12L29,18L29,26L36,29L36,34L29,36L27,44L19,53L17,63ZM33,50L35,62L30,63L24,61L23,52ZM43,67L48,69L44,74L38,70ZM34,71L34,71ZM59,66L59,66ZM60,51L60,51ZM31,68L31,68ZM25,67L25,67ZM33,46L33,46ZM39,12L39,12ZM93,63L87,62L88,57Z" transform="translate(461.0,452.0)"/>
-<path class="m-eu" data-n="Czechy" data-iso="CZ" data-k="eu" tabindex="0" aria-label="Czechy: rejestracja EPR i regulamin sklepu" d="M101,31L91,38L85,47L77,48L74,55L66,51L59,52L42,47L38,57L28,57L25,53L6,37L4,27L0,22L3,16L32,3L38,3L41,0L46,4L62,9L59,13L67,20L69,12L85,21L96,23Z" transform="translate(516.0,610.0)"/>
-<path class="m-eu" data-n="Cypr" data-iso="CY" data-k="eu" tabindex="0" aria-label="Cypr: rejestracja EPR i regulamin sklepu" d="M6,5L31,0L14,17L4,17L0,12Z" transform="translate(917.0,925.0)"/>
-<path class="m-eu" data-n="Chorwacja" data-iso="HR" data-k="eu" tabindex="0" aria-label="Chorwacja: rejestracja EPR i regulamin sklepu" d="M0,25L13,25L15,22L21,26L29,25L28,19L33,16L33,8L47,0L62,12L69,15L80,15L87,10L92,27L91,35L85,31L71,32L55,28L45,35L37,32L36,42L43,48L45,54L54,64L65,71L71,83L58,73L42,71L27,54L32,53L22,44L21,35L12,29L6,41L1,35ZM54,83L54,83ZM64,79L64,79ZM56,76L56,76ZM29,59L29,59ZM21,37L21,37ZM21,42L21,42ZM28,52L28,52ZM28,62L28,62ZM31,61L31,61ZM15,45L15,45ZM72,87L72,87ZM86,91L88,93L72,84Z" transform="translate(539.0,715.0)"/>
-<path class="m-eu" data-n="Bułgaria" data-iso="BG" data-k="eu" tabindex="0" aria-label="Bułgaria: rejestracja EPR i regulamin sklepu" d="M105,48L97,51L92,48L80,54L77,60L72,62L75,69L60,75L46,70L31,77L18,80L18,71L14,65L5,58L7,55L5,46L12,36L4,31L0,18L4,12L14,19L53,17L64,7L78,0L92,2L96,5L105,5L105,13L97,20L99,30L93,38Z" transform="translate(690.0,745.0)"/>
+<path class="m-eu" data-id="wegry" data-n="Węgry" data-iso="HU" data-k="eu" tabindex="0" aria-label="Węgry: rejestracja EPR i regulamin sklepu" d="M91,2L105,11L96,17L81,55L68,60L57,60L47,66L40,71L29,71L22,68L7,56L0,48L5,44L6,26L14,27L15,20L25,24L40,23L40,17L58,13L64,8L66,2L80,0L86,4Z" transform="translate(579.0,659.0)"/>
+<path class="m-eu" data-id="grecja" data-n="Grecja" data-iso="GR" data-k="eu" tabindex="0" aria-label="Grecja: rejestracja EPR i regulamin sklepu" d="M167,116L167,116ZM22,96L22,96ZM29,110L29,110ZM22,91L22,91ZM25,97L25,97ZM9,72L0,66L3,63ZM72,75L86,80L91,90L81,87L70,79ZM78,70L78,70ZM80,69L80,69ZM96,75L96,75ZM90,32L90,32ZM79,99L79,99ZM76,143L76,143ZM159,145L159,145ZM149,110L149,110ZM149,116L149,116ZM121,116L121,116ZM115,114L115,114ZM122,130L122,130ZM119,123L119,123ZM141,91L141,91ZM127,100L127,100ZM127,119L127,119ZM140,121L140,121ZM95,105L95,105ZM98,111L98,111ZM102,124L102,124ZM107,105L107,105ZM107,99L107,99ZM112,102L112,102ZM105,120L105,120ZM125,84L119,76L125,76ZM126,56L130,63L123,64L116,61ZM107,33L107,33ZM105,44L105,44ZM116,105L116,105ZM100,115L100,115ZM170,131L166,126L175,118ZM94,156L104,159L111,156L127,156L133,159L141,155L143,159L115,167L113,164L96,163L88,160ZM113,0L119,7L115,12L116,18L112,25L94,21L83,25L77,31L71,32L75,39L65,45L52,41L53,52L68,68L60,70L63,75L57,79L70,83L85,90L89,103L79,97L69,102L79,111L73,115L64,111L71,123L73,135L68,129L61,137L54,125L51,133L44,125L42,114L33,108L37,99L45,95L67,101L70,95L55,90L38,96L31,95L23,81L13,74L6,66L13,63L23,42L21,36L32,35L37,28L47,26L54,20L67,17L82,10L96,15L111,9L108,2Z" transform="translate(654.0,805.0)"/>
+<path class="m-eu" data-id="niemcy" data-n="Niemcy" data-iso="DE" data-k="eu" tabindex="0" aria-label="Niemcy: rejestracja EPR i regulamin sklepu" d="M51,174L37,168L33,172L21,171L21,160L26,147L31,139L20,134L9,133L4,126L7,118L2,110L6,106L1,95L0,89L5,78L2,71L14,69L19,58L23,37L25,28L35,28L38,34L41,33L44,24L49,23L48,15L45,12L49,9L45,0L60,2L65,11L73,15L77,13L75,22L82,24L92,18L98,11L104,13L110,19L114,18L116,26L122,28L124,39L121,48L128,56L130,67L128,73L135,86L132,95L126,95L97,108L94,114L98,119L100,129L119,145L117,151L103,160L107,176L101,171L94,170L74,178L65,174L63,179L55,173ZM114,13L109,16L106,9L110,6ZM121,23L121,25L121,23ZM81,13L81,13ZM40,3L40,3ZM44,5L44,5Z" transform="translate(422.0,518.0)"/>
+<path class="m-eu" data-id="francja" data-n="Francja" data-iso="FR" data-k="eu" tabindex="0" aria-label="Francja: rejestracja EPR i regulamin sklepu" d="M216,205L217,220L210,239L203,234L200,215L203,211ZM191,90L181,92L180,96L164,116L163,122L170,116L175,117L178,129L174,134L180,141L171,147L177,157L174,166L187,173L183,180L182,181L181,181L165,193L158,195L146,190L140,185L133,185L124,179L109,187L104,193L106,205L85,204L80,200L75,197L63,189L62,193L50,191L46,187L27,177L29,174L23,169L29,166L44,121L49,127L46,116L47,103L37,96L34,80L38,77L30,75L32,72L10,59L4,57L0,51L6,49L2,40L26,38L33,46L37,45L53,48L51,23L59,24L60,31L74,36L84,34L81,28L98,23L104,18L106,7L111,2L121,0L124,10L128,9L135,21L143,23L142,29L153,27L152,35L161,42L166,42L174,45L179,52L190,53L201,58L196,66L191,79ZM44,112L44,112Z" transform="translate(252.0,599.0)"/>
+<path class="m-eu" data-id="finlandia" data-n="Finlandia" data-iso="FI" data-k="eu" tabindex="0" aria-label="Finlandia: rejestracja EPR i regulamin sklepu" d="M44,109L39,100L37,94L39,85L31,71L31,58L21,49L14,47L0,36L8,29L17,41L25,42L29,37L40,41L45,30L44,13L47,6L52,5L58,0L63,5L70,7L73,12L71,20L72,23L68,27L72,30L71,37L75,44L81,45L89,53L90,56L85,72L86,74L98,90L102,100L101,103L102,117L108,121L111,130L117,137L113,145L129,154L134,160L134,169L119,204L107,225L101,226L84,235L78,239L54,252L56,247L52,243L48,248L48,240L34,237L32,228L33,213L28,204L28,198L24,189L29,179L27,175L35,171L36,163L43,156L51,139L52,132L59,129L57,115L49,109ZM41,242L41,242ZM23,174L23,174ZM43,241L43,241ZM34,238L34,238ZM40,247L40,247ZM38,248L38,248ZM54,127L54,127Z" transform="translate(588.0,141.0)"/>
+<path class="m-eu" data-id="estonia" data-n="Estonia" data-iso="EE" data-k="eu" tabindex="0" aria-label="Estonia: rejestracja EPR i regulamin sklepu" d="M71,47L61,49L53,43L41,40L32,46L33,34L23,36L17,23L17,17L24,13L26,9L39,5L39,2L53,2L57,3L69,0L66,16L69,29L75,38ZM8,32L17,34L11,41L5,44L0,36ZM11,27L7,30L1,25L7,21ZM18,32L18,32Z" transform="translate(634.0,390.0)"/>
+<path class="m-eu" data-id="dania" data-n="Dania" data-iso="DK" data-k="eu" tabindex="0" aria-label="Dania: rejestracja EPR i regulamin sklepu" d="M59,46L54,54L57,58L53,60L50,70L47,60L42,60L38,48L44,43L49,48L50,42L59,40ZM21,68L6,66L6,54L0,49L2,26L8,29L16,17L13,17L10,23L4,20L8,14L20,12L26,4L33,0L33,12L29,18L29,26L36,29L36,34L29,36L27,44L19,53L17,63ZM33,50L35,62L30,63L24,61L23,52ZM43,67L48,69L44,74L38,70ZM34,71L34,71ZM59,66L59,66ZM60,51L60,51ZM31,68L31,68ZM25,67L25,67ZM33,46L33,46ZM39,12L39,12ZM93,63L87,62L88,57Z" transform="translate(461.0,452.0)"/>
+<path class="m-eu" data-id="czechy" data-n="Czechy" data-iso="CZ" data-k="eu" tabindex="0" aria-label="Czechy: rejestracja EPR i regulamin sklepu" d="M101,31L91,38L85,47L77,48L74,55L66,51L59,52L42,47L38,57L28,57L25,53L6,37L4,27L0,22L3,16L32,3L38,3L41,0L46,4L62,9L59,13L67,20L69,12L85,21L96,23Z" transform="translate(516.0,610.0)"/>
+<path class="m-eu" data-id="cypr" data-n="Cypr" data-iso="CY" data-k="eu" tabindex="0" aria-label="Cypr: rejestracja EPR i regulamin sklepu" d="M6,5L31,0L14,17L4,17L0,12Z" transform="translate(917.0,925.0)"/>
+<path class="m-eu" data-id="chorwacja" data-n="Chorwacja" data-iso="HR" data-k="eu" tabindex="0" aria-label="Chorwacja: rejestracja EPR i regulamin sklepu" d="M0,25L13,25L15,22L21,26L29,25L28,19L33,16L33,8L47,0L62,12L69,15L80,15L87,10L92,27L91,35L85,31L71,32L55,28L45,35L37,32L36,42L43,48L45,54L54,64L65,71L71,83L58,73L42,71L27,54L32,53L22,44L21,35L12,29L6,41L1,35ZM54,83L54,83ZM64,79L64,79ZM56,76L56,76ZM29,59L29,59ZM21,37L21,37ZM21,42L21,42ZM28,52L28,52ZM28,62L28,62ZM31,61L31,61ZM15,45L15,45ZM72,87L72,87ZM86,91L88,93L72,84Z" transform="translate(539.0,715.0)"/>
+<path class="m-eu" data-id="bulgaria" data-n="Bułgaria" data-iso="BG" data-k="eu" tabindex="0" aria-label="Bułgaria: rejestracja EPR i regulamin sklepu" d="M105,48L97,51L92,48L80,54L77,60L72,62L75,69L60,75L46,70L31,77L18,80L18,71L14,65L5,58L7,55L5,46L12,36L4,31L0,18L4,12L14,19L53,17L64,7L78,0L92,2L96,5L105,5L105,13L97,20L99,30L93,38Z" transform="translate(690.0,745.0)"/>
 <path class="m-x" aria-hidden="true" d="M61,38L57,40L50,53L50,63L36,56L35,55L29,43L18,36L9,26L7,20L0,14L1,4L9,7L19,0L35,4L49,3L55,7L61,6L59,20L67,25L61,28L66,34Z" transform="translate(575.0,743.0)"/>
-<path class="m-eu" data-n="Belgia" data-iso="BE" data-k="eu" tabindex="0" aria-label="Belgia: rejestracja EPR i regulamin sklepu" d="M25,2L33,0L48,10L45,16L50,19L55,30L51,34L45,38L45,47L40,47L31,40L32,32L21,34L22,28L14,26L7,14L3,15L0,5L13,0L20,5Z" transform="translate(373.0,594.0)"/>
+<path class="m-eu" data-id="belgia" data-n="Belgia" data-iso="BE" data-k="eu" tabindex="0" aria-label="Belgia: rejestracja EPR i regulamin sklepu" d="M25,2L33,0L48,10L45,16L50,19L55,30L51,34L45,38L45,47L40,47L31,40L32,32L21,34L22,28L14,26L7,14L3,15L0,5L13,0L20,5Z" transform="translate(373.0,594.0)"/>
 <path class="m-x" aria-hidden="true" d="M123,80L113,84L109,96L111,104L105,100L94,105L89,101L82,104L63,107L60,104L42,104L20,109L10,119L9,107L2,103L4,96L9,92L9,83L0,63L17,59L26,49L28,35L38,24L33,23L34,16L39,10L46,10L51,0L60,3L68,1L71,7L76,1L83,1L90,4L94,16L93,23L99,25L105,34L111,36L112,41L122,41L128,48L122,56L112,56L110,61L116,65L119,76Z" transform="translate(671.0,466.0)"/>
-<path class="m-eu" data-n="Austria" data-iso="AT" data-k="eu" tabindex="0" aria-label="Austria: rejestracja EPR i regulamin sklepu" d="M0,41L0,35L4,34L12,40L14,35L23,39L43,31L50,32L56,37L52,21L66,12L68,6L71,10L81,10L85,0L102,5L109,4L117,8L116,13L121,22L120,29L112,28L111,46L106,50L104,54L88,56L80,61L67,59L46,55L42,46L25,50L24,53L14,51L0,46Z" transform="translate(473.0,657.0)"/>
+<path class="m-eu" data-id="austria" data-n="Austria" data-iso="AT" data-k="eu" tabindex="0" aria-label="Austria: rejestracja EPR i regulamin sklepu" d="M0,41L0,35L4,34L12,40L14,35L23,39L43,31L50,32L56,37L52,21L66,12L68,6L71,10L81,10L85,0L102,5L109,4L117,8L116,13L121,22L120,29L112,28L111,46L106,50L104,54L88,56L80,61L67,59L46,55L42,46L25,50L24,53L14,51L0,46Z" transform="translate(473.0,657.0)"/>
 <path class="m-x" aria-hidden="true" d="M2,18L0,11L6,0L13,1L21,8L24,16L24,30L34,39L36,45L26,66L19,69L16,61L9,58L5,47L6,20Z" transform="translate(641.0,802.0)"/>
-<circle class="m-dot" data-n="Malta" data-iso="MT" data-k="eu" cx="1121.0" cy="1940.0" r="9" aria-hidden="true"/>
-<circle class="m-dot" data-n="Luksemburg" data-iso="LU" data-k="eu" cx="841.0" cy="1264.0" r="9" aria-hidden="true"/>
-<circle class="m-dot" data-n="Cypr" data-iso="CY" data-k="eu" cx="1845.0" cy="1860.0" r="9" aria-hidden="true"/>
+<circle class="m-dot" data-id="malta" data-n="Malta" data-iso="MT" data-k="eu" cx="1121.0" cy="1940.0" r="9" aria-hidden="true"/>
+<circle class="m-dot" data-id="luksemburg" data-n="Luksemburg" data-iso="LU" data-k="eu" cx="841.0" cy="1264.0" r="9" aria-hidden="true"/>
+<circle class="m-dot" data-id="cypr" data-n="Cypr" data-iso="CY" data-k="eu" cx="1845.0" cy="1860.0" r="9" aria-hidden="true"/>
 </svg></div>
   </div>
 </div></section>
 
-<section class="sec" id="nis2" style="padding-top:0"><div class="wrap">
-  <div class="head">
-    <div><span class="sub">Cyberbezpieczeństwo</span><h2>Czy Państwa organizacja spełnia wymogi NIS2?</h2></div>
-    <p class="lead">Dyrektywa obowiązuje na podstawie znowelizowanej ustawy o krajowym systemie cyberbezpieczeństwa. Obejmuje także firmy współpracujące z podmiotami kluczowymi.</p>
-  </div>
-  <div class="nis-grid">
-    <div>
-      <div class="nis-date"><small>Nowelizacja UKSC obowiązuje od</small><b>3.04.2026</b><p>Od tego dnia organy nadzorcze mogą egzekwować nowe obowiązki.</p></div>
-      <div class="ent">
-        <div><b>Podmioty kluczowe</b><span>ponad 250 pracowników, przychody powyżej 50 mln EUR</span></div>
-        <div><b>Podmioty ważne</b><span>co najmniej 50 pracowników, przychody powyżej 10 mln EUR</span></div>
-      </div>
-    </div>
-    <ul class="req">
-      <li><span class="v">24 h</span><div><h3>Wczesne ostrzeżenie o incydencie</h3><p>Pełne zgłoszenie w 72 godziny, raport końcowy po miesiącu.</p></div></li>
-      <li><span class="v">300%</span><div><h3>Odpowiedzialność osobista kierownictwa</h3><p>Maksymalna kara odniesiona do wynagrodzenia osoby zarządzającej.</p></div></li>
-      <li><span class="v">24/7</span><div><h3>Cyberodporność</h3><p>Ciągłe monitorowanie systemów i nowoczesne zabezpieczenia IT.</p></div></li>
-      <li><span class="v">UE</span><div><h3>Wymiana informacji</h3><p>Obowiązkowa współpraca i wymiana danych o zagrożeniach między państwami członkowskimi.</p></div></li>
-    </ul>
-  </div>
-  <div class="fines">
-    <div><small>Sektor kluczowy</small><b>10 mln € lub 2%</b><p>rocznych przychodów – organ stosuje wartość wyższą</p></div>
-    <div><small>Sektor ważny</small><b>7 mln € lub 1,4%</b><p>rocznych przychodów – organ stosuje wartość wyższą</p></div>
-    <div><small>Współpraca z Rulity</small><b>Audyt, wdrożenie, SOC</b><p>Analiza luk, ochrona infrastruktury i całodobowy nadzór nad bezpieczeństwem.</p></div>
+<section class="sec" id="nis2"><div class="wrap nis">
+  <div><p class="kick">NIS2 · cyberbezpieczeństwo</p><h2>Czy Państwa organizacja spełnia wymogi NIS2?</h2>
+    <p class="lead" style="margin-top:16px">Znowelizowana ustawa o krajowym systemie cyberbezpieczeństwa obejmuje podmioty kluczowe i ważne oraz firmy, które z nimi współpracują.</p>
+    <div class="date"><b>3.04.2026</b><span>wejście w życie nowelizacji UKSC</span></div>
+    <p class="disc">Materiał informacyjny, nie stanowi porady prawnej.</p></div>
+  <div class="big">
+    <div class="wcard"><img class="ico" src="assets/ds/modern/ikony/kolor/rulity-modern-deadline.svg" width="44" height="44" alt="" loading="lazy"><b class="ink">24 / 72 h</b><p>Wczesne ostrzeżenie i pełne zgłoszenie incydentu, raport końcowy po miesiącu.</p></div>
+    <div class="wcard"><img class="ico" src="assets/ds/modern/ikony/kolor/rulity-modern-przedstawiciel.svg" width="44" height="44" alt="" loading="lazy"><b>300%</b><p>wynagrodzenia – kara dla kierownictwa za brak wdrożenia wymogów.</p></div>
+    <div class="wcard"><img class="ico" src="assets/ds/modern/ikony/kolor/rulity-modern-kara.svg" width="44" height="44" alt="" loading="lazy"><b>10 mln €</b><p>lub 2% rocznych przychodów – podmiot kluczowy. Organ stosuje wartość wyższą.</p></div>
+    <div class="wcard"><img class="ico" src="assets/ds/modern/ikony/kolor/rulity-modern-uwaga.svg" width="44" height="44" alt="" loading="lazy"><b>7 mln €</b><p>lub 1,4% rocznych przychodów – podmiot ważny.</p></div>
   </div>
 </div></section>
 
-<section class="sec packages" id="pakiety"><div class="wrap">
-  <div class="head">
-    <div><span class="sub">Pakiety współpracy</span><h2>Stała obsługa, stała cena</h2></div>
-    <p class="lead">Zakres dopasowany do przychodów i liczby rynków. Wycenę przedstawiamy po krótkiej rozmowie.</p>
-  </div>
-  <div class="pk">
-    <article>
-      <p class="tag"></p>
-      <h3>START</h3>
-      <p class="aud">dla firm o przychodach 1–5 mln zł</p>
-      <p class="resp"><span>Czas odpowiedzi</span><b>do 72 h</b></p>
-      <ul>
-        <li>Rejestracje EPR – do 5 rynków UE</li>
-        <li>Monitoring prawny – do 5 rynków UE</li>
-        <li>Compliance i obsługa prawna – 5 rynków UE</li>
-        <li>Konsultacje prawne (fair use)</li>
-        <li>Dokumentacja sprzedażowa – Polska</li>
-        <li>Windykacja należności</li>
-      </ul>
-      <a class="btn btn-ghost" href="mailto:biuro@rulity.pl?subject=Pakiet%20START">Zapytaj o pakiet START</a>
-    </article>
-    <article class="core">
-      <p class="tag">wybierany najczęściej</p>
-      <h3>CORE</h3>
-      <p class="aud">dla firm o przychodach 5–20 mln zł</p>
-      <p class="resp"><span>Czas odpowiedzi</span><b>do 48 h</b></p>
-      <ul>
-        <li class="plus">Dedykowany opiekun klienta</li>
-        <li>Rejestracje EPR – do 10 rynków UE</li>
-        <li>Monitoring prawny – cała UE</li>
-        <li>Compliance i obsługa prawna – 10 rynków UE</li>
-        <li>Konsultacje prawne (fair use)</li>
-        <li>Dokumentacja sprzedażowa – do 5 rynków UE</li>
-        <li>Windykacja należności</li>
-        <li class="plus">Ochrona marki na marketplace</li>
-      </ul>
-      <a class="btn btn-gold" href="mailto:biuro@rulity.pl?subject=Pakiet%20CORE">Zapytaj o pakiet CORE</a>
-    </article>
-    <article>
-      <p class="tag"></p>
-      <h3>PRO</h3>
-      <p class="aud">dla firm o przychodach powyżej 20 mln zł</p>
-      <p class="resp"><span>Czas odpowiedzi</span><b>do 24 h</b></p>
-      <ul>
-        <li class="plus">Dedykowany opiekun klienta</li>
-        <li>Rejestracje EPR – cała UE</li>
-        <li>Monitoring prawny – cała UE</li>
-        <li>Compliance i obsługa prawna – cała UE</li>
-        <li>Konsultacje prawne – bez limitu</li>
-        <li>Dokumentacja sprzedażowa – wszystkie kanały</li>
-        <li>Windykacja należności</li>
-        <li class="plus">Ochrona marki na marketplace</li>
-        <li class="plus">Comiesięczne spotkanie z zarządem</li>
-      </ul>
-      <a class="btn btn-ghost" href="mailto:biuro@rulity.pl?subject=Pakiet%20PRO">Zapytaj o pakiet PRO</a>
-    </article>
-  </div>
-  <p class="pk-note">Koszty upoważnionych przedstawicieli oraz opłaty zależne od ilości opakowań rozliczane są odrębnie.</p>
+<section class="sec" id="pakiety"><div class="wrap">
+  <div class="sec-head"><div><p class="kick">Pakiety współpracy</p><h2>Stała obsługa, stała cena</h2></div><p class="lead">Zakres dopasowany do przychodów i liczby rynków. Wycenę przedstawiamy po krótkiej rozmowie.</p></div>
+  <div class="pk"><article class="ocard"><h3>START</h3><p class="aud">przychody 1–5 mln zł</p>
+      <p class="resp"><span>Odpowiedź merytoryczna</span><b>do 72 h</b></p><ul><li>Rejestracje EPR – do 5 rynków UE</li><li>Monitoring prawny – do 5 rynków UE</li><li>Compliance i obsługa prawna – 5 rynków UE</li><li>Konsultacje prawne (fair use)</li><li>Dokumentacja sprzedażowa – Polska</li><li>Windykacja należności</li></ul><a class="pill pill-line" href="mailto:biuro@rulity.pl?subject=Pakiet%20START">Zapytaj o pakiet START</a></article><article class="wcard"><span class="tag">Najczęściej wybierany</span><h3>CORE</h3><p class="aud">przychody 5–20 mln zł</p>
+      <p class="resp"><span>Odpowiedź merytoryczna</span><b>do 48 h</b></p><ul><li>Dedykowany opiekun klienta</li><li>Rejestracje EPR – do 10 rynków UE</li><li>Monitoring prawny – cała UE</li><li>Compliance i obsługa prawna – 10 rynków UE</li><li>Konsultacje prawne (fair use)</li><li>Dokumentacja sprzedażowa – do 5 rynków UE</li><li>Windykacja należności</li><li>Ochrona marki na marketplace</li></ul><a class="pill pill-blue" href="mailto:biuro@rulity.pl?subject=Pakiet%20CORE">Zapytaj o pakiet CORE</a></article><article class="ocard"><h3>PRO</h3><p class="aud">przychody powyżej 20 mln zł</p>
+      <p class="resp"><span>Odpowiedź merytoryczna</span><b>do 24 h</b></p><ul><li>Dedykowany opiekun klienta</li><li>Rejestracje EPR – cała UE</li><li>Monitoring prawny – cała UE</li><li>Compliance i obsługa prawna – cała UE</li><li>Konsultacje prawne – bez limitu</li><li>Dokumentacja sprzedażowa – wszystkie kanały</li><li>Windykacja należności</li><li>Ochrona marki na marketplace</li><li>Comiesięczne spotkanie z zarządem</li></ul><a class="pill pill-line" href="mailto:biuro@rulity.pl?subject=Pakiet%20PRO">Zapytaj o pakiet PRO</a></article></div>
+  <p class="note">Koszty upoważnionych przedstawicieli oraz opłaty zależne od ilości opakowań rozliczane są odrębnie.</p>
 </div></section>
 
 <section class="sec" id="klienci"><div class="wrap">
-  <div class="head">
-    <div><span class="sub">Klienci</span><h2>Zaufały nam marki z handlu, sportu i produkcji</h2></div>
-  </div>
-  <div class="logos">
-    <div><img src="assets/klienci/lech-pozna.webp" alt="KKS Lech Poznań" loading="lazy"></div>
-    <div><img src="assets/klienci/sodastream.webp" alt="SodaStream" loading="lazy"></div>
-    <div><img src="assets/klienci/wojas.webp" alt="Wojas" loading="lazy"></div>
-    <div><img src="assets/klienci/deltologic.webp" alt="Deltologic" loading="lazy"></div>
-    <div><img src="assets/klienci/kussner.webp" alt="Küssner" loading="lazy"></div>
-    <div><img src="assets/klienci/konsmetal.webp" alt="Konsmetal" loading="lazy"></div>
-    <div><img src="assets/klienci/jurga.webp" alt="Jurga" loading="lazy"></div>
-    <div><img src="assets/klienci/khortytsa.webp" alt="Khortytsa" loading="lazy"></div>
-    <div><img src="assets/klienci/max4.webp" alt="Max4" loading="lazy"></div>
-    <div><img src="assets/klienci/hardy.webp" alt="Hardy" loading="lazy"></div>
-    <div><img src="assets/klienci/kaem.webp" alt="Kaem" loading="lazy"></div>
-    <div><img src="assets/klienci/nesstra.webp" alt="Nesstra" loading="lazy"></div>
-    <div><img src="assets/klienci/scley.webp" alt="Scley" loading="lazy"></div>
-    <div><img src="assets/klienci/toys4boys.webp" alt="Toys4Boys" loading="lazy"></div>
-    <div><img src="assets/klienci/mrcleaner.webp" alt="Mr Cleaner" loading="lazy"></div>
-    <div><img src="assets/klienci/zakazanydlugopis.webp" alt="Zakazany Długopis" loading="lazy"></div>
-  </div>
-  <div class="refs">
-    <div>
-      <span class="sub">Rekomendacje na piśmie</span>
-      <div class="tabs" role="tablist" aria-label="Rekomendacje">
-        <button role="tab" aria-selected="true" aria-controls="r1" id="t1">KKS Lech Poznań S.A.</button>
-        <button role="tab" aria-selected="false" aria-controls="r2" id="t2" tabindex="-1">Pompujemy sp. z o.o.</button>
-        <button role="tab" aria-selected="false" aria-controls="r3" id="t3" tabindex="-1">Atmos sp. z o.o.</button>
-        <button role="tab" aria-selected="false" aria-controls="r4" id="t4" tabindex="-1">MW Shops Group</button>
-      </div>
-    </div>
-    <div>
-      <div class="panel" role="tabpanel" id="r1" aria-labelledby="t1">
-        <blockquote>Kancelaria wykazała się wysokim poziomem merytorycznym, bardzo dobrą znajomością praktyki działania platform marketplace oraz należytą starannością w prowadzeniu powierzonych spraw.</blockquote>
-        <p class="by"><b>Włodzimierz Mocydlarz</b><span>Kierownik Handlowy</span><em>Poznań, 17.02.2026 r.</em></p>
-      </div>
-      <div class="panel" role="tabpanel" id="r2" aria-labelledby="t2" hidden>
-        <blockquote>Dzięki tej współpracy mam poczucie, że możemy skupić się na rozwoju firmy, wiedząc, że ważne sprawy są w dobrych rękach.</blockquote>
-        <p class="by"><b>Paweł Schmidt</b><span>Prezes Zarządu</span><em>Wielka Wieś, 30.06.2025 r.</em></p>
-      </div>
-      <div class="panel" role="tabpanel" id="r3" aria-labelledby="t3" hidden>
-        <blockquote>Cenię ich za konkret, szybkie działanie i to, że nie rzucają paragrafami bez potrzeby.</blockquote>
-        <p class="by"><b>Patryk Rau</b><span>Prezes Zarządu</span><em>Wysogotowo, 01.07.2025 r.</em></p>
-      </div>
-      <div class="panel" role="tabpanel" id="r4" aria-labelledby="t4" hidden>
-        <blockquote>Miałem przyjemność współpracować z panem Wojciechem Norkiem w zakresie przygotowania wzorów umów oraz uzyskania wsparcia przy konflikcie z jedną z osób, z którą byłem w sporze.</blockquote>
-        <p class="by"><b>Maksym Wasylik</b><span>Prezes Zarządu, MW Shops Group sp. z o.o.</span><em>Jelcz-Laskowice, 25.04.2025 r.</em></p>
-      </div>
-    </div>
-  </div>
+  <div class="sec-head"><div><p class="kick">Klienci</p><h2>Zaufały nam marki z handlu, sportu i produkcji</h2></div></div>
+  <div class="logos"><div><img src="assets/klienci/lech-pozna.webp" alt="KKS Lech Poznań" loading="lazy"></div><div><img src="assets/klienci/sodastream.webp" alt="SodaStream" loading="lazy"></div><div><img src="assets/klienci/wojas.webp" alt="Wojas" loading="lazy"></div><div><img src="assets/klienci/deltologic.webp" alt="Deltologic" loading="lazy"></div><div><img src="assets/klienci/kussner.webp" alt="Küssner" loading="lazy"></div><div><img src="assets/klienci/konsmetal.webp" alt="Konsmetal" loading="lazy"></div><div><img src="assets/klienci/jurga.webp" alt="Jurga" loading="lazy"></div><div><img src="assets/klienci/khortytsa.webp" alt="Khortytsa" loading="lazy"></div><div><img src="assets/klienci/max4.webp" alt="Max4" loading="lazy"></div><div><img src="assets/klienci/hardy.webp" alt="Hardy" loading="lazy"></div><div><img src="assets/klienci/kaem.webp" alt="Kaem" loading="lazy"></div><div><img src="assets/klienci/nesstra.webp" alt="Nesstra" loading="lazy"></div><div><img src="assets/klienci/scley.webp" alt="Scley" loading="lazy"></div><div><img src="assets/klienci/toys4boys.webp" alt="Toys4Boys" loading="lazy"></div><div><img src="assets/klienci/mrcleaner.webp" alt="Mr Cleaner" loading="lazy"></div><div><img src="assets/klienci/zakazanydlugopis.webp" alt="Zakazany Długopis" loading="lazy"></div></div>
+  <div class="refs"><div><p class="kick" style="margin-bottom:16px">Rekomendacje na piśmie</p><div class="tabs" role="tablist" aria-label="Rekomendacje"><button role="tab" id="t0" aria-controls="r0" aria-selected="true" tabindex="0">KKS Lech Poznań S.A.</button><button role="tab" id="t1" aria-controls="r1" aria-selected="false" tabindex="-1">Pompujemy sp. z o.o.</button><button role="tab" id="t2" aria-controls="r2" aria-selected="false" tabindex="-1">Atmos sp. z o.o.</button><button role="tab" id="t3" aria-controls="r3" aria-selected="false" tabindex="-1">Lewer Maciej Lewandowski</button></div></div><div><div role="tabpanel" id="r0" aria-labelledby="t0"><blockquote class="bubble">Kancelaria wykazała się wysokim poziomem merytorycznym, bardzo dobrą znajomością praktyki działania platform marketplace oraz należytą starannością w prowadzeniu powierzonych spraw.</blockquote>
+      <div class="by"><span class="av">WM</span><div><b>Włodzimierz Mocydlarz</b><span>Kierownik Handlowy, KKS Lech Poznań S.A. · Poznań, 17.02.2026 r.</span></div></div></div><div role="tabpanel" id="r1" aria-labelledby="t1" hidden><blockquote class="bubble">Dzięki tej współpracy mam poczucie, że możemy skupić się na rozwoju firmy, wiedząc, że ważne sprawy są w dobrych rękach.</blockquote>
+      <div class="by"><span class="av">PS</span><div><b>Paweł Schmidt</b><span>Prezes Zarządu, Pompujemy sp. z o.o. · Wielka Wieś, 30.06.2025 r.</span></div></div></div><div role="tabpanel" id="r2" aria-labelledby="t2" hidden><blockquote class="bubble">Pracują sprawnie, są dostępni wtedy, kiedy trzeba, i nie komplikują spraw bardziej, niż to konieczne – co w przypadku usług prawnych naprawdę robi różnicę.</blockquote>
+      <div class="by"><span class="av">PR</span><div><b>Patryk Rau</b><span>Prezes Zarządu, Atmos sp. z o.o. · Wysogotowo, 01.07.2025 r.</span></div></div></div><div role="tabpanel" id="r3" aria-labelledby="t3" hidden><blockquote class="bubble">Każda konsultacja była merytoryczna, rzetelna i ukierunkowana na znalezienie najlepszego rozwiązania.</blockquote>
+      <div class="by"><span class="av">ML</span><div><b>Maciej Lewandowski</b><span>Właściciel, Lewer Maciej Lewandowski · Łochowo, 15.04.2025 r.</span></div></div></div></div></div>
 </div></section>
 
-<section class="sec" id="ekosystem" style="padding-top:0"><div class="wrap">
-  <div class="head">
-    <div><span class="sub">Ekosystem Rulity</span><h2>Prawo, księgowość i sprawdzeni partnerzy</h2></div>
-    <p class="lead">Klienci kancelarii korzystają z księgowości Rulity Finance i z preferencyjnych warunków u partnerów.</p>
-  </div>
-  <div class="eco">
-    <div class="eco-fin">
-      <h3>Rulity Finance</h3>
-      <p>Biuro księgowe dla e-commerce, w tym samym standardzie obsługi co kancelaria.</p>
-      <ul><li>Pełna księgowość i KPiR</li><li>VAT w 27 krajach UE, OSS i IOSS</li><li>CIT estoński</li><li>Integracje z marketplace i rozliczenia FBA</li></ul>
-      <a class="more" aria-disabled="true" title="Podstrona w przygotowaniu">Więcej o Rulity Finance</a>
-    </div>
-    <div class="eco-p">
-      <h3>Partnerzy kancelarii</h3>
-      <dl>
-        <div><dt>Marketplace</dt><dd>Allegro, Commerion, Pryzmat Media, Smartbuyers</dd></div>
-        <div><dt>EPR</dt><dd>ElektroEko, Packaging Compliance, PartsLife</dd></div>
-        <div><dt>Fulfillment</dt><dd>Labran Logistics</dd></div>
-        <div><dt>Księgowość</dt><dd>Taxology, Manay CPA USA</dd></div>
-        <div><dt>Software</dt><dd>Sellasist, Berryboo.ai</dd></div>
-        <div><dt>Fiskalizacja</dt><dd>eParagony, Paragony.pl</dd></div>
-        <div><dt>Marketing</dt><dd>Clickleaders, Pricing Academy</dd></div>
-      </dl>
-    </div>
-  </div>
+<section class="sec"><div class="wrap">
+  <div class="sec-head"><div><p class="kick">Publikacje</p><h2>Z ostatnich publikacji kancelarii</h2></div></div>
+  <div class="pubs"><article class="ocard"><time datetime="2026-12-07">07.12.2026 · Windykacja</time><a aria-disabled="true" title="Podstrona w przygotowaniu">Windykacja należności B2B – jak odzyskać pieniądze od kontrahenta?</a><p>Wezwanie do zapłaty, odsetki i postępowanie sądowe: kolejne kroki, gdy kontrahent nie płaci faktury.</p></article><article class="ocard"><time datetime="2026-12-01">01.12.2026 · Znaki towarowe</time><a aria-disabled="true" title="Podstrona w przygotowaniu">Jak zarejestrować markę w Polsce i UE przed ekspansją e-commerce?</a><p>Weryfikacja dostępności nazwy i logo, procedura zgłoszenia oraz ochrona marki na Amazonie i Allegro.</p></article><article class="ocard"><time datetime="2026-11-23">23.11.2026 · Bezpieczeństwo produktów</time><a aria-disabled="true" title="Podstrona w przygotowaniu">GPSR w sklepie internetowym – jakie obowiązki ma sprzedawca i importer?</a><p>Wymagania rozporządzenia GPSR, oznakowanie produktów i konsekwencje naruszeń.</p></article></div>
 </div></section>
 
-<section class="sec" id="wiedza" style="padding-top:0"><div class="wrap">
-  <div class="head">
-    <div><span class="sub">Publikacje</span><h2>Z ostatnich publikacji kancelarii</h2></div>
-    <p class="lead">Omawiamy przepisy, które dotyczą sprzedaży online.</p>
-  </div>
-  <div class="know">
-    <article><time datetime="2026-12-07">07.12.2026</time><span class="cat">Windykacja</span><h3><a aria-disabled="true" title="Podstrona w przygotowaniu">Windykacja należności B2B – jak odzyskać pieniądze od kontrahenta?</a></h3><p>Wezwanie do zapłaty, odsetki i postępowanie sądowe: kolejne kroki, gdy kontrahent nie płaci faktury.</p></article>
-    <article><time datetime="2026-12-01">01.12.2026</time><span class="cat">Znaki towarowe</span><h3><a aria-disabled="true" title="Podstrona w przygotowaniu">Jak zarejestrować markę w Polsce i UE przed ekspansją e-commerce?</a></h3><p>Weryfikacja dostępności nazwy i logo, procedura zgłoszenia oraz ochrona marki na Amazonie i Allegro.</p></article>
-    <article><time datetime="2026-11-23">23.11.2026</time><span class="cat">Bezpieczeństwo produktów</span><h3><a aria-disabled="true" title="Podstrona w przygotowaniu">GPSR w sklepie internetowym – jakie obowiązki ma sprzedawca i importer?</a></h3><p>Wymagania rozporządzenia GPSR, oznakowanie produktów i konsekwencje naruszeń.</p></article>
-  </div>
+<section class="sec"><div class="wrap faq">
+  <div><p class="kick">Pytania</p><h2>Najczęstsze pytania</h2></div><div><details><summary>Czy pierwsza konsultacja jest płatna?</summary><p>Nie. Pierwsza rozmowa jest bezpłatna. Poznajemy model sprzedaży, rynki i kanały Państwa firmy, wskazujemy obowiązki, które jej dotyczą, i proponujemy zakres współpracy z wyceną.</p></details><details><summary>Sprzedajemy wyłącznie przez marketplace. Czy potrzebujemy rejestracji EPR?</summary><p>Najczęściej tak. Obowiązek zależy od kraju i kategorii produktów – opakowań, elektroniki, baterii czy tekstyliów. Platformy takie jak Amazon czy eBay coraz częściej same weryfikują numery rejestrowe i blokują oferty bez nich.</p></details><details><summary>Jak wygląda wejście na rynek niemiecki lub austriacki?</summary><p>Pomagamy w rejestracji spółki i założeniu konta bankowego, w rejestracjach w systemach recyklingowych oraz w rejestracji i rozliczeniach VAT. Przygotowujemy też regulamin i dokumenty zgodne z lokalnym prawem konsumenckim.</p></details><details><summary>Czym różnią się pakiety START, CORE i PRO?</summary><p>Liczbą rynków, czasem odpowiedzi i dodatkami. START obejmuje do 5 rynków UE i odpowiedź do 72 godzin, CORE – do 10 rynków, dedykowanego opiekuna i ochronę marki na marketplace, a PRO – całą UE, odpowiedź do 24 godzin i comiesięczne spotkania z zarządem.</p></details><details><summary>Czy kancelaria wspiera import towarów spoza UE?</summary><p>Tak. Weryfikujemy dostawców, przygotowujemy umowy, sprawdzamy etykiety, instrukcje i deklaracje zgodności, wspieramy certyfikację produktów pod normy UE oraz odprawy celne, także po decyzji odmownej.</p></details><details><summary>Czy prowadzą Państwo także księgowość?</summary><p>Tak, przez Rulity Finance – biuro księgowe dla e-commerce w ekosystemie Rulity. Obsługuje rozliczenia VAT i VAT OSS, CIT estoński oraz integracje z marketplace.</p></details></div>
 </div></section>
 
-<section class="sec" id="faq" style="padding-top:0"><div class="wrap">
-  <div class="faq">
-    <div><span class="sub">Pytania</span><h2>Najczęstsze pytania</h2><p class="lead" style="margin-top:20px">Nie ma tu Państwa pytania? Zapraszamy do kontaktu.</p></div>
-    <div>
-      <details><summary>Czy pierwsza konsultacja jest płatna?</summary><p>Nie. Pierwsza rozmowa jest bezpłatna. Poznajemy model sprzedaży, rynki i kanały Państwa firmy, wskazujemy obowiązki, które jej dotyczą, i proponujemy zakres współpracy z wyceną.</p></details>
-      <details><summary>Sprzedajemy tylko przez marketplace. Czy potrzebujemy rejestracji EPR?</summary><p>Najczęściej tak. Obowiązek zależy od kraju i kategorii produktów – opakowań, elektroniki, baterii czy tekstyliów. Platformy coraz częściej same weryfikują numery rejestrowe i blokują oferty bez nich.</p></details>
-      <details><summary>Czym różnią się pakiety START, CORE i PRO?</summary><p>Liczbą rynków, czasem odpowiedzi i dodatkami. CORE dodaje dedykowanego opiekuna i ochronę marki na marketplace, PRO – całą UE, odpowiedź do 24 godzin i comiesięczne spotkania z zarządem.</p></details>
-      <details><summary>Czy kancelaria wspiera import towarów spoza UE?</summary><p>Tak. Weryfikujemy dostawców, przygotowujemy umowy, sprawdzamy etykiety, instrukcje i deklaracje zgodności oraz wspieramy certyfikację produktów i odprawy celne.</p></details>
-      <details><summary>Czy prowadzą Państwo także księgowość?</summary><p>Tak, przez Rulity Finance: rozliczenia VAT i VAT OSS, CIT estoński oraz integracje z marketplace.</p></details>
-    </div>
-  </div>
+<section class="sec"><div class="wrap eco">
+  <div class="ocard"><p class="kick">Księgowość dla e-commerce</p><h2 style="font-size:34px">Rulity Finance</h2><p class="lead" style="font-size:17px;margin-top:10px">Biuro księgowe w tym samym standardzie obsługi co kancelaria.</p>
+    <ul><li>Pełna księgowość i KPiR</li><li>VAT w 27 krajach UE, OSS i IOSS</li><li>CIT estoński</li><li>Integracje z marketplace, rozliczenia FBA</li></ul><a class="pill pill-line" aria-disabled="true" title="Podstrona w przygotowaniu">Więcej o Rulity Finance</a></div>
+  <div class="wcard light"><p class="kick">Ekosystem Rulity</p><h2 style="font-size:34px;margin-bottom:18px;color:var(--ink)">Partnerzy kancelarii</h2><dl><div><dt>Marketplace</dt><dd>Allegro, Commerion, Pryzmat Media, Smartbuyers</dd></div><div><dt>EPR</dt><dd>ElektroEko, Packaging Compliance, PartsLife</dd></div><div><dt>Fulfillment</dt><dd>Labran Logistics</dd></div><div><dt>Księgowość</dt><dd>Taxology, Manay CPA USA</dd></div><div><dt>Software</dt><dd>Sellasist, Berryboo.ai</dd></div><div><dt>Fiskalizacja</dt><dd>eParagony, Paragony.pl</dd></div><div><dt>Marketing</dt><dd>Clickleaders, Pricing Academy</dd></div></dl></div>
 </div></section>
 
-<section class="cta" id="kontakt"><div class="wrap">
-  <span class="sub">Następny krok</span>
-  <h2>Porozmawiajmy o <em>Państwa sprzedaży</em></h2>
-  <p class="lead">Pierwsza konsultacja jest bezpłatna. W 30 minut wskażemy, które obowiązki dotyczą Państwa firmy i od czego zacząć.</p>
-  <div class="actions">
-    <a class="btn btn-gold" href="mailto:biuro@rulity.pl?subject=Bezp%C5%82atna%20konsultacja">Napisz: biuro@rulity.pl</a>
-    <a class="btn btn-ghost" href="https://calendly.com/d/d3sf-pzw-vzc/konsultacja-brand-protection" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a>
-    <a class="btn btn-ghost" href="tel:+48573569071">Zadzwoń: +48 573 569 071</a>
+<section class="cta" id="kontakt">
+  <img class="sygnet" src="assets/sygnet-white.svg" alt="" aria-hidden="true">
+  <div class="wrap g">
+    <div><p class="kick">Następny krok</p><h2>Porozmawiajmy o Państwa sprzedaży</h2>
+      <p class="lead" style="margin-top:16px">Pierwsza konsultacja jest bezpłatna. W 30 minut wskażemy, które obowiązki dotyczą Państwa firmy.</p>
+      <div class="acts"><a class="pill pill-blue" href="https://calendly.com/d/d3sf-pzw-vzc/konsultacja-brand-protection" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a><a class="pill pill-line" href="mailto:biuro@rulity.pl?subject=Bezp%C5%82atna%20konsultacja">Napisz: biuro@rulity.pl</a></div>
+      <div class="person"><span class="av">MF</span><div><b>Michał Foryś</b><br><span style="color:var(--ice)">Dyrektor Działu Rozwoju · <a href="tel:+48573569071">+48 573 569 071</a> · <a href="mailto:m.forys@rulity.pl">m.forys@rulity.pl</a></span></div></div></div>
+    <div class="wcard light"><p class="kick">Jak wygląda współpraca</p><h3 style="margin-top:8px">Cztery kroki</h3>
+      <ol><li>Bezpłatna konsultacja</li><li>Analiza i plan</li><li>Wdrożenie</li><li>Stała opieka</li></ol>
+      <div class="qrrow"><img src="assets/ds/qr-kalendarz-modern.svg" alt="Kod QR do kalendarza konsultacji"><p>Zeskanuj, aby umówić spotkanie w kalendarzu.</p></div></div>
   </div>
-  <div class="person"><span class="m" aria-hidden="true">MF</span><div><b>Michał Foryś</b><span>Dyrektor Działu Rozwoju · <a href="mailto:m.forys@rulity.pl">m.forys@rulity.pl</a></span></div></div>
-</div></section>
+</section>
 </main>
 
 <footer><div class="wrap">
   <div class="cols">
-    <div><img src="assets/logo-white.png" alt="Rulity Consulting" width="146" height="40"><p>Kancelaria prawna dla e-commerce z Poznania. Obsługujemy sklepy i sprzedawców marketplace w Polsce i w 27 krajach UE.</p></div>
-    <div><h4>Strona</h4><ul>
-      <li><a aria-disabled="true" title="Podstrona w przygotowaniu">Oferta</a></li>
-      <li><a aria-disabled="true" title="Podstrona w przygotowaniu">NIS2</a></li>
-      <li><a aria-disabled="true" title="Podstrona w przygotowaniu">Pakiety</a></li>
-      <li><a aria-disabled="true" title="Podstrona w przygotowaniu">Klienci</a></li>
-    </ul></div>
-    <div><h4>Kontakt</h4><ul>
-      <li><a href="mailto:biuro@rulity.pl">biuro@rulity.pl</a></li>
-      <li><a href="tel:+48573569071">+48 573 569 071</a></li>
-      <li><a href="tel:+48573568221">+48 573 568 221</a></li>
-      <li>ul. Chełmońskiego 22/1, 60-756 Poznań</li>
-    </ul></div>
-    <div><h4>Dane spółki</h4><ul>
-      <li>Rulity Consulting sp. z o.o.</li>
-      <li>KRS 0000893846</li>
-      <li>NIP 7812019625</li>
-      <li>REGON 388644521</li>
-      <li>Kapitał zakładowy 5 000 zł</li>
-    </ul></div>
+    <div><img src="assets/logo-white.png" alt="Rulity Consulting" width="153" height="42"><p>Kancelaria prawna dla e-commerce z Poznania.</p></div>
+    <div><h4>Strona</h4><ul><li><a aria-disabled="true" title="Podstrona w przygotowaniu">Oferta</a></li><li><a aria-disabled="true" title="Podstrona w przygotowaniu">Pakiety</a></li><li><a aria-disabled="true" title="Podstrona w przygotowaniu">NIS2</a></li><li><a aria-disabled="true" title="Podstrona w przygotowaniu">Polityka prywatności</a></li></ul></div>
+    <div><h4>Kontakt</h4><ul><li><a href="mailto:biuro@rulity.pl">biuro@rulity.pl</a></li><li><a href="tel:+48573569071">+48 573 569 071</a></li><li>ul. Chełmońskiego 22/1, 60-756 Poznań</li></ul></div>
+    <div><h4>Spółka</h4><ul><li>KRS 0000893846</li><li>NIP 7812019625</li><li>REGON 388644521</li><li>Kapitał zakładowy 5 000 zł</li></ul></div>
   </div>
-  <div class="bot">
-    <span>Sąd Rejonowy Poznań-Nowe Miasto i Wilda w Poznaniu, VIII Wydział Gospodarczy KRS</span>
-    <span><a aria-disabled="true" title="Podstrona w przygotowaniu">Polityka prywatności</a> &nbsp; © 2026 Rulity Consulting sp. z o.o.</span>
-  </div>
+  <p class="reg">Rulity Consulting sp. z o.o. · ul. Chełmońskiego 22/1, 60-756 Poznań · KRS 0000893846 · NIP 7812019625 · REGON 388644521 · Sąd Rejonowy Poznań-Nowe Miasto i Wilda w Poznaniu, VIII Wydział Gospodarczy KRS · kapitał zakładowy 5 000 zł · www.rulity.pl</p>
 </div></footer>
-
 <script>
-(function(){
-  var h=document.querySelector('header.site'),b=h.querySelector('.menu-btn');
-  b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Zamknij':'Menu';});
-  var onScroll=function(){h.classList.toggle('solid',scrollY>40)};onScroll();addEventListener('scroll',onScroll,{passive:true});
-  document.querySelectorAll('.svc-item button').forEach(function(btn){
-    btn.addEventListener('click',function(){var it=btn.parentElement,o=it.classList.toggle('open');btn.setAttribute('aria-expanded',o);});
-  });
-  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
-  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
-  tabs.forEach(function(t,i){
-    t.addEventListener('click',function(){sel(t)});
-    t.addEventListener('keydown',function(e){var d=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();sel(n);}});
-  });
-})();
-
-(function(){
-  document.querySelectorAll('[data-map]').forEach(function(box){
-    var svg=box.querySelector('.eumap'),name=box.querySelector('[data-map-name]'),iso=box.querySelector('[data-map-iso]'),st=box.querySelector('[data-map-status]');
-    var items=[].slice.call(svg.querySelectorAll('[data-n]'));
-    function show(n,k,i){
-      items.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-n')===n)});
-      if(name)name.textContent=n; if(iso)iso.textContent=i;
-      if(st)st.innerHTML=k==='eu'?'<li>Rejestracja i raportowanie EPR</li><li>Regulamin sklepu zgodny z lokalnym prawem</li><li>Upoważniony przedstawiciel, gdy wymagają tego przepisy</li>':'<li>Regulamin sklepu zgodny z lokalnym prawem</li><li>Kraj spoza UE – rejestracje EPR według odrębnych przepisów</li>';
-      box.dispatchEvent(new CustomEvent('mapselect',{detail:{n:n,iso:i}}));
-    }
-    items.forEach(function(p){
-      var f=function(){show(p.getAttribute('data-n'),p.getAttribute('data-k'),p.getAttribute('data-iso'))};
-      p.addEventListener('mouseenter',f);p.addEventListener('focus',f);p.addEventListener('click',f);
-    });
-    box.mapShow=function(i){var p=items.filter(function(x){return x.getAttribute('data-iso')===i})[0];if(p)show(p.getAttribute('data-n'),p.getAttribute('data-k'),i)};
-    box.mapShow(box.getAttribute('data-map')||'DE');
-  });
-})();
+(function(){var h=document.querySelector('[data-header]'),b=h&&h.querySelector('[data-menu]');if(!b)return;
+b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Zamknij':'Menu';});})();
+(function(){document.querySelectorAll('[data-acc] > button').forEach(function(b){b.addEventListener('click',function(){var o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o);});});})();
+(function(){var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});t.addEventListener('keydown',function(e){var d=/Right|Down/.test(e.key)?1:/Left|Up/.test(e.key)?-1:0;if(d){e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();sel(n);}});});})();
+(function(){document.querySelectorAll('[data-map]').forEach(function(box){
+ var items=[].slice.call(box.querySelectorAll('.eumap [data-n]')),nm=box.querySelector('[data-map-name]'),iso=box.querySelector('[data-map-iso]'),st=box.querySelector('[data-map-status]'),fl=box.querySelector('[data-map-flag]');
+ function show(id){var p=items.filter(function(x){return x.dataset.id===id})[0];if(!p)return;var k=p.dataset.k;
+  items.forEach(function(x){x.classList.toggle('on',x.dataset.id===id)});
+  if(nm)nm.textContent=p.dataset.n;if(iso)iso.textContent=p.dataset.iso;
+  if(fl){var src=fl.dataset.base&&id!=='ukraina'?fl.dataset.base.replace('{id}',id):'';fl.hidden=!src;if(src)fl.src=src;}
+  if(st)st.innerHTML=k==='eu'?'<li>Rejestracja i raportowanie EPR</li><li>Regulamin sklepu zgodny z lokalnym prawem</li><li>Upoważniony przedstawiciel, gdy wymagają tego przepisy</li>':'<li>Regulamin sklepu zgodny z lokalnym prawem</li><li>Kraj spoza UE – EPR według odrębnych przepisów</li>';
+  box.dispatchEvent(new CustomEvent('mapselect',{detail:{id:id}}));}
+ items.forEach(function(p){var f=function(){show(p.dataset.id)};p.addEventListener('mouseenter',f);p.addEventListener('focus',f);p.addEventListener('click',f);});
+ box.querySelectorAll('[data-pick]').forEach(function(b){var f=function(){show(b.dataset.pick)};b.addEventListener('mouseenter',f);b.addEventListener('focus',f);b.addEventListener('click',f);});
+ box.addEventListener('mapselect',function(e){box.querySelectorAll('[data-pick]').forEach(function(b){b.classList.toggle('on',b.dataset.pick===e.detail.id)})});
+ show(box.dataset.map||'niemcy');});})();
 </script>
 </body>
 </html>
