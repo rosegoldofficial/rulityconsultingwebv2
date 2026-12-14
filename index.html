@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rulity Consulting – warianty strony głównej</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f3f6f9;color:#0f1f2e;font:16px/1.6 "Archivo",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:56px 32px 80px}
+header{display:flex;justify-content:space-between;align-items:end;gap:30px;border-bottom:1px solid #c9d5e1;padding-bottom:30px;margin-bottom:40px}
+header img{height:42px;width:auto;margin-bottom:26px}
+h1{font:400 40px/1.1 "Source Serif 4",Georgia,serif;letter-spacing:-.01em}
+header p{color:#5b6b7b;max-width:520px;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+a.v{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid #c9d5e1;transition:border-color .2s,box-shadow .2s}
+a.v:hover{border-color:#1a3c58;box-shadow:0 18px 40px -24px rgba(15,31,46,.45)}
+.sw{height:150px;display:flex;align-items:end;padding:22px;font:400 30px/1 "Source Serif 4",Georgia,serif}
+.a .sw{background:#f8f4ec;color:#1a3c58;border-bottom:3px double #9b7d4e}
+.b .sw{background:#fbfaf7;color:#14191f;border-bottom:3px solid #14191f;font-size:64px;letter-spacing:-.04em}
+.c .sw{background:radial-gradient(400px 200px at 80% 0%,#336089,transparent 70%),#0a1520;color:#e9eff5}
+.c .sw i{color:#d3bb8a}
+.d .sw{background:#fff;color:#0f1f2e;font:600 26px/1 "Archivo",sans-serif;background-image:linear-gradient(#e3eaf1 1px,transparent 1px),linear-gradient(90deg,#e3eaf1 1px,transparent 1px);background-size:32px 32px}
+.d .sw span{color:#2563eb}
+.meta{padding:22px 24px 24px;flex:1;display:flex;flex-direction:column}
+.meta small{font:500 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:#5b6b7b}
+.meta h2{font-size:22px;font-weight:600;margin:10px 0 6px}
+.meta p{color:#5b6b7b;font-size:15px;flex:1}
+.meta .go{margin-top:16px;font-weight:600;font-size:14px;color:#1a3c58}
+footer{margin-top:48px;font-size:13.5px;color:#5b6b7b}
+@media(max-width:760px){.grid{grid-template-columns:1fr}header{flex-direction:column;align-items:start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <img src="assets/logo.png" alt="Rulity Consulting">
+      <h1>Strona główna – cztery warianty</h1>
+      <p>Proszę wybrać wariant, aby otworzyć podgląd. Wszystkie korzystają z tych samych treści; odnośniki do podstron są w nich celowo nieaktywne.</p>
+    </div>
+    <small style="font:500 12px/1 ui-monospace,Menlo,monospace;color:#5b6b7b">rulityconsulting.pl · projekt</small>
+  </header>
+  <div class="grid">
+    <a class="v a" href="a-kancelaria.html">
+      <div class="sw">Kancelaria</div>
+      <div class="meta"><small>Wariant A</small><h2>Klasyczna kancelaria</h2><p>Szeryfowa typografia, kość słoniowa i granat, cienkie linie i mosiężne akcenty. Najbardziej tradycyjny wizerunek.</p><span class="go">Otwórz wariant A →</span></div>
+    </a>
+    <a class="v b" href="b-editorial.html">
+      <div class="sw">01</div>
+      <div class="meta"><small>Wariant B</small><h2>Editorial</h2><p>Układ magazynowy: numerowane sekcje 01–06, duże cyfry, łamanie na kolumny, cytat wyróżniony i studium przypadku.</p><span class="go">Otwórz wariant B →</span></div>
+    </a>
+    <a class="v c" href="c-ciemny.html">
+      <div class="sw">Ciemny <i>&nbsp;premium</i></div>
+      <div class="meta"><small>Wariant C</small><h2>Ciemny premium</h2><p>Ciemny granat, złote akcenty, miękkie gradienty i karty. Wizerunek ekskluzywny, z wyraźnym wezwaniem do kontaktu.</p><span class="go">Otwórz wariant C →</span></div>
+    </a>
+    <a class="v d" href="d-struktura.html">
+      <div class="sw">Struktura&nbsp;<span>A.2</span></div>
+      <div class="meta"><small>Wariant D</small><h2>Struktura</h2><p>Widoczna siatka, sekcje indeksowane A.1–A.5 i pełna tabela porównawcza pakietów START / CORE / PRO.</p><span class="go">Otwórz wariant D →</span></div>
+    </a>
+  </div>
+  <footer>Rulity Consulting sp. z o.o. · ul. Chełmońskiego 22/1, 60-756 Poznań · KRS 0000893846</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rulity Consulting – kancelaria prawna dla e-commerce · wariant B</title>
+<meta name="description" content="Rulity Consulting sp. z o.o. – obsługa prawna e-commerce, doradztwo cross-border, rejestracje EPR w 27 krajach UE, zgodność z NIS2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#14191f; --navy:#1a3c58; --blue:#2c5d88; --muted:#606a74; --line:#14191f; --hair:#d8d6d0;
+  --serif:"Source Serif 4",Georgia,serif; --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:16.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+a[aria-disabled]{text-decoration:none;cursor:default}
+.wrap{max-width:1240px;margin:0 auto;padding:0 36px}
+.serif{font-family:var(--serif)}
+.kick{font:600 11.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+
+/* masthead */
+.mast{border-bottom:1px solid var(--line)}
+.mast .meta{display:flex;justify-content:space-between;padding:12px 0;font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--hair)}
+.mast .meta a{text-decoration:none}
+.mast .bar{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.mast img{height:44px;width:auto}
+.mast nav{display:flex;gap:28px;font-size:14px;font-weight:500}
+.mast nav a span{font-family:var(--serif);font-style:italic;color:var(--muted);margin-right:5px}
+
+/* cover */
+.cover{padding:70px 0 0}
+.cover .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:28px}
+.cover .issue{grid-column:1/4;border-top:3px solid var(--ink);padding-top:14px}
+.cover .issue p{font-size:14px;color:var(--muted);margin-top:14px}
+.cover h1{grid-column:4/13;font:400 clamp(48px,7.2vw,104px)/.98 var(--serif);letter-spacing:-.025em}
+.cover h1 i{color:var(--navy)}
+.cover .deck{grid-column:4/10;font:400 22px/1.5 var(--serif);color:#2f3740;margin-top:34px}
+.cover .act{grid-column:10/13;align-self:end;display:flex;flex-direction:column;gap:10px}
+.btn{display:block;text-align:center;padding:15px 18px;font:600 14px/1 var(--sans);text-decoration:none;border:1px solid var(--ink)}
+.btn.dark{background:var(--ink);color:var(--paper)}
+.btn.dark:hover{background:var(--navy);border-color:var(--navy)}
+.btn:not(.dark):hover{background:#efede7}
+.ticker{margin-top:70px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+.ticker div{padding:26px 22px 24px}
+.ticker div+div{border-left:1px solid var(--hair)}
+.ticker b{font:400 58px/1 var(--serif);letter-spacing:-.02em}
+.ticker span{display:block;font-size:13.5px;color:var(--muted);margin-top:8px}
+
+/* section chrome */
+.sec{padding:96px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:repeat(12,1fr);gap:28px;margin-bottom:56px}
+.num{grid-column:1/3;font:400 120px/.8 var(--serif);color:var(--navy);letter-spacing:-.04em}
+.sec-head .t{grid-column:3/9}
+.sec-head .t .kick{color:var(--muted);display:block;margin-bottom:16px}
+.sec-head h2{font:400 clamp(34px,4.2vw,54px)/1.05 var(--serif);letter-spacing:-.015em}
+.sec-head h2 i{color:var(--navy)}
+.sec-head .side{grid-column:9/13;align-self:end;font-size:16px;color:var(--muted);border-left:1px solid var(--hair);padding-left:22px}
+
+/* 01 areas */
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.areas article{padding:30px 28px 10px 0}
+.areas article+article{padding-left:28px;border-left:1px solid var(--hair)}
+.areas .kick{color:var(--navy)}
+.areas h3{font:600 28px/1.15 var(--serif);margin:14px 0 12px}
+.areas p.l{font:italic 400 17px/1.5 var(--serif);color:#39424b}
+.areas ol{margin:20px 0 0 18px;font-size:15px}
+.areas ol li{padding:5px 0;padding-left:4px}
+.areas ol li::marker{font-family:var(--serif);color:var(--muted)}
+.read{display:inline-block;margin-top:20px;font-weight:600;font-size:14px;border-bottom:1px solid var(--ink)}
+
+/* 02 NIS2 */
+.nis{display:grid;grid-template-columns:repeat(12,1fr);gap:28px}
+.nis .body{grid-column:1/8;columns:2;column-gap:36px;font-size:16px}
+.nis .body p{margin-bottom:14px;break-inside:avoid}
+.nis .body p:first-child::first-letter{font:400 68px/.8 var(--serif);float:left;margin:6px 10px 0 0;color:var(--navy)}
+.nis .body h4{font:600 13px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:6px 0 8px;break-after:avoid}
+.nis .box{grid-column:8/13;border:1px solid var(--line);padding:28px 28px 22px;background:#fff}
+.nis .box table{width:100%;border-collapse:collapse;font-size:14.5px}
+.nis .box th{text-align:left;font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 0 12px}
+.nis .box td{padding:12px 0;border-top:1px solid var(--hair);vertical-align:top}
+.nis .box td:last-child{text-align:right;font:600 19px/1.2 var(--serif);white-space:nowrap}
+.nis .box .cap{font-size:13px;color:var(--muted);margin-top:14px}
+.pull{grid-column:1/13;margin-top:56px;padding:34px 0;border-top:3px solid var(--ink);border-bottom:1px solid var(--line);font:italic 400 clamp(26px,3vw,38px)/1.3 var(--serif);text-align:center;color:var(--navy)}
+.nis-steps{grid-column:1/13;display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px}
+.nis-steps div{padding-right:28px}
+.nis-steps div+div{border-left:1px solid var(--hair);padding-left:28px}
+.nis-steps b{display:block;font:600 21px/1.25 var(--serif);margin:10px 0 6px}
+.nis-steps p{font-size:15px;color:var(--muted)}
+
+/* 03 packages */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.pk article{padding:34px 30px 30px;display:flex;flex-direction:column}
+.pk article+article{border-left:1px solid var(--line)}
+.pk article.f{background:var(--navy);color:#fff}
+.pk .top{display:flex;justify-content:space-between;align-items:baseline}
+.pk h3{font:400 54px/1 var(--serif);letter-spacing:-.01em}
+.pk .tag{font:600 10.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;border:1px solid currentColor;padding:6px 8px}
+.pk .aud{font:italic 400 17px/1.4 var(--serif);margin-top:10px;opacity:.85}
+.pk .resp{display:flex;justify-content:space-between;margin:22px 0 14px;padding:12px 0;border-top:1px solid currentColor;border-bottom:1px solid currentColor;font-size:14px}
+.pk .resp b{font-weight:600}
+.pk ul{list-style:none;flex:1;font-size:15px}
+.pk li{padding:7px 0;border-bottom:1px dotted rgba(127,127,127,.45)}
+.pk .btn{margin-top:24px}
+.pk article.f .btn{background:#fff;color:var(--navy);border-color:#fff}
+.small{font-size:13.5px;color:var(--muted);margin-top:18px}
+
+/* 04 method */
+.method{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.method div{padding:24px 24px 0 0}
+.method div+div{padding-left:24px;border-left:1px solid var(--hair)}
+.method em{font:italic 400 15px/1 var(--serif);color:var(--muted)}
+.method h3{font:600 23px/1.2 var(--serif);margin:12px 0 8px}
+.method p{font-size:15px;color:#3b444d}
+
+/* 05 clients */
+.logos{display:grid;grid-template-columns:repeat(8,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.logos div{height:92px;display:flex;align-items:center;justify-content:center;padding:16px}
+.logos div:nth-child(n+9){border-top:1px solid var(--hair)}
+.logos img{max-height:36px;width:auto;filter:grayscale(1) contrast(1.1);opacity:.7;mix-blend-mode:multiply}
+.feature{display:grid;grid-template-columns:repeat(12,1fr);gap:28px;margin-top:64px}
+.feature .q{grid-column:1/8;font:400 32px/1.35 var(--serif);letter-spacing:-.005em}
+.feature .q::before{content:"“";display:block;font-size:110px;line-height:.55;color:var(--navy)}
+.feature .by{grid-column:1/8;font-size:14px;color:var(--muted)}
+.feature .by b{color:var(--ink)}
+.feature aside{grid-column:9/13;grid-row:1/3;border-left:1px solid var(--hair);padding-left:26px}
+.feature aside h4{margin-bottom:12px}
+.feature aside dl div{padding:12px 0;border-top:1px solid var(--hair)}
+.feature aside dt{font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.feature aside dd{font:600 18px/1.35 var(--serif);margin-top:4px}
+
+/* 06 contact */
+.contact{display:grid;grid-template-columns:repeat(12,1fr);gap:28px}
+.contact .big{grid-column:1/8;font:400 clamp(36px,4.6vw,62px)/1.05 var(--serif);letter-spacing:-.02em}
+.contact .big a{text-decoration:none;border-bottom:2px solid var(--navy);color:var(--navy)}
+.contact .info{grid-column:9/13;font-size:15.5px}
+.contact .info p{padding:12px 0;border-top:1px solid var(--hair)}
+.contact .info span{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+
+footer{padding:40px 0 50px;font-size:13.5px;color:var(--muted)}
+footer .row{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:start}
+footer img{height:34px;width:auto}
+footer nav{display:flex;gap:20px;justify-content:flex-end}
+
+@media (max-width:1000px){
+  .mast nav{display:none}
+  .cover .grid>*,.sec-head>*,.nis>*,.feature>*,.contact>*{grid-column:1/-1!important;grid-row:auto!important}
+  .num{font-size:80px}
+  .sec-head .side{border-left:0;padding-left:0}
+  .ticker,.method{grid-template-columns:1fr 1fr}
+  .areas,.pk,.nis-steps{grid-template-columns:1fr}
+  .areas article+article,.nis-steps div+div,.method div+div{border-left:0;padding-left:0}
+  .pk article+article{border-left:0;border-top:1px solid var(--line)}
+  .nis .body{columns:1}
+  .logos{grid-template-columns:repeat(4,1fr)}
+  .feature aside{border-left:0;padding-left:0}
+  footer .row{grid-template-columns:1fr}
+  footer nav{justify-content:flex-start;flex-wrap:wrap}
+}
+@media (max-width:560px){.wrap{padding:0 20px}.ticker,.method{grid-template-columns:1fr}.ticker div+div{border-left:0;border-top:1px solid var(--hair)}.logos{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="mast"><div class="wrap">
+  <div class="meta">
+    <span>Kancelaria prawna dla e-commerce · Poznań</span>
+    <span><a href="mailto:biuro@rulity.pl">biuro@rulity.pl</a> · <a href="tel:+48573569071">+48 573 569 071</a></span>
+  </div>
+  <div class="bar">
+    <a aria-disabled="true" title="Strona główna"><img src="assets/logo.png" alt="Rulity Consulting"></a>
+    <nav aria-label="Menu główne">
+      <a aria-disabled="true" title="Podstrona w przygotowaniu"><span>01</span>Oferta</a>
+      <a aria-disabled="true" title="Podstrona w przygotowaniu"><span>02</span>NIS2</a>
+      <a aria-disabled="true" title="Podstrona w przygotowaniu"><span>03</span>Pakiety</a>
+      <a aria-disabled="true" title="Podstrona w przygotowaniu"><span>05</span>Klienci</a>
+      <a aria-disabled="true" title="Podstrona w przygotowaniu"><span>06</span>Kontakt</a>
+    </nav>
+  </div>
+</div></header>
+
+<main>
+<section class="cover"><div class="wrap">
+  <div class="grid">
+    <div class="issue">
+      <span class="kick">Rulity Consulting</span>
+      <p>Obsługa prawna e-commerce, doradztwo cross-border i obsługa biznesu – w Polsce i w 27 krajach Unii Europejskiej.</p>
+    </div>
+    <h1>Prawo e-commerce, które <i>otwiera rynki</i> zamiast je zamykać.</h1>
+    <p class="deck">Rejestrujemy EPR w 27 krajach UE, przygotowujemy regulaminy sklepów na 30 rynków i chronimy marki na Amazonie, Allegro, Kauflandzie i eMAG. Państwa sprzedaż nie musi zatrzymywać się na formalnościach.</p>
+    <div class="act">
+      <a class="btn dark" href="mailto:biuro@rulity.pl?subject=Konsultacja">Umów bezpłatną konsultację</a>
+      <a class="btn" aria-disabled="true" title="Podstrona w przygotowaniu">Spis usług</a>
+    </div>
+  </div>
+  <div class="ticker">
+    <div><b>27</b><span>krajów UE – rejestracje i raportowanie EPR</span></div>
+    <div><b>30</b><span>rynków Europy – regulaminy sklepów</span></div>
+    <div><b>24 h</b><span>czas odpowiedzi merytorycznej w pakiecie PRO</span></div>
+    <div><b>16</b><span>partnerów: fulfillment, EPR, księgowość, software</span></div>
+  </div>
+</div></section>
+
+<section class="sec" id="oferta"><div class="wrap">
+  <div class="sec-head">
+    <div class="num">01</div>
+    <div class="t"><span class="kick">Oferta</span><h2>Trzy obszary, <i>jeden partner</i> prawny.</h2></div>
+    <p class="side">Jeden zespół zamiast osobnego prawnika od regulaminu, firmy od EPR i doradcy od ekspansji. Od pierwszego sklepu po kilkanaście rynków.</p>
+  </div>
+  <div class="areas">
+    <article>
+      <span class="kick">I · Prawo e-commerce</span>
+      <h3>Obsługa prawna e-commerce</h3>
+      <p class="l">Umowy, regulaminy, ochrona marki i reakcja na nieuczciwą konkurencję.</p>
+      <ol>
+        <li>Doradztwo dla sprzedaży na Amazonie, Allegro i eBay</li>
+        <li>Spory o blokady kont, usunięte oferty i opinie</li>
+        <li>Postępowania przed UOKiK</li>
+        <li>Znaki towarowe i wzory przemysłowe, także w EUIPO</li>
+      </ol>
+      <a class="read" aria-disabled="true" title="Podstrona w przygotowaniu">Czytaj dalej</a>
+    </article>
+    <article>
+      <span class="kick">II · Cross-border</span>
+      <h3>Doradztwo cross-border</h3>
+      <p class="l">Wejście na rynki zagraniczne bez blokad sprzedaży.</p>
+      <ol>
+        <li>Rejestracje i deklaracje w systemach recyklingowych</li>
+        <li>Spółki i konta bankowe w Niemczech i Austrii</li>
+        <li>Import: dostawcy, certyfikacja, deklaracje zgodności</li>
+        <li>Rejestracja i rozliczenia VAT w DE, CZ, FR, ES, IT, UK</li>
+      </ol>
+      <a class="read" aria-disabled="true" title="Podstrona w przygotowaniu">Czytaj dalej</a>
+    </article>
+    <article>
+      <span class="kick">III · Biznes</span>
+      <h3>Obsługa biznesu</h3>
+      <p class="l">Fundamenty firmy: umowy, spółki, podatki i należności.</p>
+      <ol>
+        <li>Umowy handlowe, dystrybucyjne, NDA, zakaz konkurencji</li>
+        <li>Rejestracja, przekształcenia i M&amp;A spółek</li>
+        <li>Doradztwo podatkowe w transakcjach międzynarodowych</li>
+        <li>Windykacja należności B2B i spory gospodarcze</li>
+      </ol>
+      <a class="read" aria-disabled="true" title="Podstrona w przygotowaniu">Czytaj dalej</a>
+    </article>
+  </div>
+</div></section>
+
+<section class="sec" id="nis2"><div class="wrap">
+  <div class="sec-head">
+    <div class="num">02</div>
+    <div class="t"><span class="kick">NIS2 · Cyberbezpieczeństwo</span><h2>NIS2: czy Państwa firma spełnia <i>nowe wymogi?</i></h2></div>
+    <p class="side">Znowelizowana ustawa o krajowym systemie cyberbezpieczeństwa (UKSC) obowiązuje od 3 kwietnia 2026 r.</p>
+  </div>
+  <div class="nis">
+    <div class="body">
+      <p>Dyrektywa NIS2 podnosi poziom bezpieczeństwa podmiotów kluczowych i ważnych dla gospodarki. Obejmuje wszystkie średnie i duże przedsiębiorstwa w sektorach takich jak energia, transport, bankowość, ochrona zdrowia, infrastruktura i usługi cyfrowe, produkcja czy żywność – a także firmy, które z nimi współpracują.</p>
+      <h4>Podmioty kluczowe</h4>
+      <p>Ponad 250 pracowników i przychody powyżej 50 mln EUR.</p>
+      <h4>Podmioty ważne</h4>
+      <p>Co najmniej 50 pracowników i przychody powyżej 10 mln EUR.</p>
+      <h4>Zgłaszanie incydentów</h4>
+      <p>Wczesne ostrzeżenie w ciągu 24 godzin, pełne zgłoszenie w ciągu 72 godzin oraz raport końcowy po miesiącu.</p>
+      <h4>Odpowiedzialność kierownictwa</h4>
+      <p>Osoby zarządzające odpowiadają bezpośrednio za brak wdrożenia wymogów. Kara może wynieść do 300% wynagrodzenia.</p>
+    </div>
+    <div class="box">
+      <span class="kick" style="color:var(--muted)">Sankcje administracyjne</span>
+      <table style="margin-top:16px">
+        <tr><th>Podmiot</th><th style="text-align:right">Maksymalna kara</th></tr>
+        <tr><td>Sektor kluczowy</td><td>10 mln € / 2%</td></tr>
+        <tr><td>Sektor ważny</td><td>7 mln € / 1,4%</td></tr>
+        <tr><td>Kierownictwo</td><td>do 300%</td></tr>
+      </table>
+      <p class="cap">Procent rocznych przychodów z roku poprzedniego. Organ nadzorczy stosuje wartość wyższą. W wierszu „Kierownictwo” – procent wynagrodzenia.</p>
+    </div>
+    <p class="pull">„Organy nadzorcze zawsze stosują wartość wyższą – próg kwotowy albo procentowy.”</p>
+    <div class="nis-steps">
+      <div><em class="serif" style="color:var(--muted)">Krok pierwszy</em><b>Analiza luk i audyt zgodności</b><p>Oceniamy stan zabezpieczeń i wskazujemy obszary wymagające działania.</p></div>
+      <div><em class="serif" style="color:var(--muted)">Krok drugi</em><b>Wdrożenia i ochrona infrastruktury</b><p>Wdrażamy rozwiązania techniczne dopasowane do skali Państwa organizacji.</p></div>
+      <div><em class="serif" style="color:var(--muted)">Krok trzeci</em><b>Ciągły nadzór (SOC)</b><p>Zespół czuwa całą dobę i wykrywa zagrożenia, zanim staną się incydentem.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="pakiety"><div class="wrap">
+  <div class="sec-head">
+    <div class="num">03</div>
+    <div class="t"><span class="kick">Pakiety współpracy</span><h2>Stała obsługa dopasowana do <i>skali firmy.</i></h2></div>
+    <p class="side">Zakres zależy od przychodów i liczby rynków. Cena ustalana jest po krótkiej rozmowie i pozostaje stała.</p>
+  </div>
+  <div class="pk">
+    <article>
+      <div class="top"><h3>Start</h3></div>
+      <p class="aud">dla firm o przychodach 1–5 mln zł</p>
+      <p class="resp"><span>Czas odpowiedzi</span><b>do 72 h</b></p>
+      <ul>
+        <li>Rejestracje EPR – do 5 rynków UE</li>
+        <li>Monitoring prawny – do 5 rynków UE</li>
+        <li>Compliance i obsługa prawna – 5 rynków UE</li>
+        <li>Konsultacje prawne (fair use)</li>
+        <li>Dokumentacja sprzedażowa – Polska</li>
+        <li>Windykacja należności</li>
+      </ul>
+      <a class="btn" href="mailto:biuro@rulity.pl?subject=Pakiet%20START">Zapytaj o Start</a>
+    </article>
+    <article class="f">
+      <div class="top"><h3>Core</h3><span class="tag">Rekomendowany</span></div>
+      <p class="aud">dla firm o przychodach 5–20 mln zł</p>
+      <p class="resp"><span>Czas odpowiedzi</span><b>do 48 h</b></p>
+      <ul>
+        <li>Dedykowany opiekun klienta</li>
+        <li>Rejestracje EPR – do 10 rynków UE</li>
+        <li>Monitoring prawny – cała UE</li>
+        <li>Compliance i obsługa prawna – 10 rynków UE</li>
+        <li>Konsultacje prawne (fair use)</li>
+        <li>Dokumentacja sprzedażowa – do 5 rynków UE</li>
+        <li>Windykacja należności</li>
+        <li>Ochrona marki na marketplace</li>
+      </ul>
+      <a class="btn" href="mailto:biuro@rulity.pl?subject=Pakiet%20CORE">Zapytaj o Core</a>
+    </article>
+    <article>
+      <div class="top"><h3>Pro</h3></div>
+      <p class="aud">dla firm o przychodach powyżej 20 mln zł</p>
+      <p class="resp"><span>Czas odpowiedzi</span><b>do 24 h</b></p>
+      <ul>
+        <li>Dedykowany opiekun klienta</li>
+        <li>Rejestracje EPR – cała UE</li>
+        <li>Monitoring prawny – cała UE</li>
+        <li>Compliance i obsługa prawna – cała UE</li>
+        <li>Konsultacje prawne – bez limitu</li>
+        <li>Dokumentacja sprzedażowa – wszystkie kanały</li>
+        <li>Windykacja należności</li>
+        <li>Ochrona marki na marketplace</li>
+        <li>Comiesięczne spotkanie z zarządem</li>
+      </ul>
+      <a class="btn dark" href="mailto:biuro@rulity.pl?subject=Pakiet%20PRO">Zapytaj o Pro</a>
+    </article>
+  </div>
+  <p class="small">Koszty upoważnionych przedstawicieli oraz opłaty zależne od ilości opakowań rozliczane są odrębnie.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head">
+    <div class="num">04</div>
+    <div class="t"><span class="kick">Metoda</span><h2>Od pierwszej rozmowy do <i>spokojnej sprzedaży.</i></h2></div>
+    <p class="side">Rekomendacja w trzech punktach zamiast dwunastostronicowej opinii – i jasny następny krok.</p>
+  </div>
+  <div class="method">
+    <div><em>i.</em><h3>Bezpłatna konsultacja</h3><p>Rozmawiamy o modelu sprzedaży, rynkach i kanałach Państwa firmy oraz wskazujemy priorytety.</p></div>
+    <div><em>ii.</em><h3>Analiza i plan</h3><p>Sprawdzamy dokumenty, rejestracje i listingi. Przedstawiamy listę działań z terminami i wyceną.</p></div>
+    <div><em>iii.</em><h3>Wdrożenie</h3><p>Rejestrujemy, piszemy i zgłaszamy. Kontakt zapewnia jeden opiekun, który zna Państwa firmę.</p></div>
+    <div><em>iv.</em><h3>Stała opieka</h3><p>Monitorujemy zmiany przepisów i aktualizujemy dokumenty, zanim staną się problemem.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="klienci"><div class="wrap">
+  <div class="sec-head">
+    <div class="num">05</div>
+    <div class="t"><span class="kick">Klienci</span><h2>Rekomendacje <i>na piśmie.</i></h2></div>
+    <p class="side">Zaufały nam marki z e-commerce, sportu i produkcji – od sklepów internetowych po klub piłkarski.</p>
+  </div>
+  <div class="logos">
+    <div><img src="assets/klienci/lech-pozna.webp" alt="KKS Lech Poznań"></div>
+    <div><img src="assets/klienci/sodastream.webp" alt="SodaStream"></div>
+    <div><img src="assets/klienci/wojas.webp" alt="Wojas"></div>
+    <div><img src="assets/klienci/deltologic.webp" alt="Deltologic"></div>
+    <div><img src="assets/klienci/kussner.webp" alt="Kussner"></div>
+    <div><img src="assets/klienci/konsmetal.webp" alt="Konsmetal"></div>
+    <div><img src="assets/klienci/jurga.webp" alt="Jurga"></div>
+    <div><img src="assets/klienci/khortytsa.webp" alt="Khortytsa"></div>
+    <div><img src="assets/klienci/max4.webp" alt="Max4"></div>
+    <div><img src="assets/klienci/hardy.webp" alt="Hardy"></div>
+    <div><img src="assets/klienci/kaem.webp" alt="Kaem"></div>
+    <div><img src="assets/klienci/nesstra.webp" alt="Nesstra"></div>
+    <div><img src="assets/klienci/scley.webp" alt="Scley"></div>
+    <div><img src="assets/klienci/toys4boys.webp" alt="Toys4Boys"></div>
+    <div><img src="assets/klienci/mrcleaner.webp" alt="Mr Cleaner"></div>
+    <div><img src="assets/klienci/zakazanydlugopis.webp" alt="Zakazany Długopis"></div>
+  </div>
+  <div class="feature">
+    <p class="q">Kancelaria wykazała się wysokim poziomem merytorycznym, bardzo dobrą znajomością praktyki działania platform marketplace oraz należytą starannością w prowadzeniu powierzonych spraw.</p>
+    <p class="by"><b>Włodzimierz Mocydlarz</b>, Kierownik Handlowy · KKS Lech Poznań S.A. · 17.02.2026</p>
+    <aside>
+      <h4 class="kick">Studium przypadku</h4>
+      <dl>
+        <div><dt>Problem</dt><dd>Oferty naruszające prawa do oznaczeń Klubu na platformach e-commerce</dd></div>
+        <div><dt>Działanie</dt><dd>Analiza ofert i zgłoszenia do usunięcia na marketplace</dd></div>
+        <div><dt>Rezultat</dt><dd>Ograniczenie skali nieuprawnionego obrotu</dd></div>
+      </dl>
+    </aside>
+  </div>
+</div></section>
+
+<section class="sec" id="kontakt"><div class="wrap">
+  <div class="sec-head">
+    <div class="num">06</div>
+    <div class="t"><span class="kick">Kontakt</span><h2>Porozmawiajmy o <i>Państwa sprzedaży.</i></h2></div>
+    <p class="side">Pierwsza konsultacja jest bezpłatna. W 30 minut wskażemy, które obowiązki dotyczą Państwa firmy.</p>
+  </div>
+  <div class="contact">
+    <p class="big">Prosimy o kontakt:<br><a href="mailto:biuro@rulity.pl">biuro@rulity.pl</a></p>
+    <div class="info">
+      <p><span>Telefon</span><a href="tel:+48573569071">+48 573 569 071</a> · <a href="tel:+48573568221">+48 573 568 221</a></p>
+      <p><span>Adres</span>ul. Chełmońskiego 22/1, 60-756 Poznań</p>
+      <p><span>Opiekun nowych Klientów</span>Michał Foryś, Dyrektor Działu Rozwoju<br><a href="mailto:m.forys@rulity.pl">m.forys@rulity.pl</a></p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="row">
+    <img src="assets/logo.png" alt="Rulity Consulting">
+    <p>Rulity Consulting sp. z o.o., ul. Chełmońskiego 22/1, 60-756 Poznań · KRS 0000893846 · NIP 7812019625 · REGON 388644521 · Sąd Rejonowy Poznań-Nowe Miasto i Wilda w Poznaniu, VIII Wydział Gospodarczy KRS · Kapitał zakładowy 5 000 zł</p>
+    <nav>
+      <a aria-disabled="true" title="Podstrona w przygotowaniu">Polityka prywatności</a>
+      <a aria-disabled="true" title="Podstrona w przygotowaniu">Regulamin</a>
+    </nav>
+  </div>
+</div></footer>
+</body>
+</html>
