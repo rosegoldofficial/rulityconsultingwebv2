@@ -225,6 +225,8 @@ h2{font-size:clamp(32px,3.6vw,46px);margin-top:12px}
 .eco dl div:first-child{border-top:0}
 .eco dt{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
 .eco ul{list-style:none;margin:16px 0 22px}
+.eco-l li{display:flex;gap:10px;align-items:center;padding:7px 0;color:var(--ice);break-inside:avoid}
+.eco-l li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--kicker)}
 .eco li{display:flex;gap:10px;align-items:center;padding:7px 0;color:var(--ice)}
 .eco li::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--kicker)}
 
@@ -292,6 +294,59 @@ input,select,textarea{min-width:0}
  .eco dl div{grid-template-columns:1fr;gap:2px}
  footer .cols{grid-template-columns:1fr}
 }
+
+/* ---- lista kontrolna EPR ---- */
+.lk{display:grid;grid-template-columns:5fr 7fr;gap:var(--gap)}
+.lk>*{min-width:0}
+.chk{list-style:none;margin:8px 0 18px}
+.chk li{border-top:1px solid var(--ice)}
+.chk li:first-child{border-top:0}
+.chk label{display:flex;gap:18px;align-items:center;padding:14px 0;cursor:pointer;font-size:17px;font-weight:600}
+.chk input{position:absolute;opacity:0;width:1px;height:1px}
+.chk .bx{flex:none;width:40px;height:40px;border-radius:10px;border:2px solid var(--ice);display:grid;place-items:center;transition:background-color .15s,border-color .15s}
+.chk .bx::after{content:"";width:14px;height:8px;border-left:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(-45deg) translate(1px,-2px);opacity:0}
+.chk input:checked+.bx{background:var(--blue);border-color:var(--blue)}
+.chk input:checked+.bx::after{opacity:1}
+.chk input:focus-visible+.bx{outline:3px solid var(--blue);outline-offset:2px}
+#epr-out{border:1px solid var(--ice);border-left:10px solid var(--ice);border-radius:20px;padding:18px 22px}
+#epr-out small{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+#epr-out b{font-size:19px;display:block}
+#epr-out p{color:var(--muted);font-size:15px;margin-top:4px}
+#epr-out[data-k=tak]{border-left-color:var(--blue)}#epr-out[data-k=tak] small{color:var(--blue)}
+#epr-out[data-k=moze]{border-left-color:var(--gold)}#epr-out[data-k=moze] small{color:var(--gold)}
+.lk .nav-card .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.sel .rg{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.sel .rg b{display:inline;font-size:14px;color:var(--ink)}
+/* ---- partnerzy z logo ---- */
+.fin{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:center}
+.fin ul{columns:2}
+.ptn{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:var(--gap)}
+.pt{display:flex;flex-direction:column;background:#fff;border:1px solid var(--ice);border-radius:20px;overflow:hidden;text-decoration:none;transition:border-color .15s}
+a.pt:hover{border-color:var(--blue)}
+.pt .lg{height:92px;display:grid;place-items:center;padding:18px}
+.pt .lg img{max-height:36px;max-width:100%;width:auto}
+.pt .tx{padding:14px 16px 16px;border-top:1px solid var(--ice);flex:1}
+.pt b{display:block;font-size:15px}
+.pt em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:2px 0 6px}
+.pt span{font-size:13px;color:var(--muted);line-height:1.4;display:block}
+/* ---- rekomendacje PDF ---- */
+.pdfs{display:flex;flex-wrap:wrap;gap:10px;margin-top:var(--gap)}
+.pdfs a{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--ice);border-radius:999px;padding:6px 16px 6px 6px;text-decoration:none;font-size:14px;font-weight:600}
+.pdfs a:hover{border-color:var(--blue)}
+.pdfs a img{width:30px;height:30px}
+.pdfs a span{font-weight:400;color:var(--muted)}
+.pdf{display:inline-block;margin-top:10px;font-weight:600;font-size:14px;color:var(--blue)}
+.who .pdf{margin-top:2px}
+/* ---- zespół ---- */
+.person{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--ice)}
+.person:first-of-type{border-top:0;padding-top:6px}
+.person .av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--ice);display:grid;place-items:center;font-weight:700}
+.person b{display:block;font-size:19px}
+.person .ro{color:var(--muted);font-size:14.5px}
+.person .ct{font-size:15px;margin-top:6px}
+.person .ct a{text-decoration:none;border-bottom:1px solid var(--ice)}
+@media (max-width:1100px){.lk,.fin{grid-template-columns:1fr}.ptn{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.ptn{grid-template-columns:1fr 1fr}.fin ul{columns:1}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 '''
 
@@ -319,6 +374,13 @@ def build():
     pubs = ''.join(f'<li><time datetime="{iso}">{d} · {cat}</time><a {OFF}>{t}</a><p>{ex}</p></li>' for iso,d,cat,t,ex in PUBLIKACJE[:4])
     faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in FAQ)
     partn = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k,v in PARTNERZY)
+    tiles = ''.join((f'<a class="pt" href="{h}" target="_blank" rel="noopener">' if h else '<div class="pt">')+
+        f'<span class="lg" style="background:{c}"><img src="assets/partnerzy/{lg}" alt="{n}" loading="lazy"></span><span class="tx"><b>{n}</b><em>{k}</em><span>{d}</span></span>'+
+        ('</a>' if h else '</div>') for n,k,lg,c,h,d in PARTNERZY_PEŁNI)
+    pdfs = ''.join(f'<a href="assets/rekomendacje/{f}" target="_blank" rel="noopener">{i("podpis",30)}{fi}<span>· {d}</span></a>' for fi,d,_,f in REKOMENDACJE)
+    chk = ''.join(f'<li><label><input type="checkbox" name="{k}"><span class="bx" aria-hidden="true"></span>{t}</label></li>' for k,t in EPR_CHECK)
+    people = ''.join(f'''<div class="person"><span class="av">{z['ini']}</span><div><b>{z['n']}</b><span class="ro">{z['r']} · {z['o']}</span>
+      <p class="ct"><a href="mailto:{z['email']}">{z['email']}</a>{''.join(f' · <a href="{tel_href(t)}">{t}</a>' for t in z['tel'])}</p></div></div>''' for z in ZESPOL)
 
     return f'''<!DOCTYPE html>
 <html lang="pl">
@@ -397,6 +459,21 @@ def build():
   <div class="sit">{sit}</div>
 </div></section>
 
+<section class="sec" id="epr"><div class="wrap lk">
+  <div class="nav-card on-ink">
+    <p class="kick">Lista kontrolna EPR</p>
+    <h2>Czy Państwa firma potrzebuje rejestracji EPR?</h2>
+    <p>Obowiązek zależy od kraju i kategorii produktów: opakowań, elektroniki, baterii czy tekstyliów. Platformy takie jak Amazon czy eBay coraz częściej same weryfikują numery rejestrowe i blokują oferty bez nich.</p>
+    <div class="acts"><a class="pill pill-blue" href="{CAL}" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a></div>
+  </div>
+  <form class="card" id="epr-check" onsubmit="return false" aria-labelledby="epr-h">
+    <h3 id="epr-h" style="font-size:22px">Proszę zaznaczyć, co dotyczy Państwa firmy</h3>
+    <ul class="chk">{chk}</ul>
+    <div id="epr-out" aria-live="polite"><small>Wynik</small><b></b><p></p></div>
+    <p class="legal" style="margin-top:14px;font-size:13px;color:var(--muted)">Materiał informacyjny, nie stanowi porady prawnej. Ocena orientacyjna.</p>
+  </form>
+</div></section>
+
 <section class="sec" id="pakiety"><div class="wrap">
   <div class="sec-head"><div><p class="kick">Pakiety współpracy</p><h2>Zakres usług według pakietów</h2></div>
   <p>Zakres zależy od przychodów i liczby rynków. Cenę ustalamy po krótkiej rozmowie i pozostaje stała. Wybór z kalkulatora jest podświetlony.</p></div>
@@ -449,7 +526,7 @@ def build():
     <div class="card map-card">
       {mapa()}
       <div class="legend"><span><i style="background:#2563eb"></i>Wybrany kraj</span><span><i style="background:#c9dcee"></i>Kraje UE – EPR i regulamin</span><span><i style="background:rgba(37,99,235,.28)"></i>Regulamin sklepu (NO, UA, GB – pigułki z przerywaną ramką)</span></div>
-      <div class="sel" aria-live="polite"><img data-map-flag data-base="assets/ds/modern/flagi/rulity-modern-flaga-{{id}}.svg" src="assets/ds/modern/flagi/rulity-modern-flaga-niemcy.svg" alt="" width="44" height="44"><div><b data-map-name>Niemcy</b><span data-map-iso>DE</span></div><ul data-map-status></ul></div>
+      <div class="sel" aria-live="polite"><img data-map-flag data-base="assets/ds/modern/flagi/rulity-modern-flaga-{{id}}.svg" src="assets/ds/modern/flagi/rulity-modern-flaga-niemcy.svg" alt="" width="44" height="44"><div><b data-map-name>Niemcy</b><span data-map-iso>DE</span><span class="rg" data-reg-row>Rejestr / instytucja: <b data-map-reg>LUCID (ZSVR)</b></span></div><ul data-map-status></ul></div>
     </div>
     <div class="pills">{pills}</div>
   </div>
@@ -465,9 +542,10 @@ def build():
   <div class="logos">{logos}</div>
   <div class="quotes">
     <figure class="card q"><div class="mark" aria-hidden="true">“</div><blockquote>{c0['t']}</blockquote>
-      <figcaption class="who"><span class="av">{ini(c0['osoba'])}</span><div><b>{c0['osoba']}</b><span>{c0['rola']}, {c0['firma']}</span></div></figcaption></figure>
+      <figcaption class="who"><span class="av">{ini(c0['osoba'])}</span><div><b>{c0['osoba']}</b><span>{c0['rola']}, {c0['firma']}</span><br>{pdf_link(c0['firma'])}</div></figcaption></figure>
     <div class="qs">{qs}</div>
   </div>
+  <div class="pdfs" aria-label="Rekomendacje w PDF">{pdfs}</div>
 </div></section>
 
 <section class="sec"><div class="wrap two">
@@ -475,18 +553,21 @@ def build():
   <div class="card faq"><p class="kick">Pytania</p><h2 style="font-size:30px;margin-bottom:10px">Najczęstsze pytania</h2>{faq}</div>
 </div></section>
 
-<section class="sec"><div class="wrap eco">
-  <div class="nav-card on-ink"><p class="kick">Księgowość dla e-commerce</p><h2>Rulity Finance</h2><p>Biuro księgowe w tym samym standardzie obsługi co kancelaria.</p>
-    <ul><li>Pełna księgowość i KPiR</li><li>VAT w 27 krajach UE, OSS i IOSS</li><li>CIT estoński</li><li>Integracje z marketplace, rozliczenia FBA</li></ul>
-    <a class="pill pill-line" {OFF}>Więcej o Rulity Finance</a></div>
-  <div class="card"><p class="kick">Ekosystem Rulity</p><h2 style="font-size:30px;margin-bottom:18px">Partnerzy kancelarii</h2><dl>{partn}</dl></div>
+<section class="sec" id="ekosystem"><div class="wrap">
+  <div class="nav-card on-ink fin">
+    <div><p class="kick">Księgowość dla e-commerce</p><h2>Rulity Finance</h2><p>Biuro księgowe w tym samym standardzie obsługi co kancelaria.</p></div>
+    <div><ul class="eco-l" style="list-style:none"><li>Pełna księgowość i KPiR</li><li>VAT w 27 krajach UE, OSS i IOSS</li><li>CIT estoński</li><li>Integracje z marketplace, rozliczenia FBA</li></ul>
+    <a class="pill pill-line" style="margin-top:18px" {OFF}>Więcej o Rulity Finance</a></div>
+  </div>
+  <div class="sec-head" style="margin:56px 0 0"><div><p class="kick">Ekosystem Rulity</p><h2>Partnerzy kancelarii</h2></div><p>Klienci kancelarii korzystają z preferencyjnych warunków u partnerów – od fulfillmentu po organizacje odzysku.</p></div>
+  <div class="ptn">{tiles}</div>
 </div></section>
 
 <section class="sec" id="kontakt"><div class="wrap">
   <div class="cta">
-    <div class="card contact"><p class="kick">Opiekun nowych Klientów</p><b class="n" style="margin-top:12px">Michał Foryś</b><p class="r">Dyrektor Działu Rozwoju, Rulity Consulting sp. z o.o.</p>
-      <div class="row">{i('telefon',28)}<a href="tel:+48573569071">+48 573 569 071</a> · <a href="tel:+48609555023">+48 609 555 023</a></div>
-      <div class="row">{i('email',28)}<a href="mailto:m.forys@rulity.pl">m.forys@rulity.pl</a></div>
+    <div class="card contact"><p class="kick">Zespół</p>
+      {people}
+      <div class="row">{i('telefon',28)}<a href="tel:+48573569071">+48 573 569 071</a> · <a href="tel:+48573568221">+48 573 568 221</a></div>
       <div class="row">{i('firma',28)}ul. Chełmońskiego 22/1, 60-756 Poznań</div></div>
     <div class="nav-card on-ink ctacard"><div><p class="kick">Następny krok</p><h2>Bezpłatna konsultacja</h2><p>W 30 minut wskażemy, które obowiązki dotyczą Państwa firmy i od czego zacząć.</p>
       <div class="pills2"><a class="pill pill-blue" href="{CAL}" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a><a class="pill pill-blue" href="#formularz">zostaw kontakt</a></div></div>
@@ -521,6 +602,7 @@ def build():
 {JS_NIS2}
 {JS_MAP}
 {JS_FORM}
+{JS_EPR}
 </script>
 </body>
 </html>'''

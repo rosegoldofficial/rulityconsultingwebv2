@@ -252,6 +252,35 @@ footer .reg{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);fo
  .cta .qrrow img{width:88px;height:88px}
  footer .cols{grid-template-columns:1fr}
 }
+
+.km2 .rg{margin-top:14px;font-size:14.5px;color:var(--ice)}
+.km2 .rg b{display:inline;font-size:16px;color:#fff}
+.by .pdf{display:inline-block;margin-top:4px;color:var(--kicker);font-weight:600;font-size:14px}
+.pdfs{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.pdfs a{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line2);border-radius:999px;padding:6px 16px 6px 6px;text-decoration:none;font-size:14px;font-weight:600}
+.pdfs a:hover{border-color:#fff}
+.pdfs a img{width:30px;height:30px}
+.pdfs a span{font-weight:400;color:var(--ice)}
+.fin{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:center}
+.fin>*{min-width:0}
+.fin ul{list-style:none;columns:2}
+.fin li{display:flex;gap:10px;padding:7px 0;color:var(--ice);break-inside:avoid}
+.fin li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;margin-top:8px;background:var(--kicker)}
+.ptn{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+.pt{display:flex;flex-direction:column;border:1px solid var(--line2);border-radius:20px;overflow:hidden;text-decoration:none;transition:border-color .15s}
+a.pt:hover{border-color:#fff}
+.pt .lg{height:88px;display:grid;place-items:center;padding:18px}
+.pt .lg img{max-height:34px;max-width:100%;width:auto}
+.pt .tx{padding:14px 16px 16px;flex:1}
+.pt b{display:block;font-size:15px}
+.pt em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--kicker);margin:2px 0 6px}
+.pt span{font-size:13px;color:var(--ice);line-height:1.4;display:block}
+.team{display:grid;gap:18px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.team .person{margin-top:0;padding-top:0;border-top:0}
+.team .person .ro{display:block;color:var(--ice);font-size:14.5px}
+.team .person a{color:var(--kicker);text-decoration:none}
+@media (max-width:1100px){.fin{grid-template-columns:1fr}.ptn{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.ptn{grid-template-columns:1fr 1fr}.fin ul{columns:1}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 '''
 
@@ -277,11 +306,16 @@ def build():
     ini = lambda s: ''.join(x[0] for x in s.split()[:2])
     tabs = ''.join(f'<button role="tab" id="t{j}" aria-controls="r{j}" aria-selected="{"true" if j==0 else "false"}" tabindex="{0 if j==0 else -1}">{c["firma"]}</button>' for j,c in enumerate(CYTATY))
     panels = ''.join(f'''<div role="tabpanel" id="r{j}" aria-labelledby="t{j}"{'' if j==0 else ' hidden'}><blockquote class="bubble">{c['t']}</blockquote>
-      <div class="by"><span class="av">{ini(c['osoba'])}</span><div><b>{c['osoba']}</b><span>{c['rola']}, {c['firma']} · {c['miejsce']}</span></div></div></div>''' for j,c in enumerate(CYTATY))
+      <div class="by"><span class="av">{ini(c['osoba'])}</span><div><b>{c['osoba']}</b><span>{c['rola']}, {c['firma']} · {c['miejsce']}</span><br>{pdf_link(c['firma'])}</div></div></div>''' for j,c in enumerate(CYTATY))
     logos = ''.join(f'<div><img src="assets/klienci/{f}.webp" alt="{a}" loading="lazy"></div>' for f,a in KLIENCI)
     pubs = ''.join(f'<article class="ocard"><time datetime="{iso}">{d} · {cat}</time><a {OFF}>{t}</a><p>{ex}</p></article>' for iso,d,cat,t,ex in PUBLIKACJE[:3])
     faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in FAQ)
     partn = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in PARTNERZY)
+    tiles = ''.join((f'<a class="pt" href="{h}" target="_blank" rel="noopener">' if h else '<div class="pt">')+
+        f'<span class="lg" style="background:{c}"><img src="assets/partnerzy/{lg}" alt="{n}" loading="lazy"></span><span class="tx"><b>{n}</b><em>{k}</em><span>{d}</span></span>'+
+        ('</a>' if h else '</div>') for n,k,lg,c,h,d in PARTNERZY_PEŁNI)
+    pdfs = ''.join(f'<a href="assets/rekomendacje/{f}" target="_blank" rel="noopener">{w("podpis",30)}{fi}<span>· {d}</span></a>' for fi,d,_,f in REKOMENDACJE)
+    team = ''.join(f'''<div class="person"><span class="av">{z['ini']}</span><div><b>{z['n']}</b><span class="ro">{z['r']} – {z['o']}</span><a href="mailto:{z['email']}">{z['email']}</a>{''.join(f' · <a href="{tel_href(t)}">{t}</a>' for t in z['tel'])}</div></div>''' for z in ZESPOL)
 
     return f'''<!DOCTYPE html>
 <html lang="pl">
@@ -361,6 +395,7 @@ def build():
       <p class="lead" style="margin-top:16px">Proszę wskazać kraj na mapie.</p>
       <div class="km2" aria-live="polite">
         <div class="h"><img data-map-flag data-base="assets/ds/modern/flagi/rulity-modern-flaga-{{id}}.svg" src="assets/ds/modern/flagi/rulity-modern-flaga-niemcy.svg" alt="" width="56" height="56"><div><b data-map-name>Niemcy</b><span class="s"><i></i><span data-map-iso>DE</span></span></div></div>
+        <p class="rg" data-reg-row>Rejestr / instytucja: <b data-map-reg>LUCID (ZSVR)</b></p>
         <ul data-map-status></ul>
       </div>
       <div class="legend"><span><i style="background:#93b9f5"></i>Wybrany kraj</span><span><i style="background:#3a6386"></i>UE – EPR i regulamin</span><span><i style="background:rgba(147,185,245,.5)"></i>Regulamin (NO, UA, GB)</span></div>
@@ -392,6 +427,7 @@ def build():
   <div class="sec-head"><div><p class="kick">Klienci</p><h2>Zaufały nam marki z handlu, sportu i produkcji</h2></div></div>
   <div class="logos">{logos}</div>
   <div class="refs"><div><p class="kick" style="margin-bottom:16px">Rekomendacje na piśmie</p><div class="tabs" role="tablist" aria-label="Rekomendacje">{tabs}</div></div><div>{panels}</div></div>
+  <div class="pdfs" aria-label="Rekomendacje w PDF">{pdfs}</div>
 </div></section>
 
 <section class="sec"><div class="wrap">
@@ -403,10 +439,11 @@ def build():
   <div><p class="kick">Pytania</p><h2>Najczęstsze pytania</h2></div><div>{faq}</div>
 </div></section>
 
-<section class="sec"><div class="wrap eco">
-  <div class="ocard"><p class="kick">Księgowość dla e-commerce</p><h2 style="font-size:34px">Rulity Finance</h2><p class="lead" style="font-size:17px;margin-top:10px">Biuro księgowe w tym samym standardzie obsługi co kancelaria.</p>
-    <ul><li>Pełna księgowość i KPiR</li><li>VAT w 27 krajach UE, OSS i IOSS</li><li>CIT estoński</li><li>Integracje z marketplace, rozliczenia FBA</li></ul><a class="pill pill-line" {OFF}>Więcej o Rulity Finance</a></div>
-  <div class="wcard light"><p class="kick">Ekosystem Rulity</p><h2 style="font-size:34px;margin-bottom:18px;color:var(--ink)">Partnerzy kancelarii</h2><dl>{partn}</dl></div>
+<section class="sec" id="ekosystem"><div class="wrap">
+  <div class="ocard fin"><div><p class="kick">Księgowość dla e-commerce</p><h2 style="font-size:36px">Rulity Finance</h2><p class="lead" style="font-size:17px;margin-top:10px">Biuro księgowe w tym samym standardzie obsługi co kancelaria.</p></div>
+    <div><ul><li>Pełna księgowość i KPiR</li><li>VAT w 27 krajach UE, OSS i IOSS</li><li>CIT estoński</li><li>Integracje z marketplace, rozliczenia FBA</li></ul><a class="pill pill-line" style="margin-top:16px" {OFF}>Więcej o Rulity Finance</a></div></div>
+  <div class="sec-head" style="margin:64px 0 0"><div><p class="kick">Ekosystem Rulity</p><h2>Partnerzy kancelarii</h2></div><p class="lead">Preferencyjne warunki dla Klientów kancelarii – od fulfillmentu po organizacje odzysku.</p></div>
+  <div class="ptn">{tiles}</div>
 </div></section>
 
 <section class="cta" id="kontakt">
@@ -415,7 +452,7 @@ def build():
     <div><p class="kick">Następny krok</p><h2>Porozmawiajmy o Państwa sprzedaży</h2>
       <p class="lead" style="margin-top:16px">Pierwsza konsultacja jest bezpłatna. W 30 minut wskażemy, które obowiązki dotyczą Państwa firmy.</p>
       <div class="acts"><a class="pill pill-blue" href="{CAL}" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a><a class="pill pill-line" href="mailto:{MAIL}?subject=Bezp%C5%82atna%20konsultacja">Napisz: {MAIL}</a></div>
-      <div class="person"><span class="av">MF</span><div><b>Michał Foryś</b><br><span style="color:var(--ice)">Dyrektor Działu Rozwoju · <a href="tel:+48573569071">+48 573 569 071</a> · <a href="mailto:m.forys@rulity.pl">m.forys@rulity.pl</a></span></div></div></div>
+      <div class="team">{team}</div></div>
     <div class="wcard light"><p class="kick">Jak wygląda współpraca</p><h3 style="margin-top:8px">Cztery kroki</h3>
       <ol>{''.join(f'<li>{t}</li>' for t,_ in KROKI)}</ol>
       <div class="qrrow"><img src="assets/ds/qr-kalendarz-modern.svg" alt="Kod QR do kalendarza konsultacji"><p>Zeskanuj, aby umówić spotkanie w kalendarzu.</p></div></div>

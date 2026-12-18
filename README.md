@@ -65,8 +65,15 @@ Teksty pochodzą z rulity.pl w wersji przeniesionej do repozytorium [`rosegoldof
 
 ## Odnośniki i elementy interaktywne
 
+- **Rejestry EPR (A, B, C, D):** przy każdym z 27 krajów UE podany jest kluczowy rejestr lub instytucja (np. LUCID w Niemczech, BDO w Polsce), wzięte z `content/epr/*.pl.md`. W A jako tabela, w B obok kraju w tabeli i w kafelku KO1, w C i D w kafelku wybranego kraju.
+- **Rekomendacje w PDF (wszystkie):** 8 pisemnych rekomendacji w `assets/rekomendacje/` – skopiowane bez zmian ze starej strony.
+- **Partnerzy (wszystkie):** 15 partnerów z logotypami (`assets/partnerzy/`) i odnośnikami do ich stron, jak na rulity.pl.
+- **Lista kontrolna EPR (D):** pięć pytań z FAQ; wynik orientacyjny.
+- **Zapis do PDF (A, B):** przycisk otwiera drukowanie z arkuszem A4 (bez menu i przycisków, rozwinięte pytania, B – każda sekcja od nowej strony).
+- **Menu B** prowadzi do sekcji raportu i podświetla bieżącą.
+
 - **Podstrony są nieaktywne:** `<a aria-disabled="true" title="Podstrona w przygotowaniu">` bez `href`.
-- **Działają:** e-mail (`mailto:`), telefony (`tel:`), kalendarz konsultacji (Calendly, nowa karta), odnośniki wewnątrz strony.
+- **Działają:** pliki PDF rekomendacji, strony partnerów (nowa karta), e-mail (`mailto:`), telefony (`tel:`), kalendarz konsultacji (Calendly, nowa karta), odnośniki wewnątrz strony.
 - **Mapa 30 rynków (B, C, D):** kraj można wskazać myszą, palcem albo klawiaturą. W B i D mapa działa razem z listą krajów.
 - **Formularz zapytania (A, D):** bez serwera – otwiera program pocztowy z gotową wiadomością do biuro@rulity.pl. W D temat ustawia się według pakietu z kalkulatora. Docelowo można go podłączyć do CRM (`crmForm` w `firma.json`).
 - **Kalkulator pakietu i test NIS2 (D)** – orientacyjne, z zastrzeżeniem na stronie.

@@ -183,7 +183,8 @@ header.doc .btn{padding:11px 16px;font-size:14px}
 .faq details p{color:var(--muted);padding:0 48px 18px 0;max-width:52em}
 
 /* ---- ekosystem ---- */
-.eco{display:grid;grid-template-columns:5fr 7fr;gap:48px}
+.eco{display:grid;grid-template-columns:1fr;gap:0}
+.eco ul{columns:2;column-gap:32px;max-width:760px}
 .eco>*{min-width:0}
 .eco ul{list-style:none;margin-top:12px}
 .eco li{padding:8px 0;border-bottom:1px solid var(--rule-soft);font-size:15px}
@@ -261,6 +262,60 @@ footer .reg{border-top:1px solid var(--rule);padding:12px 0 36px;font-size:12px;
  footer .grid{grid-template-columns:1fr}
  footer .sd{flex-wrap:wrap}
 }
+
+/* ---- rynki: tabela krajów KO2 ---- */
+.ko2w{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px}
+.ko2{width:100%;border-collapse:collapse;font-size:14.5px}
+.ko2 th{font:600 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 0 8px;border-bottom:1px solid var(--ink)}
+.ko2 td{padding:9px 0;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+.ko2 td:first-child{width:34px;padding-top:12px}
+.ko2 td img{width:24px;height:16px}
+.ko2 b{font-weight:600;display:block}
+.ko2 span{color:var(--muted);font-size:13.5px}
+.regnote{margin-top:18px;font-size:14.5px;color:var(--slate)}
+/* ---- rekomendacje w PDF ---- */
+.rek{width:100%;border-collapse:collapse;font-size:15px;margin-top:40px}
+.rek th{font:600 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 0 8px;border-bottom:1px solid var(--ink)}
+.rek td{padding:12px 0;border-bottom:1px solid var(--rule-soft)}
+.rek td:first-child{font-weight:600}
+.rek td:nth-child(2){color:var(--muted)}
+.rek td:last-child{text-align:right}
+.rek a{font-weight:600;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--rule)}
+.rek a::after{content:" ↓";color:var(--blue)}
+.qa .pdf,.case .pdf{font-weight:600;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--rule)}
+/* ---- partnerzy z logo ---- */
+.ptn{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink);border-left:1px solid var(--rule);margin-top:24px}
+.pt{display:flex;flex-direction:column;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);text-decoration:none}
+.pt .lg{height:78px;display:grid;place-items:center;padding:14px}
+.pt .lg img{max-height:30px;max-width:100%;width:auto}
+.pt .tx{padding:12px 14px 14px;border-top:1px solid var(--rule)}
+.pt b{display:block;font-weight:600;font-size:14.5px}
+.pt em{display:block;font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:2px 0 4px}
+.pt span{font-size:13px;color:var(--muted);line-height:1.45;display:block}
+a.pt:hover b{text-decoration:underline}
+.btn-print{background:#fff;color:var(--navy);border-color:var(--rule)}
+.btn-print:hover{border-color:var(--navy);background:#fff}
+@media (max-width:1060px){.ko2w{grid-template-columns:1fr 1fr}.ptn{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.ko2w{grid-template-columns:1fr}.ptn{grid-template-columns:1fr 1fr}.rek td:nth-child(2){display:none}.rek th:nth-child(2){display:none}}
+/* ---- druk / PDF: A4 ---- */
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+ html,body{background:#fff;font-size:10.5pt}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .skip,header.doc nav,header.doc .btn,.menu-btn,.title .acts,.lf,.price tfoot,.cta .acts,.more,.gal{display:none!important}
+ header.doc{position:static}header.doc .wrap{height:auto;padding-bottom:10px}
+ .wrap{max-width:none;padding:0}
+ .title{grid-template-columns:1fr;padding:18px 0 20px}.title h1{font-size:26pt}
+ .sec{padding-top:22px}
+ .sh,.sub,h2,h3,.lab{break-after:avoid}
+ .cols3{grid-template-columns:1fr 1fr;gap:20px}
+ .cols3 .col li,.axis>div,.letter,.side,.ko2,.rek tr,.pt,.cta,.card-k,.faq details,.qa,.qb{break-inside:avoid}
+ #nis2,#pakiety,#rynki{break-before:page}
+ .tblw{overflow:visible}.tblw table{min-width:0}
+ .ptn{grid-template-columns:repeat(5,1fr)}
+ a{text-decoration:none}
+ footer{margin-top:24px}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 '''
 
@@ -280,13 +335,23 @@ def build():
     axis = ''.join(f'<div><span class="n">{j+1}</span><h3>{t}</h3><p>{d}</p></div>' for j,(t,d) in enumerate(KROKI))
     cases = ''.join(f'''<article class="col case"><p class="meta"><span>Sprawa {j+1}</span><span>{c['data']}</span></p><h3 class="serif" style="font-size:22px">{c['klient']}</h3><p>{c['temat']}</p>
       <dl><dt>Stan faktyczny</dt><dd>{c['stan']}</dd><dt>Działania</dt><dd>{c['dzialania']}</dd><dt>Rezultat</dt><dd class="res">{c['wynik']}</dd></dl>
-      <p class="src">Opis na podstawie pisemnej rekomendacji Klienta.</p></article>''' for j,c in enumerate(SPRAWY))
+      <p class="src">Opis na podstawie pisemnej rekomendacji Klienta. {pdf_link(c["klient"],"pdf","Rekomendacja w PDF")}</p></article>''' for j,c in enumerate(SPRAWY))
     logos = ''.join(f'<div><img src="assets/klienci/{f}.webp" alt="{a}" loading="lazy"></div>' for f,a in KLIENCI)
     q0 = CYTATY[0]
     qb = ''.join(f'<figure class="qb"><blockquote>{c["t"]}</blockquote><p><b>{c["osoba"]}</b>, {c["rola"]}, {c["firma"]}</p></figure>' for c in CYTATY[1:4])
     pubs = ''.join(f'<li><div><time datetime="{iso}">{d}</time><span class="c">{cat}</span></div><div><a {OFF}>{t}</a><p>{ex}</p></div></li>' for iso,d,cat,t,ex in PUBLIKACJE[:4])
     faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in FAQ)
     partn = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in PARTNERZY)
+    tiles = ''.join((f'<a class="pt" href="{h}" target="_blank" rel="noopener">' if h else '<div class="pt">')+
+        f'<span class="lg" style="background:{c}"><img src="assets/partnerzy/{lg}" alt="{n}" loading="lazy"></span><span class="tx"><b>{n}</b><em>{k}</em><span>{d}</span></span>'+
+        ('</a>' if h else '</div>') for n,k,lg,c,h,d in PARTNERZY_PEŁNI)
+    rek = ''.join(f'<tr><td>{fi}</td><td>{t}</td><td>{d}</td><td><a href="assets/rekomendacje/{f}" target="_blank" rel="noopener">PDF</a></td></tr>' for fi,d,t,f in REKOMENDACJE)
+    third = 9
+    def ko2(lst): return '<table class="ko2"><thead><tr><th></th><th>Kraj · rejestr lub instytucja</th></tr></thead><tbody>'+''.join(
+        f'<tr><td>{flaga(k,S,24,16)}</td><td><b>{n}</b><span>{REJESTRY.get(k,"")}</span></td></tr>' for k,n,_ in lst)+'</tbody></table>'
+    ko2w = ko2(KRAJE[:9])+ko2(KRAJE[9:18])+ko2(KRAJE[18:])
+    karty = ''.join(f'''<div class="card-k"><span class="ph" aria-hidden="true">{z['ini']}</span><div class="nm"><b>{z['n']}</b><span>{z['r']}, Rulity Consulting sp. z o.o. – {z['o']}</span></div>
+    <div class="c"><a href="mailto:{z['email']}">{z['email']}</a></div>{('<div class="c">'+'<br>'.join(f'<a href="{tel_href(t)}">{t}</a>' for t in z['tel'])+'</div>') if z['tel'] else ''}</div>''' for z in ZESPOL)
 
     return f'''<!DOCTYPE html>
 <html lang="pl">
@@ -313,7 +378,7 @@ def build():
     <p class="kick">Rulity Consulting sp. z o.o. · Poznań</p>
     <h1>Prawo e‑commerce<br>w Polsce i całej Unii</h1>
     <p class="lead">Rejestrujemy EPR w 27 krajach UE, przygotowujemy regulaminy sklepów na 30 rynków i chronimy marki naszych Klientów na Amazonie, Allegro, Kauflandzie i eMAG.</p>
-    <div class="acts"><a class="btn" href="{CAL}" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a><a class="btn btn-out" href="#pakiety">Pakiety współpracy</a></div>
+    <div class="acts"><a class="btn" href="{CAL}" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a><a class="btn btn-out" href="#pakiety">Pakiety współpracy</a><button class="btn btn-print" type="button" data-print>Zapisz jako PDF</button></div>
   </div>
   <figure class="gal"><img src="assets/foto/ksiega.webp" alt="Otwarta księga i notatnik z piórem" width="1280" height="854"><figcaption><b>Kancelaria w Poznaniu</b><span>ul. Chełmońskiego 22/1</span></figcaption></figure>
 </section>
@@ -381,38 +446,44 @@ def build():
   <p class="note">Koszty upoważnionych przedstawicieli oraz opłaty zależne od ilości opakowań rozliczane są odrębnie.</p>
 </section>
 
+<section class="sec" id="rynki">
+  {sec(5,'Rynki: rejestry EPR w 27 państwach','Przy każdym kraju podajemy kluczowy rejestr lub instytucję EPR. Regulaminy sklepów przygotowujemy także dla Norwegii, Ukrainy i Wielkiej Brytanii – razem 30 rynków.')}
+  <div class="ko2w">{ko2w}</div>
+</section>
+
 <section class="sec">
-  {sec(5,'Przebieg współpracy')}
+  {sec(6,'Przebieg współpracy')}
   <div class="axis">{axis}</div>
 </section>
 
 <section class="sec" id="sprawy">
-  {sec(6,'Wybrane sprawy','Trzy przykłady z praktyki kancelarii, opisane na podstawie pisemnych rekomendacji Klientów.')}
+  {sec(7,'Wybrane sprawy','Trzy przykłady z praktyki kancelarii, opisane na podstawie pisemnych rekomendacji Klientów.')}
   <div class="cols3">{cases}</div>
 </section>
 
 <section class="sec" id="klienci">
-  {sec(7,'Klienci i rekomendacje')}
+  {sec(8,'Klienci i rekomendacje')}
   <div class="logos">{logos}</div>
   <div class="quotes">
-    <figure class="qa"><blockquote>{q0['t']}</blockquote><p><b>{q0['osoba']}</b>, {q0['rola']}, {q0['firma']} · {q0['miejsce']}</p></figure>
+    <figure class="qa"><blockquote>{q0['t']}</blockquote><p><b>{q0['osoba']}</b>, {q0['rola']}, {q0['firma']} · {q0['miejsce']} · {pdf_link(q0['firma'],'pdf','PDF')}</p></figure>
     <div>{qb}</div>
   </div>
+  <table class="rek"><thead><tr><th>Rekomendacja na piśmie</th><th>Zakres</th><th>Data</th><th></th></tr></thead><tbody>{rek}</tbody></table>
 </section>
 
 <section class="sec">
-  {sec(8,'Publikacje kancelarii')}
+  {sec(9,'Publikacje kancelarii')}
   <ul class="pubs">{pubs}</ul>
 </section>
 
 <section class="sec eco">
-  <div>{sec(9,'Rulity Finance')}<p style="color:var(--muted)">Biuro księgowe dla e-commerce, w tym samym standardzie obsługi co kancelaria.</p>
+  <div>{sec(10,'Rulity Finance i partnerzy')}<p style="color:var(--muted)">Biuro księgowe dla e-commerce, w tym samym standardzie obsługi co kancelaria.</p>
     <ul><li>Pełna księgowość i KPiR</li><li>VAT w 27 krajach UE, procedury OSS i IOSS</li><li>CIT estoński</li><li>Integracje z marketplace i rozliczenia Amazon FBA</li></ul></div>
-  <div><p class="lab" style="margin:8px 0 12px">Partnerzy kancelarii</p><dl style="border-top:1px solid var(--ink)">{partn}</dl></div>
-</section>
+  </section>
+<div class="ptn">{tiles}</div>
 
 <section class="sec" id="faq">
-  {sec(10,'Pytania i odpowiedzi')}
+  {sec(11,'Pytania i odpowiedzi')}
   <div class="faq">{faq}</div>
 </section>
 
@@ -426,12 +497,7 @@ def build():
     </div>
     <div class="qr"><div><img src="assets/ds/qr-kalendarz-official.svg" alt="Kod QR do kalendarza konsultacji"></div>Zeskanuj, aby umówić spotkanie</div>
   </div>
-  <div class="card-k">
-    <span class="ph" aria-hidden="true">MF</span>
-    <div class="nm"><b>Michał Foryś</b><span>Dyrektor Działu Rozwoju, Rulity Consulting sp. z o.o.</span></div>
-    <div class="c"><a href="mailto:m.forys@rulity.pl">m.forys@rulity.pl</a><br><a href="mailto:{MAIL}">{MAIL}</a></div>
-    <div class="c"><a href="tel:+48573569071">+48 573 569 071</a><br><a href="tel:+48609555023">+48 609 555 023</a></div>
-  </div>
+  {karty}
   <form class="lf" id="pismo" data-mailto novalidate aria-label="Zapytanie do kancelarii">
     <div class="lh"><div><b>Zapytanie do kancelarii</b><span>Do: Rulity Consulting sp. z o.o., ul. Chełmońskiego 22/1, 60-756 Poznań</span></div></div>
     <div class="g">
@@ -460,6 +526,8 @@ def build():
 <script>
 {JS_MENU}
 {JS_FORM}
+{JS_PRINT}
+addEventListener('beforeprint',function(){{document.querySelectorAll('details').forEach(function(d){{d.dataset.w=d.open;d.open=true}})}});addEventListener('afterprint',function(){{document.querySelectorAll('details').forEach(function(d){{d.open=d.dataset.w==='true'}})}});
 </script>
 </body>
 </html>'''

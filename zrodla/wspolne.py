@@ -159,6 +159,7 @@ def head(tytul, wariant, kolor, styl):
 _MAP = json.load(open(os.path.join(ROOT,'zrodla','europe-map.json')))
 _ISO = {k:i for k,_,i in KRAJE+KRAJE_REG}
 _REG = {k for k,_,_ in KRAJE_REG}
+def _REJ(): return globals().get('REJESTRY',{})
 def mapa(etykieta='Mapa Europy: państwa, w których prowadzimy rejestracje EPR i przygotowujemy regulaminy sklepów'):
     out=[f'<svg class="eumap" viewBox="60 100 1000 900" role="group" aria-label="{etykieta}">']; dots=[]
     for m in _MAP:
@@ -166,7 +167,7 @@ def mapa(etykieta='Mapa Europy: państwa, w których prowadzimy rejestracje EPR 
         k='eu' if m['eu'] else ('reg' if m['id'] in _REG else None)
         if k:
             lab=m['name']+(': rejestracja EPR i regulamin sklepu' if k=='eu' else ': regulamin sklepu')
-            out.append(f'<path class="m-{k}" data-id="{m["id"]}" data-n="{m["name"]}" data-iso="{_ISO[m["id"]]}" data-k="{k}" tabindex="0" aria-label="{lab}" d="{m["d"]}" transform="{tr}"/>')
+            out.append(f'<path class="m-{k}" data-id="{m["id"]}" data-n="{m["name"]}" data-iso="{_ISO[m["id"]]}" data-k="{k}" data-reg="{_REJ().get(m["id"],"")}" tabindex="0" aria-label="{lab}" d="{m["d"]}" transform="{tr}"/>')
             if m['id'] in ('malta','cypr','luksemburg'):
                 dots.append(f'<circle class="m-dot" data-id="{m["id"]}" data-n="{m["name"]}" data-iso="{_ISO[m["id"]]}" data-k="{k}" cx="{m["cx"]+m["tx"]}" cy="{m["cy"]+m["ty"]}" r="9" aria-hidden="true"/>')
         else:
@@ -180,7 +181,7 @@ JS_MAP = '''(function(){document.querySelectorAll('[data-map]').forEach(function
  var items=[].slice.call(box.querySelectorAll('.eumap [data-n]')),nm=box.querySelector('[data-map-name]'),iso=box.querySelector('[data-map-iso]'),st=box.querySelector('[data-map-status]'),fl=box.querySelector('[data-map-flag]');
  function show(id){var p=items.filter(function(x){return x.dataset.id===id})[0];if(!p)return;var k=p.dataset.k;
   items.forEach(function(x){x.classList.toggle('on',x.dataset.id===id)});
-  if(nm)nm.textContent=p.dataset.n;if(iso)iso.textContent=p.dataset.iso;
+  if(nm)nm.textContent=p.dataset.n;var rg=box.querySelector('[data-map-reg]');if(rg){rg.textContent=p.dataset.reg||'—';var rr=rg.closest('[data-reg-row]');if(rr)rr.hidden=!p.dataset.reg;}if(iso)iso.textContent=p.dataset.iso;
   if(fl){var src=fl.dataset.base&&id!=='ukraina'?fl.dataset.base.replace('{id}',id):'';fl.hidden=!src;if(src)fl.src=src;}
   if(st)st.innerHTML=k==='eu'?'<li>Rejestracja i raportowanie EPR</li><li>Regulamin sklepu zgodny z lokalnym prawem</li><li>Upoważniony przedstawiciel, gdy wymagają tego przepisy</li>':'<li>Regulamin sklepu zgodny z lokalnym prawem</li><li>Kraj spoza UE – EPR według odrębnych przepisów</li>';
   box.dispatchEvent(new CustomEvent('mapselect',{detail:{id:id}}));}
@@ -222,3 +223,77 @@ JS_HEADER_SOLID = '''(function(){var h=document.querySelector('[data-header]');i
 TEMATY = ['Bezpłatna konsultacja','Pakiet START','Pakiet CORE','Pakiet PRO','Rejestracje EPR','Ochrona marki na marketplace','NIS2 i cyberbezpieczeństwo','Ekspansja na rynek niemiecki','Inna sprawa']
 def opcje(): return ''.join(f'<option>{t}</option>' for t in TEMATY)
 SKIP = '<a class="skip" href="#tresc">Przejdź do treści</a>'
+
+# ---------- dane dodane w kolejnej rundzie ----------
+# Kluczowy rejestr / instytucja EPR – nazwy z content/epr/<kraj>.pl.md (sekcje „Właściwy organ”, „Instytucje nadzorcze”, „Nowości”)
+REJESTRY = {
+ 'austria':'EDM (Elektronisches Datenmanagement)','belgia':'Fost Plus i Valipac','bulgaria':'rejestr NISO',
+ 'chorwacja':'Fundusz Ochrony Środowiska i Efektywności Energetycznej','cypr':'Departament Środowiska, Green Dot Cyprus',
+ 'czechy':'EKO-KOM','dania':'DPA (Danish Producer Responsibility)','estonia':'ETO (opakowania), EES-Ringlus (elektronika)',
+ 'finlandia':'Pirkanmaan ELY-keskus','francja':'ADEME','grecja':'E.MA.P. – Narodowy Rejestr Producentów',
+ 'hiszpania':'PRP – Rejestr Producentów Produktów','holandia':'organizacje odpowiedzialności producentów (PRO)',
+ 'irlandia':'EPA, system Repak','litwa':'system GPAIS','luksemburg':'Administracja Środowiska (AEV), Valorlux',
+ 'lotwa':'Państwowa Służba Środowiska (VVD)','malta':'ERA, GreenPak','niemcy':'LUCID (ZSVR)','polska':'BDO',
+ 'portugalia':'SILiAmb','rumunia':'AFM','slowacja':'Rejestr Producentów Produktów','slowenia':'ARSO',
+ 'szwecja':'Naturvårdsverket','wegry':'MOHU, OKIR','wlochy':'CONAI'}
+# Pisemne rekomendacje (PDF w assets/rekomendacje/, kopie 1:1 z rulity.pl)
+REKOMENDACJE = [
+ ('KKS Lech Poznań S.A.','17.02.2026','Ochrona własności intelektualnej','kks-lech-poznan.pdf'),
+ ('Pompujemy sp. z o.o.','30.06.2025','Długofalowa obsługa prawna','pompujemy.pdf'),
+ ('Atmos sp. z o.o.','01.07.2025','Bieżąca obsługa formalna','atmos.pdf'),
+ ('VOKO-SMILE Marta Smolarczyk','28.10.2025','Ochrona ofert na Allegro','voko-smile.pdf'),
+ ('Black Tree Jarosław Dziedzic','25.04.2025','Znak towarowy i dofinansowanie','black-tree.pdf'),
+ ('MW Shops Group sp. z o.o.','25.04.2025','Wzory umów i spory','mw-shops-group.pdf'),
+ ('Blueberry sp. z o.o.','2025','Analiza ryzyka i procedury','blueberry.pdf'),
+ ('CDC Artur Szymecki','2026','Audyt prawny i dokumentacja B2B','cdc-artur-szymecki.pdf'),
+]
+PDF_FIRMY = {r[0]:r[3] for r in REKOMENDACJE}
+# Partnerzy z content/partnerzy (logo, kolor kafelka z CMS, opis, adres strony)
+PARTNERZY_PEŁNI = [
+ ('Sellasist','Software','55465c7faa.svg','#1a3c58','https://sellasist.pl','OMS i WMS: zamówienia z Allegro, Temu, Amazon i własnego sklepu w jednym panelu.'),
+ ('Taxology','Księgowość','12184fd460.svg','#e6f3ef','https://taxology.co/pl/','VAT dla e-commerce za granicą: rejestracje, VAT OSS oraz rozliczenia w UE i Wielkiej Brytanii.'),
+ ('Packaging Compliance','EPR','3e3ba425b7.jpg','#f3efe7','https://packaging-compliance.de/pl/','Niemieckie obowiązki opakowaniowe: LUCID, EPR, licencje i deklaracje PPWR.'),
+ ('Labran Logistics','Fulfillment','de8baee5be.svg','#1f2329','https://labranlogistics.pl','Fulfillment z magazynu przy granicy PL–DE: magazyn, pick & pack, zwroty.'),
+ ('ElektroEko','EPR','f0124a085c.svg','#edf6ea','https://elektroeko.pl','Organizacja odzysku zużytego sprzętu elektrycznego i elektronicznego.'),
+ ('PartsLife','EPR','b863a5a5e6.svg','#e9f6ee','https://partslife.pl','Organizacja odzysku opakowań, olejów i opon, także dla branży auto.'),
+ ('Pryzmat Media','Marketplace','a67a1d5056.svg','#e9effa','https://pryzmat.media','Konta i reklamy na Allegro, Amazon, eMAG i eBay.'),
+ ('Commerion','Marketplace','1f76977bb0.png','#fff2e8','https://commeriongroup.com','Holding e-commerce: strategia, technologia, logistyka i marketplace.'),
+ ('Smartbuyers','Marketplace','dc029d318c.png','#2b2340','','Agencja Amazon SPN: sprzedaż na Amazonie, eBayu, Etsy i Kauflandzie.'),
+ ('Berryboo.ai','Software','7bc4b6f56a.svg','#f0eef8','','AI do cen, promocji i dostępności u konkurencji.'),
+ ('Clickleaders','Marketing','cc172a047b.svg','#eceffc','','Sklepy PrestaShop, marketing i sprzedaż na Allegro.'),
+ ('eParagony','Fiskalizacja','731fac5cbb.svg','#0f3d33','','Elektroniczne paragony fiskalne dla sklepu internetowego i stacjonarnego.'),
+ ('Paragony.pl','Fiskalizacja','6c29fac003.svg','#e8f1ff','','E-paragony i paragony papierowe od Fakturowni.'),
+ ('Pricing Academy','Szkolenia','2b97fa99d3.png','#f0f7e4','','Doradztwo cenowe dla B2B i e-commerce.'),
+ ('Manay CPA USA','Księgowość','0d5a4b85eb.webp','#faf4e6','','Amerykańska księgowość CPA dla firm wchodzących na rynek USA.'),
+]
+ZESPOL = [
+ dict(n='Michał Foryś', r='Dyrektor Działu Rozwoju', o='Pierwszy kontakt w sprawie konsultacji i pakietów współpracy.', ini='MF',
+      email='m.forys@rulity.pl', tel=['+48 573 569 071','+48 609 555 023']),
+ dict(n='Wojciech Norek', r='Prawnik – CEO', o='Prowadzi sprawy Klientów: wzory umów i rozwiązywanie sporów.', ini='WN',
+      email='biuro@rulity.pl', tel=[]),
+]
+def tel_href(t): return 'tel:'+t.replace(' ','')
+def pdf_link(firma, cls='pdf', tekst='Rekomendacja w PDF'):
+    f = PDF_FIRMY.get(firma)
+    return f'<a class="{cls}" href="assets/rekomendacje/{f}" target="_blank" rel="noopener">{tekst}</a>' if f else ''
+
+# lista kontrolna EPR (kryteria z FAQ: kraj, kategorie produktów, weryfikacja przez marketplace)
+EPR_CHECK = [('zagr','Sprzedajemy do klientów w innych krajach UE'),
+             ('mp','Sprzedajemy przez Amazon, eBay, Allegro, Kaufland lub eMAG'),
+             ('opak','Wysyłamy towar w kartonach, foliach lub z wypełniaczem'),
+             ('elek','W ofercie jest elektronika lub produkty z bateriami'),
+             ('teks','W ofercie są tekstylia, odzież lub obuwie')]
+JS_EPR = '''(function(){var f=document.getElementById('epr-check');if(!f)return;var o=document.getElementById('epr-out');
+ function run(){var c=function(n){return f.elements[n].checked},n=[].slice.call(f.querySelectorAll('input:checked')).length,k,t,d;
+  var kat=[c('opak')?'opakowania':'',c('elek')?'elektronika i baterie':'',c('teks')?'tekstylia':''].filter(Boolean);
+  if(!n){k='0';t='Proszę zaznaczyć, co dotyczy Państwa firmy';d='Na tej podstawie wskażemy, czy warto sprawdzić obowiązki EPR.';}
+  else if(kat.length&&(c('zagr')||c('mp'))){k='tak';t='Obowiązki EPR najpewniej dotyczą Państwa firmy';d='Kategorie: '+kat.join(', ')+'. Obowiązek zależy od kraju – '+(c('mp')?'marketplace coraz częściej sam weryfikuje numery rejestrowe i blokuje oferty bez nich. ':'')+'Sprawdzimy to podczas bezpłatnej konsultacji.';}
+  else if(kat.length){k='moze';t='Obowiązki EPR mogą dotyczyć Państwa firmy';d='Kategorie: '+kat.join(', ')+'. Przy sprzedaży w Polsce dotyczą one m.in. rejestru BDO.';}
+  else{k='moze';t='Warto sprawdzić kategorie produktów';d='Obowiązek EPR zależy od kraju i kategorii: opakowań, elektroniki, baterii czy tekstyliów.';}
+  o.dataset.k=k;o.querySelector('b').textContent=t;o.querySelector('p').textContent=d;}
+ f.addEventListener('change',run);run();})();'''
+JS_SPY = '''(function(){var links=[].slice.call(document.querySelectorAll('[data-spy] a[href^="#"]'));if(!links.length||!('IntersectionObserver' in window))return;
+ var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current')});var a=map[e.target.id];if(a)a.setAttribute('aria-current','true');}})},{rootMargin:'-45% 0px -50% 0px'});
+ Object.keys(map).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s)});})();'''
+JS_PRINT = '''(function(){document.querySelectorAll('[data-print]').forEach(function(b){b.addEventListener('click',function(){window.print()})});})();'''
